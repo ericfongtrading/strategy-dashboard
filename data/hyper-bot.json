@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T11:48:01.928718+00:00",
+  "lastUpdated": "2026-11-28T23:50:02.640340+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -29,10 +29,10 @@
       "symbol": "CRESPO",
       "direction": "Long",
       "entry": "58,749",
-      "current": "59,182",
+      "current": "59,329",
       "size": "1 BTC",
-      "pnl": "+$1,180",
-      "pnlNum": 1180,
+      "pnl": "+$1,269",
+      "pnlNum": 1269,
       "stop": "58,749 (BE)",
       "targets": "✓ 61,050 / 64,700",
       "realized": "+$920",
@@ -42,10 +42,10 @@
       "symbol": "LAMPARD",
       "direction": "Long",
       "entry": "59,827",
-      "current": "59,182",
+      "current": "59,329",
       "size": "1 BTC",
-      "pnl": "-$646",
-      "pnlNum": -646,
+      "pnl": "-$498",
+      "pnlNum": -498,
       "stop": "58,000",
       "targets": "61,100 / 61,650 / 64,450",
       "realized": "-",
@@ -614,5 +614,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $59,182"
+  "priceNote": "Unrealised P&L marked at $59,329"
 }
