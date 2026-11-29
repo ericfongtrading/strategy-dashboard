@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T21:12:01.332495+00:00",
+  "lastUpdated": "2026-11-29T23:08:01.398196+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -29,23 +29,32 @@
       "symbol": "LAMPARD",
       "direction": "Long",
       "entry": "59,827",
-      "current": "59,970",
+      "current": "58,968",
       "size": "1 BTC",
-      "pnl": "+$143",
-      "pnlNum": 143,
+      "pnl": "-$859",
+      "pnlNum": -859,
       "stop": "58,000",
-      "targets": "61,100 / 61,650 / 64,450",
+      "targets": "60,400 / 61,100 / 61,650",
       "realized": "-",
       "open": "100%"
     }
   ],
   "plans": [
     {
+      "symbol": "SUAREZ",
+      "direction": "Long",
+      "zone": "54,600 - 55,700",
+      "stop": "53,950",
+      "targets": "57,100 / 58,150 / 59,250",
+      "conviction": 3,
+      "status": "Waiting"
+    },
+    {
       "symbol": "BAGGIO",
       "direction": "Short",
       "zone": "61,050 - 62,100",
       "stop": "63,450",
-      "targets": "58,900 / 57,500",
+      "targets": "59,650 / 58,350",
       "conviction": 3,
       "status": "Waiting"
     },
@@ -613,5 +622,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $59,970"
+  "priceNote": "Unrealised P&L marked at $58,968"
 }
