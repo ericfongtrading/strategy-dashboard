@@ -63,15 +63,20 @@ export default function Home() {
             </div>
           </section>
 
-          {/* Research */}
-          <section>
-            <SectionHeader title="Research" count={research.length} />
-            <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
-              {research.map((s) => (
-                <StrategyCard key={s.id} s={s} onClick={() => setSelected(s)} />
-              ))}
-            </div>
-          </section>
+          {/* Research. Guarded: with no research cards this section
+              would otherwise render a bare "Research 0" heading over
+              an empty grid. Add a card with category 'research' and the
+              section comes back by itself. */}
+          {research.length > 0 && (
+            <section>
+              <SectionHeader title="Research" count={research.length} />
+              <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
+                {research.map((s) => (
+                  <StrategyCard key={s.id} s={s} onClick={() => setSelected(s)} />
+                ))}
+              </div>
+            </section>
+          )}
 
           {/* Development Pipeline */}
           <section>
