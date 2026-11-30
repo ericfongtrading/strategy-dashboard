@@ -1,21 +1,21 @@
 {
-  "lastUpdated": "2026-11-30T01:18:02.233705+00:00",
+  "lastUpdated": "2026-11-30T01:38:01.248858+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
       "label": "Cumulative P&L",
-      "value": "+$7,244",
+      "value": "+$7,461",
       "tone": "good",
-      "sub": "46 trades, 1 BTC each"
+      "sub": "47 trades, 1 BTC each"
     },
     {
       "label": "Win Rate",
-      "value": "61%",
-      "sub": "28W / 18L"
+      "value": "62%",
+      "sub": "29W / 18L"
     },
     {
       "label": "Profit Factor",
-      "value": "1.39",
+      "value": "1.40",
       "sub": "gross win / gross loss"
     },
     {
@@ -24,21 +24,7 @@
       "sub": "rules written from its own trades"
     }
   ],
-  "positions": [
-    {
-      "symbol": "LAMPARD",
-      "direction": "Long",
-      "entry": "59,827",
-      "current": "60,313",
-      "size": "1 BTC",
-      "pnl": "+$521",
-      "pnlNum": 521,
-      "stop": "59,827 (BE)",
-      "targets": "✓ 60,400 / 61,100 / 61,650",
-      "realized": "+$229",
-      "open": "60%"
-    }
-  ],
+  "positions": [],
   "plans": [
     {
       "symbol": "SUAREZ",
@@ -69,6 +55,18 @@
     }
   ],
   "recentTrades": [
+    {
+      "date": "2026-11-30",
+      "entryDate": "2026-11-28",
+      "symbol": "LAMPARD",
+      "direction": "Long",
+      "entry": "59,827",
+      "exit": "59,808",
+      "pnl": "+$218",
+      "pnlNum": 218,
+      "rMultiple": "+0.12R",
+      "note": "Breakeven stop"
+    },
     {
       "date": "2026-11-29",
       "entryDate": "2026-11-25",
@@ -622,5 +620,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $60,313"
+  "priceNote": "Unrealised P&L marked at $59,748"
 }
