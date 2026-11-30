@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T23:08:01.398196+00:00",
+  "lastUpdated": "2026-11-30T01:18:02.233705+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -29,14 +29,14 @@
       "symbol": "LAMPARD",
       "direction": "Long",
       "entry": "59,827",
-      "current": "58,968",
+      "current": "60,313",
       "size": "1 BTC",
-      "pnl": "-$859",
-      "pnlNum": -859,
-      "stop": "58,000",
-      "targets": "60,400 / 61,100 / 61,650",
-      "realized": "-",
-      "open": "100%"
+      "pnl": "+$521",
+      "pnlNum": 521,
+      "stop": "59,827 (BE)",
+      "targets": "✓ 60,400 / 61,100 / 61,650",
+      "realized": "+$229",
+      "open": "60%"
     }
   ],
   "plans": [
@@ -622,5 +622,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $58,968"
+  "priceNote": "Unrealised P&L marked at $60,313"
 }
