@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T10:48:01.178648+00:00",
+  "lastUpdated": "2026-12-02T21:46:01.922514+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -29,14 +29,14 @@
       "symbol": "DELPIERO",
       "direction": "Short",
       "entry": "60,929",
-      "current": "59,596",
+      "current": "59,026",
       "size": "1 BTC",
-      "pnl": "+$1,333",
-      "pnlNum": 1333,
-      "stop": "62,500",
-      "targets": "58,980 / 57,600 / 55,350",
-      "realized": "-",
-      "open": "100%"
+      "pnl": "+$1,922",
+      "pnlNum": 1922,
+      "stop": "60,929 (BE)",
+      "targets": "✓ 58,980 / 57,600 / 55,350",
+      "realized": "+$780",
+      "open": "60%"
     }
   ],
   "plans": [
@@ -643,5 +643,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $59,596"
+  "priceNote": "Unrealised P&L marked at $59,026"
 }
