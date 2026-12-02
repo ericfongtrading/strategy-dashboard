@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T00:14:01.258260+00:00",
+  "lastUpdated": "2026-12-02T02:02:01.650810+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -29,10 +29,10 @@
       "symbol": "DELPIERO",
       "direction": "Short",
       "entry": "60,929",
-      "current": "59,797",
+      "current": "59,767",
       "size": "1 BTC",
-      "pnl": "+$1,132",
-      "pnlNum": 1132,
+      "pnl": "+$1,162",
+      "pnlNum": 1162,
       "stop": "62,500",
       "targets": "58,980 / 57,600 / 55,350",
       "realized": "-",
@@ -53,8 +53,17 @@
       "symbol": "BAGGIO",
       "direction": "Short",
       "zone": "61,050 - 62,100",
-      "stop": "64,000",
+      "stop": "64,100",
       "targets": "59,650 / 58,350",
+      "conviction": 3,
+      "status": "Waiting"
+    },
+    {
+      "symbol": "CRISTIANO",
+      "direction": "Short",
+      "zone": "63,900 - 65,000",
+      "stop": "66,300",
+      "targets": "63,000 / 62,350 / 61,300",
       "conviction": 3,
       "status": "Waiting"
     },
@@ -634,5 +643,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $59,797"
+  "priceNote": "Unrealised P&L marked at $59,767"
 }
