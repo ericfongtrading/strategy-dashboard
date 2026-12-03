@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T01:55:03Z",
+  "lastUpdated": "2026-12-03T01:55:03Z",
   "basis": "Card metrics and monthlyReturns are the strategy signal record, 40% of equity per signal, unlevered, mark-to-market daily. Headline CAGR 26.0% is measured from the first signal (2022-12-21); the same curve compounds at 20.2% from 2022-01-01 and 16.7% from 2014. Trade 53 closed on 2026-10-30 via the strategy trail rule. The current long entered at 60,078 and is marked to the latest completed UTC daily close. Trading live since 2025-04-10; live fills are recorded separately with exchange order IDs.",
   "recentTrades": [
     {
@@ -116,10 +116,10 @@
       "symbol": "BTC",
       "direction": "Long",
       "entry": "59,983",
-      "current": "59,674",
+      "current": "59,578",
       "size": "40% eq",
-      "pnl": "-0.5%",
-      "pnlNum": -0.5
+      "pnl": "-0.7%",
+      "pnlNum": -0.7
     }
   ],
   "monthlyReturns": [
@@ -209,9 +209,9 @@
         2.99,
         -3.48,
         -10.72,
-        0.04
+        -0.02
       ],
-      "ytd": 2.8,
+      "ytd": 2.7,
       "isLive": true
     }
   ]
