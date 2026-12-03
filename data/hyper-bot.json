@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T15:10:01.376823+00:00",
+  "lastUpdated": "2026-12-03T15:34:02.079865+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -25,7 +25,26 @@
     }
   ],
   "positions": [],
-  "plans": [],
+  "plans": [
+    {
+      "symbol": "FALCAO",
+      "direction": "Long",
+      "zone": "50,900 - 51,750",
+      "stop": "47,900",
+      "targets": "53,700 / 54,750 / 57,100",
+      "conviction": 3,
+      "status": "Waiting"
+    },
+    {
+      "symbol": "BENZEMA",
+      "direction": "Short",
+      "zone": "58,700 - 59,900",
+      "stop": "61,700",
+      "targets": "57,300 / 55,300 / 53,950",
+      "conviction": 3,
+      "status": "Waiting"
+    }
+  ],
   "recentTrades": [
     {
       "date": "2026-12-03",
@@ -616,5 +635,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $52,794"
+  "priceNote": "Unrealised P&L marked at $54,002"
 }
