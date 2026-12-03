@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T14:48:01.873797+00:00",
+  "lastUpdated": "2026-12-03T15:10:01.376823+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -20,31 +20,12 @@
     },
     {
       "label": "Lessons Learned",
-      "value": "118",
+      "value": "119",
       "sub": "rules written from its own trades"
     }
   ],
   "positions": [],
-  "plans": [
-    {
-      "symbol": "BAGGIO",
-      "direction": "Short",
-      "zone": "61,050 - 62,100",
-      "stop": "64,100",
-      "targets": "59,650 / 58,350",
-      "conviction": 3,
-      "status": "Waiting"
-    },
-    {
-      "symbol": "CRISTIANO",
-      "direction": "Short",
-      "zone": "63,900 - 65,000",
-      "stop": "66,300",
-      "targets": "63,000 / 62,350 / 61,300",
-      "conviction": 3,
-      "status": "Waiting"
-    }
-  ],
+  "plans": [],
   "recentTrades": [
     {
       "date": "2026-12-03",
@@ -635,5 +616,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $52,676"
+  "priceNote": "Unrealised P&L marked at $52,794"
 }
