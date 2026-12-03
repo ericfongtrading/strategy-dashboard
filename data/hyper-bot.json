@@ -1,17 +1,17 @@
 {
-  "lastUpdated": "2026-12-03T15:48:02.007553+00:00",
+  "lastUpdated": "2026-12-03T15:50:02.321588+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
       "label": "Cumulative P&L",
-      "value": "+$11,325",
+      "value": "+$11,372",
       "tone": "good",
-      "sub": "49 trades, 1 BTC each"
+      "sub": "50 trades, 1 BTC each"
     },
     {
       "label": "Win Rate",
-      "value": "63%",
-      "sub": "31W / 18L"
+      "value": "64%",
+      "sub": "32W / 18L"
     },
     {
       "label": "Profit Factor",
@@ -24,21 +24,7 @@
       "sub": "rules written from its own trades"
     }
   ],
-  "positions": [
-    {
-      "symbol": "FALCAO",
-      "direction": "Long",
-      "entry": "54,274",
-      "current": "54,306",
-      "size": "1 BTC",
-      "pnl": "+$47",
-      "pnlNum": 47,
-      "stop": "54,274 (BE)",
-      "targets": "✓ 53,700 / 54,750 / 57,100",
-      "realized": "+$26",
-      "open": "65%"
-    }
-  ],
+  "positions": [],
   "plans": [
     {
       "symbol": "BENZEMA",
@@ -51,6 +37,18 @@
     }
   ],
   "recentTrades": [
+    {
+      "date": "2026-12-03",
+      "entryDate": "2026-12-03",
+      "symbol": "FALCAO",
+      "direction": "Long",
+      "entry": "54,274",
+      "exit": "54,306",
+      "pnl": "+$47",
+      "pnlNum": 47,
+      "rMultiple": "+0.01R",
+      "note": "Closed early — thesis void"
+    },
     {
       "date": "2026-12-03",
       "entryDate": "2026-12-03",
@@ -640,5 +638,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $54,306"
+  "priceNote": "Unrealised P&L marked at $54,519"
 }
