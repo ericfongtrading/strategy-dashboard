@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T15:36:01.844461+00:00",
+  "lastUpdated": "2026-12-03T15:48:02.007553+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -29,14 +29,14 @@
       "symbol": "FALCAO",
       "direction": "Long",
       "entry": "54,274",
-      "current": "54,223",
+      "current": "54,306",
       "size": "1 BTC",
-      "pnl": "-$51",
-      "pnlNum": -51,
-      "stop": "47,900",
-      "targets": "53,700 / 54,750 / 57,100",
-      "realized": "-",
-      "open": "100%"
+      "pnl": "+$47",
+      "pnlNum": 47,
+      "stop": "54,274 (BE)",
+      "targets": "✓ 53,700 / 54,750 / 57,100",
+      "realized": "+$26",
+      "open": "65%"
     }
   ],
   "plans": [
@@ -640,5 +640,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $54,223"
+  "priceNote": "Unrealised P&L marked at $54,306"
 }
