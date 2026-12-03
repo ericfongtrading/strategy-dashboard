@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T13:08:01.691159+00:00",
+  "lastUpdated": "2026-12-03T14:02:01.278417+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -24,17 +24,22 @@
       "sub": "rules written from its own trades"
     }
   ],
-  "positions": [],
-  "plans": [
+  "positions": [
     {
       "symbol": "SUAREZ",
       "direction": "Long",
-      "zone": "51,900 - 52,330",
+      "entry": "52,616",
+      "current": "52,594",
+      "size": "1 BTC",
+      "pnl": "-$22",
+      "pnlNum": -22,
       "stop": "50,250",
       "targets": "53,800 / 54,800 / 55,050",
-      "conviction": 3,
-      "status": "Waiting"
-    },
+      "realized": "-",
+      "open": "100%"
+    }
+  ],
+  "plans": [
     {
       "symbol": "BAGGIO",
       "direction": "Short",
@@ -632,5 +637,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $51,488"
+  "priceNote": "Unrealised P&L marked at $52,594"
 }
