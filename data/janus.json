@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-03T02:45:01.966087+00:00",
+  "lastUpdated": "2026-12-03T02:50:02.553327+00:00",
   "basis": "Live own funds · combined momentum + fade book · shown at the $100k standard size",
   "positions": [
     {
       "symbol": "BTW",
       "direction": "Long",
       "entry": "1.262",
-      "current": "2.466",
+      "current": "2.471",
       "size": "$1,350",
-      "pnl": "+$1,287",
-      "pnlNum": 1287.46,
+      "pnl": "+$1,293",
+      "pnlNum": 1292.59,
       "stop": "1.01",
       "targets": "5.05"
     },
@@ -17,110 +17,110 @@
       "symbol": "BTC",
       "direction": "Short",
       "entry": "61,733",
-      "current": "59,325",
+      "current": "59,393",
       "size": "$2,409",
-      "pnl": "+$94",
-      "pnlNum": 94.0,
+      "pnl": "+$91",
+      "pnlNum": 91.32,
       "stop": "77,151"
     },
     {
       "symbol": "ETH",
       "direction": "Short",
       "entry": "1,733",
-      "current": "1,660",
+      "current": "1,662",
       "size": "$1,912",
-      "pnl": "+$80",
-      "pnlNum": 80.01,
+      "pnl": "+$78",
+      "pnlNum": 77.97,
       "stop": "2,166"
     },
     {
       "symbol": "ENA",
       "direction": "Long",
       "entry": "0.10328",
-      "current": "0.10725",
+      "current": "0.10785",
       "size": "$1,076",
-      "pnl": "+$41",
-      "pnlNum": 41.35,
+      "pnl": "+$48",
+      "pnlNum": 47.6,
       "stop": "0.0774825"
     },
     {
       "symbol": "SOL",
       "direction": "Short",
       "entry": "71.96",
-      "current": "71.08",
+      "current": "71.13",
       "size": "$1,810",
-      "pnl": "+$22",
-      "pnlNum": 22.23,
-      "stop": "89.94"
-    },
-    {
-      "symbol": "XRP",
-      "direction": "Short",
-      "entry": "0.9396",
-      "current": "0.9293",
-      "size": "$1,907",
       "pnl": "+$21",
-      "pnlNum": 20.91,
-      "stop": "1.174"
+      "pnlNum": 20.98,
+      "stop": "89.94"
     },
     {
       "symbol": "HYPE",
       "direction": "Long",
       "entry": "63.04",
-      "current": "63.84",
+      "current": "63.99",
       "size": "$1,398",
-      "pnl": "+$18",
-      "pnlNum": 17.63,
+      "pnl": "+$21",
+      "pnlNum": 20.97,
       "stop": "47.29"
+    },
+    {
+      "symbol": "XRP",
+      "direction": "Short",
+      "entry": "0.9396",
+      "current": "0.9303",
+      "size": "$1,907",
+      "pnl": "+$19",
+      "pnlNum": 18.88,
+      "stop": "1.174"
     },
     {
       "symbol": "JCT",
       "direction": "Short",
       "entry": "0.001578",
-      "current": "0.001445",
+      "current": "0.001448",
       "size": "$201",
       "pnl": "+$17",
-      "pnlNum": 16.91,
+      "pnlNum": 16.53,
       "stop": "0.0019725"
     },
     {
       "symbol": "ADA",
       "direction": "Short",
       "entry": "0.1458",
-      "current": "0.1447",
+      "current": "0.145",
       "size": "$1,654",
-      "pnl": "+$12",
-      "pnlNum": 12.48,
+      "pnl": "+$9",
+      "pnlNum": 9.07,
       "stop": "0.18225"
     },
     {
       "symbol": "AKE",
       "direction": "Short",
       "entry": "0.0008971",
-      "current": "0.000904",
+      "current": "0.000906",
       "size": "$387",
-      "pnl": "-$3",
-      "pnlNum": -2.98,
+      "pnl": "-$4",
+      "pnlNum": -3.84,
       "stop": "0.00112125"
     },
     {
       "symbol": "1000PEPE",
       "direction": "Long",
       "entry": "0.0034253",
-      "current": "0.003377",
+      "current": "0.003385",
       "size": "$1,022",
-      "pnl": "-$14",
-      "pnlNum": -14.41,
+      "pnl": "-$12",
+      "pnlNum": -12.02,
       "stop": "0.0025695"
     },
     {
       "symbol": "NEAR",
       "direction": "Short",
       "entry": "3.022",
-      "current": "3.166",
+      "current": "3.189",
       "size": "$1,148",
-      "pnl": "-$55",
-      "pnlNum": -54.85,
+      "pnl": "-$64",
+      "pnlNum": -63.59,
       "stop": "3.776"
     }
   ],
@@ -250,9 +250,9 @@
         1.05,
         4.22,
         3.78,
-        1.41
+        1.4
       ],
-      "ytd": 73.87,
+      "ytd": 73.86,
       "isLive": true
     }
   ],
