@@ -1,21 +1,21 @@
 {
-  "lastUpdated": "2026-12-04T17:58:01.546963+00:00",
+  "lastUpdated": "2026-12-04T20:30:02.309707+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
       "label": "Cumulative P&L",
-      "value": "+$9,492",
+      "value": "+$6,156",
       "tone": "good",
-      "sub": "51 trades, 1 BTC each"
+      "sub": "52 trades, 1 BTC each"
     },
     {
       "label": "Win Rate",
-      "value": "63%",
-      "sub": "32W / 19L"
+      "value": "62%",
+      "sub": "32W / 20L"
     },
     {
       "label": "Profit Factor",
-      "value": "1.46",
+      "value": "1.26",
       "sub": "gross win / gross loss"
     },
     {
@@ -24,21 +24,7 @@
       "sub": "rules written from its own trades"
     }
   ],
-  "positions": [
-    {
-      "symbol": "HIGUAIN",
-      "direction": "Long",
-      "entry": "51,152",
-      "current": "50,197",
-      "size": "1 BTC",
-      "pnl": "-$955",
-      "pnlNum": -955,
-      "stop": "47,900",
-      "targets": "53,480 / 54,750 / 57,050",
-      "realized": "-",
-      "open": "100%"
-    }
-  ],
+  "positions": [],
   "plans": [
     {
       "symbol": "HENRY",
@@ -60,6 +46,18 @@
     }
   ],
   "recentTrades": [
+    {
+      "date": "2026-12-04",
+      "entryDate": "2026-12-04",
+      "symbol": "HIGUAIN",
+      "direction": "Long",
+      "entry": "51,152",
+      "exit": "47,816",
+      "pnl": "-$3,336",
+      "pnlNum": -3336,
+      "rMultiple": "-1.03R",
+      "note": "Stopped out"
+    },
     {
       "date": "2026-12-04",
       "entryDate": "2026-12-04",
@@ -673,5 +671,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $50,197"
+  "priceNote": "Unrealised P&L marked at $47,815"
 }
