@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T10:05:01Z",
+  "lastUpdated": "2026-12-04T14:05:04Z",
   "basis": "Recent trades use the IB ledger. estimated net using the FX ledger\u2019s conversion rate and fee allowance.",
   "recentTrades": [
     {
@@ -58,23 +58,23 @@
       "symbol": "NZDCAD",
       "direction": "Long",
       "entry": "0.76905",
-      "current": "0.76645",
+      "current": "0.76485",
       "size": "142,239",
       "stop": "0.76450",
-      "targets": "0.77205",
-      "pnl": "-370 CAD",
-      "pnlNum": -370
+      "targets": "0.77155",
+      "pnl": "-597 CAD",
+      "pnlNum": -597
     },
     {
       "symbol": "AUDCAD",
       "direction": "Long",
       "entry": "0.93677",
-      "current": "0.93677",
+      "current": "0.93560",
       "size": "46,586",
       "stop": "0.92995",
-      "targets": "0.94465",
-      "pnl": "-",
-      "pnlNum": 0
+      "targets": "0.94415",
+      "pnl": "-55 CAD",
+      "pnlNum": -55
     }
   ],
   "priceNote": "Open positions are marked to the last closed 4H bar; unrealised P&L is in the quote currency.",
