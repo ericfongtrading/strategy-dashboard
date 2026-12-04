@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T03:02:01.996302+00:00",
+  "lastUpdated": "2026-12-04T06:10:02.069603+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -20,7 +20,7 @@
     },
     {
       "label": "Lessons Learned",
-      "value": "122",
+      "value": "123",
       "sub": "rules written from its own trades"
     }
   ],
@@ -29,10 +29,10 @@
       "symbol": "MALDINI",
       "direction": "Long",
       "entry": "52,112",
-      "current": "52,051",
+      "current": "51,775",
       "size": "1 BTC",
-      "pnl": "-$61",
-      "pnlNum": -61,
+      "pnl": "-$338",
+      "pnlNum": -338,
       "stop": "50,250",
       "targets": "53,800 / 54,750 / 57,050",
       "realized": "-",
@@ -43,7 +43,7 @@
     {
       "symbol": "HIGUAIN",
       "direction": "Long",
-      "zone": "50,900 - 51,100",
+      "zone": "50,900 - 51,600",
       "stop": "47,900",
       "targets": "53,700 / 54,750 / 57,050",
       "conviction": 3,
@@ -661,5 +661,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $52,051"
+  "priceNote": "Unrealised P&L marked at $51,775"
 }
