@@ -1,7 +1,33 @@
 {
-  "lastUpdated": "2026-12-04T12:40:08Z",
+  "lastUpdated": "2026-12-04T22:40:03Z",
   "basis": "Recent trades and open positions use recorded IB execution. Closed trade P&L is gross before commissions and fees. Timestamps are HKT.",
   "recentTrades": [
+    {
+      "date": "2026-12-04 21:31",
+      "entryDate": "2026-12-04 21:07",
+      "symbol": "P2",
+      "direction": "Short",
+      "entry": "3,659.2",
+      "exit": "3,711.6",
+      "pnl": "-$1,047",
+      "pnlNum": -1047.0,
+      "rMultiple": "",
+      "note": "stop loss \u00b7 IB gross",
+      "source": "IB recorded fills"
+    },
+    {
+      "date": "2026-12-04 21:31",
+      "entryDate": "2026-12-04 13:33",
+      "symbol": "P3",
+      "direction": "Short",
+      "entry": "3,678.4",
+      "exit": "3,711.4",
+      "pnl": "-$661",
+      "pnlNum": -661.0,
+      "rMultiple": "",
+      "note": "stop loss \u00b7 IB gross",
+      "source": "IB recorded fills"
+    },
     {
       "date": "2026-12-04 15:08",
       "entryDate": "2026-12-04 14:10",
@@ -105,46 +131,9 @@
       "rMultiple": "",
       "note": "stop loss \u00b7 IB gross",
       "source": "IB recorded fills"
-    },
-    {
-      "date": "2026-12-02 09:31",
-      "entryDate": "2026-12-02 09:18",
-      "symbol": "P2",
-      "direction": "Short",
-      "entry": "3,600.9",
-      "exit": "3,615.8",
-      "pnl": "-$298",
-      "pnlNum": -298.0,
-      "rMultiple": "",
-      "note": "stop loss \u00b7 IB gross",
-      "source": "IB recorded fills"
-    },
-    {
-      "date": "2026-12-02 00:38",
-      "entryDate": "2026-12-01 21:41",
-      "symbol": "P2",
-      "direction": "Short",
-      "entry": "3,671.6",
-      "exit": "3,631.2",
-      "pnl": "+$809",
-      "pnlNum": 809.0,
-      "rMultiple": "",
-      "note": "rule a blue line \u00b7 IB gross",
-      "source": "IB recorded fills"
     }
   ],
-  "positions": [
-    {
-      "symbol": "P3",
-      "direction": "Short",
-      "entry": "3,678.4",
-      "current": "3,672.0",
-      "size": "2 MGC",
-      "pnl": "+$128",
-      "pnlNum": 128.0,
-      "open": "2026-12-04 13:33 HKT"
-    }
-  ],
+  "positions": [],
   "monthlyReturns": [
     {
       "year": 2019,
@@ -304,7 +293,7 @@
       },
       {
         "month": "2026-12",
-        "returnPct": 1.0742
+        "returnPct": -0.2401
       }
     ]
   }
