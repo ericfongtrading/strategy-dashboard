@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T06:10:02.069603+00:00",
+  "lastUpdated": "2026-12-04T06:26:01.719347+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -29,10 +29,10 @@
       "symbol": "MALDINI",
       "direction": "Long",
       "entry": "52,112",
-      "current": "51,775",
+      "current": "51,798",
       "size": "1 BTC",
-      "pnl": "-$338",
-      "pnlNum": -338,
+      "pnl": "-$314",
+      "pnlNum": -314,
       "stop": "50,250",
       "targets": "53,800 / 54,750 / 57,050",
       "realized": "-",
@@ -47,7 +47,7 @@
       "stop": "47,900",
       "targets": "53,700 / 54,750 / 57,050",
       "conviction": 3,
-      "status": "Order resting"
+      "status": "Waiting"
     },
     {
       "symbol": "BENZEMA",
@@ -661,5 +661,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $51,775"
+  "priceNote": "Unrealised P&L marked at $51,798"
 }
