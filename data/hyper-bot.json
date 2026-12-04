@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T09:02:01.721851+00:00",
+  "lastUpdated": "2026-12-04T17:48:01.904218+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -29,10 +29,10 @@
       "symbol": "HIGUAIN",
       "direction": "Long",
       "entry": "51,152",
-      "current": "51,041",
+      "current": "50,348",
       "size": "1 BTC",
-      "pnl": "-$112",
-      "pnlNum": -112,
+      "pnl": "-$805",
+      "pnlNum": -805,
       "stop": "47,900",
       "targets": "53,700 / 54,750 / 57,050",
       "realized": "-",
@@ -40,6 +40,15 @@
     }
   ],
   "plans": [
+    {
+      "symbol": "HENRY",
+      "direction": "Long",
+      "zone": "48,900 - 49,900",
+      "stop": "45,700",
+      "targets": "52,900 / 54,750 / 57,050",
+      "conviction": 3,
+      "status": "Waiting"
+    },
     {
       "symbol": "BENZEMA",
       "direction": "Short",
@@ -664,5 +673,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $51,041"
+  "priceNote": "Unrealised P&L marked at $50,348"
 }
