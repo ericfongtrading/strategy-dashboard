@@ -1,21 +1,21 @@
 {
-  "lastUpdated": "2026-12-04T07:54:02.077245+00:00",
+  "lastUpdated": "2026-12-04T07:56:02.155070+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
       "label": "Cumulative P&L",
-      "value": "+$11,372",
+      "value": "+$9,492",
       "tone": "good",
-      "sub": "50 trades, 1 BTC each"
+      "sub": "51 trades, 1 BTC each"
     },
     {
       "label": "Win Rate",
-      "value": "64%",
-      "sub": "32W / 18L"
+      "value": "63%",
+      "sub": "32W / 19L"
     },
     {
       "label": "Profit Factor",
-      "value": "1.61",
+      "value": "1.46",
       "sub": "gross win / gross loss"
     },
     {
@@ -24,21 +24,7 @@
       "sub": "rules written from its own trades"
     }
   ],
-  "positions": [
-    {
-      "symbol": "MALDINI",
-      "direction": "Long",
-      "entry": "52,112",
-      "current": "50,308",
-      "size": "1 BTC",
-      "pnl": "-$1,804",
-      "pnlNum": -1804,
-      "stop": "50,250",
-      "targets": "53,800 / 54,750 / 57,050",
-      "realized": "-",
-      "open": "100%"
-    }
-  ],
+  "positions": [],
   "plans": [
     {
       "symbol": "HIGUAIN",
@@ -60,6 +46,18 @@
     }
   ],
   "recentTrades": [
+    {
+      "date": "2026-12-04",
+      "entryDate": "2026-12-04",
+      "symbol": "MALDINI",
+      "direction": "Long",
+      "entry": "52,112",
+      "exit": "50,232",
+      "pnl": "-$1,880",
+      "pnlNum": -1880,
+      "rMultiple": "-1.01R",
+      "note": "Stopped out"
+    },
     {
       "date": "2026-12-03",
       "entryDate": "2026-12-03",
@@ -661,5 +659,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $50,308"
+  "priceNote": "Unrealised P&L marked at $50,323"
 }
