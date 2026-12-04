@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T06:26:01.719347+00:00",
+  "lastUpdated": "2026-12-04T07:54:02.077245+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -20,7 +20,7 @@
     },
     {
       "label": "Lessons Learned",
-      "value": "123",
+      "value": "124",
       "sub": "rules written from its own trades"
     }
   ],
@@ -29,10 +29,10 @@
       "symbol": "MALDINI",
       "direction": "Long",
       "entry": "52,112",
-      "current": "51,798",
+      "current": "50,308",
       "size": "1 BTC",
-      "pnl": "-$314",
-      "pnlNum": -314,
+      "pnl": "-$1,804",
+      "pnlNum": -1804,
       "stop": "50,250",
       "targets": "53,800 / 54,750 / 57,050",
       "realized": "-",
@@ -661,5 +661,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $51,798"
+  "priceNote": "Unrealised P&L marked at $50,308"
 }
