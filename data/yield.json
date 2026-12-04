@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-04T06:30:42.359672+00:00",
-  "basis": "The current month's return is calculated from Bitfinex Margin Funding Payment ledger entries, excluding deposits and withdrawals. Earlier recorded months remain the verified dashboard history.",
+  "lastUpdated": "2026-12-04T06:43:31.599488+00:00",
+  "basis": "Returns since October 2026 are calculated from Bitfinex Margin Funding Payment ledger entries and month-end funding-wallet balances, excluding transfers. Earlier recorded months remain the verified dashboard history.",
   "monthlyReturns": [
     {
       "year": 2025,
@@ -33,11 +33,11 @@
         0.87,
         0.76,
         0.58,
-        null,
-        null,
+        0.71,
+        0.65,
         0.09
       ],
-      "ytd": 8.13,
+      "ytd": 9.49,
       "isLive": true
     }
   ],
