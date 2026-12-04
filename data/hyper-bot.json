@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T21:08:01.737447+00:00",
+  "lastUpdated": "2026-12-04T23:06:01.790505+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -29,9 +29,9 @@
     {
       "symbol": "HENRY",
       "direction": "Long",
-      "zone": "48,900 - 49,900",
-      "stop": "45,700",
-      "targets": "52,900 / 54,750 / 57,050",
+      "zone": "44,500 - 46,000",
+      "stop": "40,900",
+      "targets": "48,750 / 50,700 / 52,900",
       "conviction": 3,
       "status": "Waiting"
     },
@@ -671,5 +671,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $48,444"
+  "priceNote": "Unrealised P&L marked at $45,245"
 }
