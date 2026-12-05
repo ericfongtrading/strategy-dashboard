@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T14:12:01.800115+00:00",
+  "lastUpdated": "2026-12-05T14:36:01.918014+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -29,17 +29,27 @@
       "symbol": "HENRY",
       "direction": "Long",
       "entry": "44,912",
-      "current": "43,040",
+      "current": "43,312",
       "size": "1 BTC",
-      "pnl": "-$1,872",
-      "pnlNum": -1872,
+      "pnl": "-$1,600",
+      "pnlNum": -1600,
       "stop": "40,900",
       "targets": "48,750 / 50,700 / 52,900",
       "realized": "-",
       "open": "100%"
     }
   ],
-  "plans": [],
+  "plans": [
+    {
+      "symbol": "GERRARD",
+      "direction": "Long",
+      "zone": "40,850 - 42,000",
+      "stop": "37,400",
+      "targets": "44,400 / 46,950 / 48,750",
+      "conviction": 3,
+      "status": "Waiting"
+    }
+  ],
   "recentTrades": [
     {
       "date": "2026-12-04",
@@ -666,5 +676,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $43,040"
+  "priceNote": "Unrealised P&L marked at $43,312"
 }
