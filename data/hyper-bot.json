@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T23:06:01.790505+00:00",
+  "lastUpdated": "2026-12-05T07:02:01.978366+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -24,17 +24,22 @@
       "sub": "rules written from its own trades"
     }
   ],
-  "positions": [],
-  "plans": [
+  "positions": [
     {
       "symbol": "HENRY",
       "direction": "Long",
-      "zone": "44,500 - 46,000",
+      "entry": "44,912",
+      "current": "44,954",
+      "size": "1 BTC",
+      "pnl": "+$42",
+      "pnlNum": 42,
       "stop": "40,900",
       "targets": "48,750 / 50,700 / 52,900",
-      "conviction": 3,
-      "status": "Waiting"
-    },
+      "realized": "-",
+      "open": "100%"
+    }
+  ],
+  "plans": [
     {
       "symbol": "BENZEMA",
       "direction": "Short",
@@ -671,5 +676,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $45,245"
+  "priceNote": "Unrealised P&L marked at $44,954"
 }
