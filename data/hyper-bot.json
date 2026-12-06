@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T16:10:01.614287+00:00",
+  "lastUpdated": "2026-12-06T04:04:01.870471+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -20,7 +20,7 @@
     },
     {
       "label": "Lessons Learned",
-      "value": "128",
+      "value": "129",
       "sub": "rules written from its own trades"
     }
   ],
@@ -29,9 +29,9 @@
     {
       "symbol": "GERRARD",
       "direction": "Long",
-      "zone": "40,850 - 42,000",
-      "stop": "37,400",
-      "targets": "44,400 / 46,950 / 48,750",
+      "zone": "40,850 - 41,210",
+      "stop": "40,000",
+      "targets": "42,450 / 44,400 / 46,950",
       "conviction": 3,
       "status": "Waiting"
     }
@@ -674,5 +674,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $42,228"
+  "priceNote": "Unrealised P&L marked at $44,207"
 }
