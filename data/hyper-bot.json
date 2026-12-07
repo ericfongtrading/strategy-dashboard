@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T06:34:02.027030+00:00",
+  "lastUpdated": "2026-12-07T12:14:01.545374+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -32,6 +32,15 @@
       "zone": "40,850 - 41,210",
       "stop": "40,000",
       "targets": "42,450 / 46,950 / 54,450",
+      "conviction": 3,
+      "status": "Waiting"
+    },
+    {
+      "symbol": "BATISTUTA",
+      "direction": "Short",
+      "zone": "53,700 - 54,700",
+      "stop": "55,150",
+      "targets": "53,100 / 50,450 / 40,950",
       "conviction": 3,
       "status": "Waiting"
     }
@@ -674,5 +683,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $48,057"
+  "priceNote": "Unrealised P&L marked at $47,300"
 }
