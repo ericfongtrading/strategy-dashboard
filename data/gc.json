@@ -1,7 +1,20 @@
 {
-  "lastUpdated": "2026-12-07T02:40:04Z",
+  "lastUpdated": "2026-12-07T08:40:03Z",
   "basis": "Recent trades and open positions use recorded IB execution. Closed trade P&L is gross before commissions and fees. Timestamps are HKT.",
   "recentTrades": [
+    {
+      "date": "2026-12-07 14:16",
+      "entryDate": "2026-12-07 13:42",
+      "symbol": "P1",
+      "direction": "Short",
+      "entry": "3,781.3",
+      "exit": "3,797.3",
+      "pnl": "-$320",
+      "pnlNum": -320.0,
+      "rMultiple": "",
+      "note": "stop loss \u00b7 IB gross",
+      "source": "IB recorded fills"
+    },
     {
       "date": "2026-12-07 10:04",
       "entryDate": "2026-12-07 09:40",
@@ -117,19 +130,6 @@
       "pnlNum": 118.0,
       "rMultiple": "",
       "note": "ema profit protect \u00b7 IB gross",
-      "source": "IB recorded fills"
-    },
-    {
-      "date": "2026-12-02 12:31",
-      "entryDate": "2026-12-02 08:46",
-      "symbol": "P1",
-      "direction": "Short",
-      "entry": "3,609.0",
-      "exit": "3,624.1",
-      "pnl": "-$302",
-      "pnlNum": -302.0,
-      "rMultiple": "",
-      "note": "stop loss \u00b7 IB gross",
       "source": "IB recorded fills"
     }
   ],
@@ -293,7 +293,7 @@
       },
       {
         "month": "2026-12",
-        "returnPct": -0.4571
+        "returnPct": -0.7033
       }
     ]
   }
