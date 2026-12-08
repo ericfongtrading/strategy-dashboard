@@ -1,7 +1,17 @@
 {
-  "lastUpdated": "2026-12-08T18:05:01Z",
+  "lastUpdated": "2026-12-08T22:20:02Z",
   "basis": "Recent trades use the IB ledger. estimated net using the FX ledger\u2019s conversion rate and fee allowance.",
   "recentTrades": [
+    {
+      "date": "2026-12-09",
+      "symbol": "AUDCAD",
+      "direction": "Long",
+      "entry": "0.93677",
+      "exit": "0.93694",
+      "pnl": "+$1.55",
+      "pnlNum": 1.55,
+      "note": "Actual IB fill \u00b7 estimated net"
+    },
     {
       "date": "2026-12-07",
       "symbol": "NZDCAD",
@@ -41,31 +51,9 @@
       "pnl": "-$447.09",
       "pnlNum": -447.09,
       "note": "Actual IB fill \u00b7 estimated net"
-    },
-    {
-      "date": "2026-11-27",
-      "symbol": "AUDCAD",
-      "direction": "Long",
-      "entry": "0.93827",
-      "exit": "0.94576",
-      "pnl": "+$212.77",
-      "pnlNum": 212.77,
-      "note": "Actual IB fill \u00b7 estimated net"
     }
   ],
-  "positions": [
-    {
-      "symbol": "AUDCAD",
-      "direction": "Long",
-      "entry": "0.93677",
-      "current": "0.93665",
-      "size": "46,586",
-      "stop": "0.92995",
-      "targets": "0.93860",
-      "pnl": "-6 CAD",
-      "pnlNum": -6
-    }
-  ],
+  "positions": [],
   "priceNote": "Open positions are marked to the last closed 4H bar; unrealised P&L is in the quote currency.",
   "monthlyReturns": [
     {
@@ -216,7 +204,7 @@
   ],
   "liveMonthly": {
     "basis": "estimated net using the FX ledger\u2019s conversion rate and fee allowance",
-    "lastClose": "2026-12-07",
+    "lastClose": "2026-12-09",
     "rows": [
       {
         "month": "2026-11",
@@ -224,7 +212,7 @@
       },
       {
         "month": "2026-12",
-        "returnPct": -1.3247
+        "returnPct": -1.3212
       }
     ],
     "riskNormalized": true
