@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T12:18:01.670856+00:00",
+  "lastUpdated": "2026-12-08T22:48:01.982037+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -29,9 +29,18 @@
     {
       "symbol": "GERRARD",
       "direction": "Long",
-      "zone": "40,850 - 41,210",
-      "stop": "40,000",
+      "zone": "39,180 - 39,560",
+      "stop": "37,500",
       "targets": "42,450 / 46,950 / 54,450",
+      "conviction": 3,
+      "status": "Waiting"
+    },
+    {
+      "symbol": "RONALDO",
+      "direction": "Long",
+      "zone": "42,950 - 43,400",
+      "stop": "42,200",
+      "targets": "44,400 / 49,400 / 54,450",
       "conviction": 3,
       "status": "Waiting"
     },
@@ -683,5 +692,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $47,983"
+  "priceNote": "Unrealised P&L marked at $47,552"
 }
