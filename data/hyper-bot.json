@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T00:56:01.311279+00:00",
+  "lastUpdated": "2026-12-09T11:36:02.064775+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -32,6 +32,15 @@
       "zone": "42,950 - 43,400",
       "stop": "42,200",
       "targets": "44,400 / 48,700 / 54,450",
+      "conviction": 3,
+      "status": "Waiting"
+    },
+    {
+      "symbol": "AGUERO",
+      "direction": "Short",
+      "zone": "48,700 - 49,150",
+      "stop": "50,130",
+      "targets": "47,600 / 46,250 / 40,950",
       "conviction": 3,
       "status": "Waiting"
     },
@@ -683,5 +692,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $47,439"
+  "priceNote": "Unrealised P&L marked at $48,706"
 }
