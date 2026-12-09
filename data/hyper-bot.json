@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T16:22:01.951440+00:00",
+  "lastUpdated": "2026-12-09T20:08:01.313135+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -32,6 +32,15 @@
       "zone": "42,950 - 43,400",
       "stop": "42,200",
       "targets": "44,400 / 48,700 / 54,450",
+      "conviction": 3,
+      "status": "Waiting"
+    },
+    {
+      "symbol": "GRIEZMANN",
+      "direction": "Long",
+      "zone": "46,200 - 46,700",
+      "stop": "45,650",
+      "targets": "47,550 / 48,700",
       "conviction": 3,
       "status": "Waiting"
     },
@@ -701,5 +710,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $50,555"
+  "priceNote": "Unrealised P&L marked at $50,400"
 }
