@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T16:18:01.480730+00:00",
+  "lastUpdated": "2026-12-09T16:22:01.951440+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -38,9 +38,9 @@
     {
       "symbol": "VILLA",
       "direction": "Short",
-      "zone": "51,150 - 52,000",
-      "stop": "53,500",
-      "targets": "49,600 / 48,700 / 39,100",
+      "zone": "50,900 - 51,900",
+      "stop": "52,400",
+      "targets": "50,100 / 49,100 / 39,100",
       "conviction": 3,
       "status": "Waiting"
     },
@@ -56,9 +56,9 @@
     {
       "symbol": "DROGBA",
       "direction": "Short",
-      "zone": "57,350 - 58,200",
-      "stop": "59,800",
-      "targets": "55,100 / 49,600 / 39,100",
+      "zone": "58,800 - 59,700",
+      "stop": "60,250",
+      "targets": "57,950 / 55,200 / 39,100",
       "conviction": 3,
       "status": "Waiting"
     }
@@ -701,5 +701,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $50,638"
+  "priceNote": "Unrealised P&L marked at $50,555"
 }
