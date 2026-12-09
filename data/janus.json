@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-09T00:30:01.816391+00:00",
+  "lastUpdated": "2026-12-09T00:35:02.619282+00:00",
   "basis": "Live own funds · combined momentum + fade book · shown at the $100k standard size",
   "positions": [
     {
       "symbol": "BTW",
       "direction": "Long",
       "entry": "1.262",
-      "current": "1.766",
+      "current": "1.778",
       "size": "$1,350",
-      "pnl": "+$539",
-      "pnlNum": 539.17,
+      "pnl": "+$552",
+      "pnlNum": 551.9,
       "stop": "1.01",
       "targets": "5.05"
     },
@@ -17,70 +17,70 @@
       "symbol": "1000PEPE",
       "direction": "Long",
       "entry": "0.00276034",
-      "current": "0.003715",
+      "current": "0.003724",
       "size": "$1,763",
-      "pnl": "+$610",
-      "pnlNum": 609.89,
+      "pnl": "+$616",
+      "pnlNum": 615.64,
       "stop": "-"
     },
     {
       "symbol": "ENA",
       "direction": "Long",
       "entry": "0.08419",
-      "current": "0.11155",
+      "current": "0.11179",
       "size": "$1,729",
-      "pnl": "+$562",
-      "pnlNum": 561.78,
+      "pnl": "+$567",
+      "pnlNum": 566.71,
       "stop": "-"
     },
     {
       "symbol": "BTC",
       "direction": "Short",
       "entry": "61,733",
-      "current": "47,427",
+      "current": "47,364",
       "size": "$2,409",
-      "pnl": "+$558",
-      "pnlNum": 558.3,
+      "pnl": "+$561",
+      "pnlNum": 560.78,
       "stop": "77,151"
     },
     {
       "symbol": "ETH",
       "direction": "Short",
       "entry": "1,733",
-      "current": "1,432",
+      "current": "1,431",
       "size": "$1,912",
-      "pnl": "+$332",
-      "pnlNum": 332.21,
+      "pnl": "+$333",
+      "pnlNum": 333.15,
       "stop": "2,166"
     },
     {
       "symbol": "XRP",
       "direction": "Short",
       "entry": "0.9396",
-      "current": "0.7895",
+      "current": "0.7901",
       "size": "$1,907",
-      "pnl": "+$305",
-      "pnlNum": 304.65,
+      "pnl": "+$303",
+      "pnlNum": 303.43,
       "stop": "1.174"
     },
     {
       "symbol": "SOL",
       "direction": "Short",
       "entry": "71.96",
-      "current": "59.88",
+      "current": "59.91",
       "size": "$1,810",
-      "pnl": "+$304",
-      "pnlNum": 303.93,
+      "pnl": "+$303",
+      "pnlNum": 303.17,
       "stop": "89.94"
     },
     {
       "symbol": "ADA",
       "direction": "Short",
       "entry": "0.1458",
-      "current": "0.1278",
+      "current": "0.1279",
       "size": "$1,654",
-      "pnl": "+$204",
-      "pnlNum": 204.15,
+      "pnl": "+$203",
+      "pnlNum": 203.02,
       "stop": "0.18225"
     },
     {
@@ -97,30 +97,30 @@
       "symbol": "JCT",
       "direction": "Short",
       "entry": "0.001578",
-      "current": "0.000871",
+      "current": "0.00091",
       "size": "$201",
-      "pnl": "+$90",
-      "pnlNum": 89.9,
+      "pnl": "+$85",
+      "pnlNum": 84.94,
       "stop": "0.0019725"
     },
     {
       "symbol": "NEAR",
       "direction": "Short",
       "entry": "3.022",
-      "current": "2.943",
+      "current": "2.946",
       "size": "$1,148",
-      "pnl": "+$30",
-      "pnlNum": 29.86,
+      "pnl": "+$29",
+      "pnlNum": 28.72,
       "stop": "3.776"
     },
     {
       "symbol": "HYPE",
       "direction": "Long",
       "entry": "63.04",
-      "current": "59.6",
+      "current": "59.68",
       "size": "$1,398",
-      "pnl": "-$76",
-      "pnlNum": -76.15,
+      "pnl": "-$75",
+      "pnlNum": -74.51,
       "stop": "47.29"
     }
   ],
@@ -272,9 +272,9 @@
         1.05,
         4.22,
         3.78,
-        2.89
+        2.91
       ],
-      "ytd": 76.41,
+      "ytd": 76.44,
       "isLive": true
     }
   ],
