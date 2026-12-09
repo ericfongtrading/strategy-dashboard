@@ -1,7 +1,20 @@
 {
-  "lastUpdated": "2026-12-08T14:40:04Z",
+  "lastUpdated": "2026-12-09T04:40:03Z",
   "basis": "Recent trades and open positions use recorded IB execution. Closed trade P&L is gross before commissions and fees. Timestamps are HKT.",
   "recentTrades": [
+    {
+      "date": "2026-12-09 11:08",
+      "entryDate": "2026-12-09 09:38",
+      "symbol": "P1",
+      "direction": "Short",
+      "entry": "3,773.5",
+      "exit": "3,787.3",
+      "pnl": "-$276",
+      "pnlNum": -276.0,
+      "rMultiple": "",
+      "note": "stop loss \u00b7 IB gross",
+      "source": "IB recorded fills"
+    },
     {
       "date": "2026-12-08 22:04",
       "entryDate": "2026-12-08 21:30",
@@ -115,19 +128,6 @@
       "exit": "3,673.5",
       "pnl": "+$937",
       "pnlNum": 937.0,
-      "rMultiple": "",
-      "note": "rule a blue line \u00b7 IB gross",
-      "source": "IB recorded fills"
-    },
-    {
-      "date": "2026-12-04 12:31",
-      "entryDate": "2026-12-04 10:38",
-      "symbol": "P1",
-      "direction": "Short",
-      "entry": "3,733.2",
-      "exit": "3,713.4",
-      "pnl": "+$396",
-      "pnlNum": 396.0,
       "rMultiple": "",
       "note": "rule a blue line \u00b7 IB gross",
       "source": "IB recorded fills"
@@ -285,7 +285,7 @@
   "modelVersion": "gc.h4_daily5.20261101",
   "liveMonthly": {
     "basis": "gross before commissions and fees",
-    "lastClose": "2026-12-08",
+    "lastClose": "2026-12-09",
     "rows": [
       {
         "month": "2026-11",
@@ -293,7 +293,7 @@
       },
       {
         "month": "2026-12",
-        "returnPct": -1.4058
+        "returnPct": -1.6182
       }
     ]
   }
