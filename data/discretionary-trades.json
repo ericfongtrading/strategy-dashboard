@@ -6,12 +6,34 @@
       "symbol": "ES",
       "name": "S&P 500 Futures",
       "direction": "Short",
-      "entryDate": "1 September",
+      "timeframe": "Weekly",
+      "entryLabel": "7,657 · 1 September",
       "entryPrice": 7657,
       "currentPrice": 7223,
       "size": 1,
       "pointValueUsd": 50,
-      "target": 5650
+      "shortTermTarget": "5,650",
+      "longTermTarget": "Potential bull-cycle high",
+      "chart": "/charts/es-swing-trade-v1.png",
+      "thesis": "ES reached a long-term weekly trend line drawn from the 1970s. During the week of 10 August, price tested the red resistance line and then rejected it. RSI and MACD had also been making lower highs for months as price pushed upward, adding bearish momentum divergence to the reversal thesis.",
+      "methods": ["Long-term trend line", "RSI bearish divergence", "MACD bearish divergence", "Weekly price action"]
+    },
+    {
+      "id": "gc-long-01",
+      "symbol": "GC",
+      "name": "Gold Futures",
+      "direction": "Long",
+      "timeframe": "4-hour",
+      "entryLabel": "26 November & 4 December · avg 3,636",
+      "entryPrice": 3636,
+      "currentPrice": null,
+      "size": null,
+      "pointValueUsd": 100,
+      "shortTermTarget": "3,950–4,000",
+      "longTermTarget": "5,000 or new all-time high",
+      "chart": "/charts/gc-swing-trade-v1.png",
+      "thesis": "Long GC from two entries marked on the 4-hour chart. The setup uses the November washout and recovery structure, with an average entry at 3,636. The short-term objective is the 3,950–4,000 zone; the longer-term objective is 5,000 or a new all-time high.",
+      "methods": ["Elliott wave", "Fibonacci levels", "Exchange data", "Technical indicators for entry precision"]
     }
   ]
 }
