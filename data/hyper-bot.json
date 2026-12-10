@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T17:02:01.937756+00:00",
+  "lastUpdated": "2026-12-10T23:40:01.579280+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -29,10 +29,10 @@
       "symbol": "KAKA",
       "direction": "Long",
       "entry": "47,609",
-      "current": "47,690",
+      "current": "47,083",
       "size": "1 BTC",
-      "pnl": "+$81",
-      "pnlNum": 81,
+      "pnl": "-$526",
+      "pnlNum": -526,
       "stop": "46,650",
       "targets": "48,650 / 50,100 / 54,450",
       "realized": "-",
@@ -46,15 +46,6 @@
       "zone": "40,700 - 41,600",
       "stop": "40,400",
       "targets": "43,000 / 44,400 / 46,100",
-      "conviction": 3,
-      "status": "Waiting"
-    },
-    {
-      "symbol": "RONALDO",
-      "direction": "Long",
-      "zone": "42,950 - 43,400",
-      "stop": "42,200",
-      "targets": "44,400 / 48,700 / 54,450",
       "conviction": 3,
       "status": "Waiting"
     },
@@ -724,5 +715,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $47,690"
+  "priceNote": "Unrealised P&L marked at $47,083"
 }
