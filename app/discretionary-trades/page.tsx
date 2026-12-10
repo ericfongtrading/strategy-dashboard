@@ -54,7 +54,9 @@ export default function DiscretionaryTradesPage() {
                   ES reached a long-term weekly trend line drawn from the 1970s. During the week of
                   10 August, price tested the red resistance line and then rejected it. The short was
                   entered after that rejection was confirmed. The setup is a potential bull-cycle high,
-                  with a downside objective roughly 2,000 points below entry.
+                  with a downside objective roughly 2,000 points below entry. RSI and MACD had also
+                  been making lower highs for months as price pushed upward, adding bearish momentum
+                  divergence to the reversal thesis.
                 </p>
               </div>
 
