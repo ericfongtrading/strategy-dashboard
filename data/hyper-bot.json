@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T08:10:02.221293+00:00",
+  "lastUpdated": "2026-12-10T09:10:02.434885+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -27,6 +27,15 @@
   "positions": [],
   "plans": [
     {
+      "symbol": "ETOO",
+      "direction": "Long",
+      "zone": "40,700 - 41,800",
+      "stop": "39,900",
+      "targets": "43,000 / 44,400 / 46,100",
+      "conviction": 3,
+      "status": "Waiting"
+    },
+    {
       "symbol": "RONALDO",
       "direction": "Long",
       "zone": "42,950 - 43,400",
@@ -48,7 +57,7 @@
       "symbol": "ZOLA",
       "direction": "Short",
       "zone": "49,250 - 50,000",
-      "stop": "50,900",
+      "stop": "50,700",
       "targets": "47,550 / 46,300 / 40,950",
       "conviction": 3,
       "status": "Waiting"
@@ -719,5 +728,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $48,399"
+  "priceNote": "Unrealised P&L marked at $47,493"
 }
