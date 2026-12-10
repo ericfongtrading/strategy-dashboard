@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T09:10:02.434885+00:00",
+  "lastUpdated": "2026-12-10T09:12:01.876866+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -29,8 +29,8 @@
     {
       "symbol": "ETOO",
       "direction": "Long",
-      "zone": "40,700 - 41,800",
-      "stop": "39,900",
+      "zone": "40,700 - 41,600",
+      "stop": "40,400",
       "targets": "43,000 / 44,400 / 46,100",
       "conviction": 3,
       "status": "Waiting"
@@ -728,5 +728,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $47,493"
+  "priceNote": "Unrealised P&L marked at $47,606"
 }
