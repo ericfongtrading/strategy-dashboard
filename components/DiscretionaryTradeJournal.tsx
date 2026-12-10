@@ -46,7 +46,7 @@ export function DiscretionaryTradeJournal() {
                 <div className="p-6">
                   <div className="flex items-start justify-between gap-4">
                     <div>
-                      <div className="text-[11px] uppercase tracking-[0.16em] text-muted">{trade.timeframe} · futures</div>
+                      <div className="text-[11px] uppercase tracking-[0.16em] text-muted">{trade.timeframe} · {trade.market}</div>
                       <h2 className="mt-1 text-2xl font-bold text-white">{trade.symbol}</h2>
                       <p className="text-sm text-muted">{trade.name}</p>
                     </div>

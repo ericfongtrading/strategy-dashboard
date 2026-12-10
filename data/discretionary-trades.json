@@ -5,6 +5,7 @@
       "id": "es-short-01",
       "symbol": "ES",
       "name": "S&P 500 Futures",
+      "market": "Futures",
       "direction": "Short",
       "timeframe": "Weekly",
       "entryLabel": "7,657 · 1 September",
@@ -22,6 +23,7 @@
       "id": "gc-long-01",
       "symbol": "GC",
       "name": "Gold Futures",
+      "market": "Futures",
       "direction": "Long",
       "timeframe": "4-hour",
       "entryLabel": "26 November & 4 December · avg 3,636",
@@ -34,6 +36,42 @@
       "chart": "/charts/gc-swing-trade-v1.png",
       "thesis": "Long GC from two entries marked on the 4-hour chart. The setup uses the November washout and recovery structure, with an average entry at 3,636. The short-term objective is the 3,950–4,000 zone; the longer-term objective is 5,000 or a new all-time high.",
       "methods": ["Elliott wave", "Fibonacci levels", "Exchange data", "Technical indicators for entry precision"]
+    },
+    {
+      "id": "ng-long-01",
+      "symbol": "NG",
+      "name": "Natural Gas Futures",
+      "market": "Futures",
+      "direction": "Long",
+      "timeframe": "4-hour",
+      "entryLabel": "3.515 · 8 December",
+      "entryPrice": 3.515,
+      "currentPrice": null,
+      "size": null,
+      "pointValueUsd": 10000,
+      "shortTermTarget": "4.80",
+      "longTermTarget": "4.80",
+      "chart": "/charts/ng-swing-trade-v1.png",
+      "thesis": "Long NG futures from 3.515 on 8 December. The 4-hour chart formed a cup-and-handle pattern, aligned with a bullish weekly structure and a failed bearish setup.",
+      "methods": ["4-hour cup and handle", "Weekly bullish structure", "Failed bearish pattern", "Technical entry precision"]
+    },
+    {
+      "id": "nflx-long-01",
+      "symbol": "NFLX",
+      "name": "Netflix, Inc.",
+      "market": "Equity",
+      "direction": "Long",
+      "timeframe": "Weekly",
+      "entryLabel": "58.17 · 23 November",
+      "entryPrice": 58.17,
+      "currentPrice": null,
+      "size": null,
+      "pointValueUsd": 1,
+      "shortTermTarget": "70",
+      "longTermTarget": "90–100 on confirmed wedge breakout",
+      "chart": "/charts/nflx-swing-trade-v1.png",
+      "thesis": "Long NFLX from 58.17 on 23 November, trading a descending wedge at a weekly support zone. RSI divergence supports the reversal thesis. The first objective is 70; a confirmed wedge breakout opens a 90–100 target zone.",
+      "methods": ["Descending wedge", "Weekly support zone", "RSI divergence", "Breakout confirmation"]
     }
   ]
 }

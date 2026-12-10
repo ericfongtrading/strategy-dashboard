@@ -6,6 +6,7 @@ import { strategies } from '@/lib/strategies';
 import { StrategyCard } from '@/components/StrategyCard';
 import { StrategyModal } from '@/components/StrategyModal';
 import type { Strategy } from '@/lib/strategies';
+import tradeBook from '@/data/discretionary-trades.json';
 
 export default function Home() {
   const [selected, setSelected] = useState<Strategy | null>(null);
@@ -68,7 +69,7 @@ export default function Home() {
           <section>
             <div className="flex items-baseline gap-3 mb-5">
               <h2 className="text-xl font-bold text-white">Discretionary Trades</h2>
-              <span className="text-sm text-muted">1 open position</span>
+              <span className="text-sm text-muted">{tradeBook.trades.length} open positions</span>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
               <Link
@@ -83,12 +84,12 @@ export default function Home() {
                   </div>
                   <span className="shrink-0 inline-flex items-center gap-1.5 rounded-full border border-warn/30 bg-warn/10 px-2.5 py-0.5 text-[11px] font-medium text-warn">
                     <span className="relative flex h-1.5 w-1.5"><span className="pulse-dot absolute inline-flex h-full w-full rounded-full bg-current opacity-75" /><span className="relative inline-flex rounded-full h-1.5 w-1.5 bg-current" /></span>
-                    1 open
+                    {tradeBook.trades.length} open
                   </span>
                 </div>
                 <p className="text-sm text-white/70 leading-relaxed flex-1">Technical-analysis swing trades held from days to months across index futures, commodities, stocks and crypto.</p>
                 <div className="border-t border-border pt-4 flex items-center justify-between text-xs text-muted">
-                  <span>ES · S&amp;P Futures</span>
+                  <span>Multi-asset swing book</span>
                   <span className="text-white group-hover:text-accent transition-colors">View trade journal</span>
                 </div>
               </Link>
