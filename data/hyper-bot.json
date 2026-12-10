@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T15:08:01.564579+00:00",
+  "lastUpdated": "2026-12-10T17:02:01.937756+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -24,7 +24,21 @@
       "sub": "rules written from its own trades"
     }
   ],
-  "positions": [],
+  "positions": [
+    {
+      "symbol": "KAKA",
+      "direction": "Long",
+      "entry": "47,609",
+      "current": "47,690",
+      "size": "1 BTC",
+      "pnl": "+$81",
+      "pnlNum": 81,
+      "stop": "46,650",
+      "targets": "48,650 / 50,100 / 54,450",
+      "realized": "-",
+      "open": "100%"
+    }
+  ],
   "plans": [
     {
       "symbol": "ETOO",
@@ -50,15 +64,6 @@
       "zone": "45,500 - 45,960",
       "stop": "44,600",
       "targets": "46,950 / 48,650 / 54,450",
-      "conviction": 3,
-      "status": "Waiting"
-    },
-    {
-      "symbol": "KAKA",
-      "direction": "Long",
-      "zone": "47,150 - 47,700",
-      "stop": "46,650",
-      "targets": "48,650 / 50,100 / 54,450",
       "conviction": 3,
       "status": "Waiting"
     },
@@ -719,5 +724,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $47,403"
+  "priceNote": "Unrealised P&L marked at $47,690"
 }
