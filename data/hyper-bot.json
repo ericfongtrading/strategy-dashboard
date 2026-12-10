@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T01:08:01.939148+00:00",
+  "lastUpdated": "2026-12-10T08:10:02.221293+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -41,6 +41,15 @@
       "zone": "46,200 - 46,700",
       "stop": "45,650",
       "targets": "47,550 / 48,700",
+      "conviction": 3,
+      "status": "Waiting"
+    },
+    {
+      "symbol": "ZOLA",
+      "direction": "Short",
+      "zone": "49,250 - 50,000",
+      "stop": "50,900",
+      "targets": "47,550 / 46,300 / 40,950",
       "conviction": 3,
       "status": "Waiting"
     },
@@ -710,5 +719,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $49,723"
+  "priceNote": "Unrealised P&L marked at $48,399"
 }
