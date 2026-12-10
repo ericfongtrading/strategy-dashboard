@@ -69,7 +69,7 @@ export function DiscretionaryTradeJournal() {
                     <div><div className="text-[11px] uppercase tracking-wider text-muted">Entry</div><div className="mt-1 font-semibold text-white">{trade.entryPrice.toLocaleString()}</div></div>
                     <div><div className="text-[11px] uppercase tracking-wider text-muted">Short-term target</div><div className="mt-1 font-semibold text-good">{trade.shortTermTarget}</div></div>
                   </div>
-                  <div className="mt-4 flex items-center justify-between text-xs text-muted"><span>{pnl ? `${signedNumber(pnl.points)} pts · ${pnl.dollars >= 0 ? '+' : ''}${money.format(pnl.dollars)}` : move ? `${signedNumber(move.points)} · ${signedNumber(move.percentage)}%` : 'Open details'}</span><span className="text-white">View trade</span></div>
+                  <div className="mt-4 flex items-center justify-between text-xs text-muted"><span>{pnl && move ? `${pnl.dollars >= 0 ? '+' : ''}${money.format(pnl.dollars)} · ${signedNumber(move.percentage)}%` : move ? `${signedNumber(move.points)} · ${signedNumber(move.percentage)}%` : 'Open details'}</span><span className="text-white">View trade</span></div>
                 </div>
               </button>
             );
@@ -111,7 +111,7 @@ function TradeModal({ trade, onClose }: { trade: Trade; onClose: () => void }) {
                 <Metric label="Entry dates" value={trade.entryLabel} />
                 <Metric label="Short-term" value={trade.shortTermTarget} good />
                 <Metric label="Long-term" value={trade.longTermTarget} good />
-                {pnl ? <><Metric label="Current price" value={trade.currentPrice!.toLocaleString()} /><Metric label="Unrealized P&L" value={`${pnl.dollars >= 0 ? '+' : ''}${money.format(pnl.dollars)}`} good={pnl.dollars >= 0} /></> : move ? <><Metric label="Current price" value={trade.currentPrice!.toLocaleString()} /><Metric label="Unrealized move" value={`${signedNumber(move.points)} · ${signedNumber(move.percentage)}%`} good={move.points >= 0} /></> : <Metric label="Current mark" value="To be updated" />}
+                {pnl && move ? <><Metric label="Current price" value={trade.currentPrice!.toLocaleString()} /><Metric label="Unrealized P&L" value={`${pnl.dollars >= 0 ? '+' : ''}${money.format(pnl.dollars)} · ${signedNumber(move.percentage)}%`} good={pnl.dollars >= 0} /></> : move ? <><Metric label="Current price" value={trade.currentPrice!.toLocaleString()} /><Metric label="Unrealized move" value={`${signedNumber(move.points)} · ${signedNumber(move.percentage)}%`} good={move.points >= 0} /></> : <Metric label="Current mark" value="To be updated" />}
               </dl>
               {!pnl && <p className="mt-6 border-t border-border pt-4 text-xs leading-relaxed text-muted">Position size has not been supplied, so the journal shows the marked move and percentage return rather than dollar P&amp;L.</p>}
             </div>
