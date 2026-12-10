@@ -61,6 +61,16 @@ export default function Home() {
               {ml.map((s) => (
                 <StrategyCard key={s.id} s={s} onClick={() => setSelected(s)} />
               ))}
+            </div>
+          </section>
+
+          {/* Discretionary Trades */}
+          <section>
+            <div className="flex items-baseline gap-3 mb-5">
+              <h2 className="text-xl font-bold text-white">Discretionary Trades</h2>
+              <span className="text-sm text-muted">1 open position</span>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
               <Link
                 href="/discretionary-trades"
                 className="strategy-card text-left rounded-xl border border-border bg-bg-card p-6 flex flex-col gap-5 group"
