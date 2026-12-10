@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import Link from 'next/link';
 import { strategies } from '@/lib/strategies';
 import { StrategyCard } from '@/components/StrategyCard';
 import { StrategyModal } from '@/components/StrategyModal';
@@ -60,6 +61,27 @@ export default function Home() {
               {ml.map((s) => (
                 <StrategyCard key={s.id} s={s} onClick={() => setSelected(s)} />
               ))}
+              <Link
+                href="/discretionary-trades"
+                className="strategy-card text-left rounded-xl border border-border bg-bg-card p-6 flex flex-col gap-5 group"
+              >
+                <div className="flex items-start justify-between gap-2">
+                  <div>
+                    <div className="text-[11px] font-medium text-muted uppercase tracking-wider mb-1">Active positions</div>
+                    <h3 className="text-2xl font-bold text-white">Discretionary Trades</h3>
+                    <div className="text-sm text-muted mt-0.5">Multi-asset swing book</div>
+                  </div>
+                  <span className="shrink-0 inline-flex items-center gap-1.5 rounded-full border border-warn/30 bg-warn/10 px-2.5 py-0.5 text-[11px] font-medium text-warn">
+                    <span className="relative flex h-1.5 w-1.5"><span className="pulse-dot absolute inline-flex h-full w-full rounded-full bg-current opacity-75" /><span className="relative inline-flex rounded-full h-1.5 w-1.5 bg-current" /></span>
+                    1 open
+                  </span>
+                </div>
+                <p className="text-sm text-white/70 leading-relaxed flex-1">Technical-analysis swing trades held from days to months across index futures, commodities, stocks and crypto.</p>
+                <div className="border-t border-border pt-4 flex items-center justify-between text-xs text-muted">
+                  <span>ES · S&amp;P Futures</span>
+                  <span className="text-white group-hover:text-accent transition-colors">View trade journal</span>
+                </div>
+              </Link>
             </div>
           </section>
 
