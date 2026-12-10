@@ -1,7 +1,17 @@
 {
-  "lastUpdated": "2026-12-08T08:40:04Z",
+  "lastUpdated": "2026-12-10T08:40:04Z",
   "basis": "Recent trades use the IB ledger. net of recorded IB commissions and fees.",
   "recentTrades": [
+    {
+      "date": "2026-12-10",
+      "symbol": "MNQ",
+      "direction": "Short",
+      "entry": "26,735.25",
+      "exit": "26,805",
+      "pnl": "-$281.44",
+      "pnlNum": -281.44,
+      "note": "Actual IB fill \u00b7 TBS \u00b7 2 MNQ \u00b7 net"
+    },
     {
       "date": "2026-12-08",
       "symbol": "MNQ",
@@ -40,16 +50,6 @@
       "exit": "26,252.75",
       "pnl": "-$131.72",
       "pnlNum": -131.72,
-      "note": "Actual IB fill \u00b7 OSR \u00b7 1 MNQ \u00b7 net"
-    },
-    {
-      "date": "2026-11-24",
-      "symbol": "MNQ",
-      "direction": "Long",
-      "entry": "27,057.75",
-      "exit": "26,780",
-      "pnl": "-$556.72",
-      "pnlNum": -556.72,
       "note": "Actual IB fill \u00b7 OSR \u00b7 1 MNQ \u00b7 net"
     }
   ],
@@ -193,7 +193,7 @@
   "monthlyNote": "Model-only results for the modified four-sleeve 1/1/1/1 research allocation. Monthly return = monthly net P&L / fixed $27,412.87 portfolio capital; values are additive and do not compound. The capital reserves $6,800 for each of four possible MNQ sleeve positions plus the mean drawdown buffer. Sharpe uses the complete daily calendar including zero-P&L days.",
   "liveMonthly": {
     "basis": "net of recorded IB commissions and fees",
-    "lastClose": "2026-12-08",
+    "lastClose": "2026-12-10",
     "rows": [
       {
         "month": "2026-11",
@@ -201,7 +201,7 @@
       },
       {
         "month": "2026-12",
-        "returnPct": -0.3187
+        "returnPct": -0.8084
       }
     ]
   }
