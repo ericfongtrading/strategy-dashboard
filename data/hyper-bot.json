@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T23:40:01.579280+00:00",
+  "lastUpdated": "2026-12-10T23:58:02.023511+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -29,10 +29,10 @@
       "symbol": "KAKA",
       "direction": "Long",
       "entry": "47,609",
-      "current": "47,083",
+      "current": "46,906",
       "size": "1 BTC",
-      "pnl": "-$526",
-      "pnlNum": -526,
+      "pnl": "-$703",
+      "pnlNum": -703,
       "stop": "46,650",
       "targets": "48,650 / 50,100 / 54,450",
       "realized": "-",
@@ -46,6 +46,15 @@
       "zone": "40,700 - 41,600",
       "stop": "40,400",
       "targets": "43,000 / 44,400 / 46,100",
+      "conviction": 3,
+      "status": "Waiting"
+    },
+    {
+      "symbol": "INZAGHI",
+      "direction": "Long",
+      "zone": "44,850 - 45,300",
+      "stop": "43,950",
+      "targets": "46,950 / 48,650 / 54,450",
       "conviction": 3,
       "status": "Waiting"
     },
@@ -715,5 +724,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $47,083"
+  "priceNote": "Unrealised P&L marked at $46,906"
 }
