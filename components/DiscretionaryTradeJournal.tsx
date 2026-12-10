@@ -16,6 +16,18 @@ function pnlFor(trade: Trade) {
   return { points, dollars: points * trade.pointValueUsd };
 }
 
+function moveFor(trade: Trade) {
+  if (trade.currentPrice === null) return null;
+  const points = trade.direction === 'Short'
+    ? trade.entryPrice - trade.currentPrice
+    : trade.currentPrice - trade.entryPrice;
+  return { points, percentage: (points / trade.entryPrice) * 100 };
+}
+
+function signedNumber(value: number) {
+  return `${value >= 0 ? '+' : ''}${value.toLocaleString('en-US', { maximumFractionDigits: 3 })}`;
+}
+
 export function DiscretionaryTradeJournal() {
   const [selected, setSelected] = useState<Trade | null>(null);
 
@@ -39,6 +51,7 @@ export function DiscretionaryTradeJournal() {
         <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
           {tradeBook.trades.map((trade) => {
             const pnl = pnlFor(trade);
+            const move = moveFor(trade);
             const isLong = trade.direction === 'Long';
             return (
               <button key={trade.id} onClick={() => setSelected(trade)} className="strategy-card overflow-hidden rounded-2xl border border-border bg-bg-card text-left">
@@ -56,7 +69,7 @@ export function DiscretionaryTradeJournal() {
                     <div><div className="text-[11px] uppercase tracking-wider text-muted">Entry</div><div className="mt-1 font-semibold text-white">{trade.entryPrice.toLocaleString()}</div></div>
                     <div><div className="text-[11px] uppercase tracking-wider text-muted">Short-term target</div><div className="mt-1 font-semibold text-good">{trade.shortTermTarget}</div></div>
                   </div>
-                  <div className="mt-4 flex items-center justify-between text-xs text-muted"><span>{pnl ? `${pnl.points >= 0 ? '+' : ''}${pnl.points.toLocaleString()} pts · ${pnl.dollars >= 0 ? '+' : ''}${money.format(pnl.dollars)}` : 'Open details'}</span><span className="text-white">View trade</span></div>
+                  <div className="mt-4 flex items-center justify-between text-xs text-muted"><span>{pnl ? `${signedNumber(pnl.points)} pts · ${pnl.dollars >= 0 ? '+' : ''}${money.format(pnl.dollars)}` : move ? `${signedNumber(move.points)} · ${signedNumber(move.percentage)}%` : 'Open details'}</span><span className="text-white">View trade</span></div>
                 </div>
               </button>
             );
@@ -72,6 +85,7 @@ export function DiscretionaryTradeJournal() {
 
 function TradeModal({ trade, onClose }: { trade: Trade; onClose: () => void }) {
   const pnl = pnlFor(trade);
+  const move = moveFor(trade);
   const isLong = trade.direction === 'Long';
   return (
     <div className="modal-overlay fixed inset-0 z-50 flex items-end bg-black/75 p-0 md:items-center md:justify-center md:p-6" onClick={onClose}>
@@ -97,9 +111,9 @@ function TradeModal({ trade, onClose }: { trade: Trade; onClose: () => void }) {
                 <Metric label="Entry dates" value={trade.entryLabel} />
                 <Metric label="Short-term" value={trade.shortTermTarget} good />
                 <Metric label="Long-term" value={trade.longTermTarget} good />
-                {pnl ? <><Metric label="Current price" value={trade.currentPrice!.toLocaleString()} /><Metric label="Unrealized P&L" value={`${pnl.dollars >= 0 ? '+' : ''}${money.format(pnl.dollars)}`} good={pnl.dollars >= 0} /></> : <Metric label="Current mark" value="To be updated" />}
+                {pnl ? <><Metric label="Current price" value={trade.currentPrice!.toLocaleString()} /><Metric label="Unrealized P&L" value={`${pnl.dollars >= 0 ? '+' : ''}${money.format(pnl.dollars)}`} good={pnl.dollars >= 0} /></> : move ? <><Metric label="Current price" value={trade.currentPrice!.toLocaleString()} /><Metric label="Unrealized move" value={`${signedNumber(move.points)} · ${signedNumber(move.percentage)}%`} good={move.points >= 0} /></> : <Metric label="Current mark" value="To be updated" />}
               </dl>
-              {!pnl && <p className="mt-6 border-t border-border pt-4 text-xs leading-relaxed text-muted">Position size and current mark have not been supplied, so no unrealized P&amp;L is displayed.</p>}
+              {!pnl && <p className="mt-6 border-t border-border pt-4 text-xs leading-relaxed text-muted">Position size has not been supplied, so the journal shows the marked move and percentage return rather than dollar P&amp;L.</p>}
             </div>
           </div>
         </div>
