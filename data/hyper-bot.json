@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T11:06:01.706272+00:00",
+  "lastUpdated": "2026-12-10T14:22:02.831461+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -20,7 +20,7 @@
     },
     {
       "label": "Lessons Learned",
-      "value": "130",
+      "value": "131",
       "sub": "rules written from its own trades"
     }
   ],
@@ -54,28 +54,19 @@
       "status": "Waiting"
     },
     {
-      "symbol": "ZOLA",
-      "direction": "Short",
-      "zone": "49,250 - 50,000",
-      "stop": "50,700",
-      "targets": "47,550 / 46,300 / 40,950",
-      "conviction": 3,
-      "status": "Waiting"
-    },
-    {
-      "symbol": "VILLA",
-      "direction": "Short",
-      "zone": "50,900 - 51,900",
-      "stop": "52,400",
-      "targets": "50,100 / 49,100 / 39,100",
+      "symbol": "KAKA",
+      "direction": "Long",
+      "zone": "47,150 - 47,700",
+      "stop": "46,650",
+      "targets": "48,650 / 50,100 / 54,450",
       "conviction": 3,
       "status": "Waiting"
     },
     {
       "symbol": "BATISTUTA",
       "direction": "Short",
-      "zone": "53,700 - 54,700",
-      "stop": "55,150",
+      "zone": "54,450 - 55,400",
+      "stop": "55,900",
       "targets": "53,100 / 50,450 / 40,950",
       "conviction": 3,
       "status": "Waiting"
@@ -728,5 +719,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $47,883"
+  "priceNote": "Unrealised P&L marked at $48,332"
 }
