@@ -1,21 +1,21 @@
 {
-  "lastUpdated": "2026-12-11T01:54:01.289776+00:00",
+  "lastUpdated": "2026-12-11T03:02:02.028917+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
       "label": "Cumulative P&L",
-      "value": "+$3,299",
+      "value": "+$2,223",
       "tone": "good",
-      "sub": "53 trades, 1 BTC each"
+      "sub": "54 trades, 1 BTC each"
     },
     {
       "label": "Win Rate",
-      "value": "60%",
-      "sub": "32W / 21L"
+      "value": "59%",
+      "sub": "32W / 22L"
     },
     {
       "label": "Profit Factor",
-      "value": "1.12",
+      "value": "1.08",
       "sub": "gross win / gross loss"
     },
     {
@@ -24,21 +24,7 @@
       "sub": "rules written from its own trades"
     }
   ],
-  "positions": [
-    {
-      "symbol": "KAKA",
-      "direction": "Long",
-      "entry": "47,609",
-      "current": "47,141",
-      "size": "1 BTC",
-      "pnl": "-$468",
-      "pnlNum": -468,
-      "stop": "46,650",
-      "targets": "48,650 / 50,100 / 54,450",
-      "realized": "-",
-      "open": "100%"
-    }
-  ],
+  "positions": [],
   "plans": [
     {
       "symbol": "ETOO",
@@ -87,6 +73,18 @@
     }
   ],
   "recentTrades": [
+    {
+      "date": "2026-12-11",
+      "entryDate": "2026-12-10",
+      "symbol": "KAKA",
+      "direction": "Long",
+      "entry": "47,609",
+      "exit": "46,533",
+      "pnl": "-$1,076",
+      "pnlNum": -1076,
+      "rMultiple": "-1.12R",
+      "note": "Stopped out"
+    },
     {
       "date": "2026-12-05",
       "entryDate": "2026-12-05",
@@ -724,5 +722,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $47,141"
+  "priceNote": "Unrealised P&L marked at $46,442"
 }
