@@ -1,7 +1,20 @@
 {
-  "lastUpdated": "2026-12-10T18:40:04Z",
+  "lastUpdated": "2026-12-11T00:40:04Z",
   "basis": "Recent trades and open positions use recorded IB execution. Closed trade P&L is gross before commissions and fees. Timestamps are HKT.",
   "recentTrades": [
+    {
+      "date": "2026-12-11 07:22",
+      "entryDate": "2026-12-10 23:52",
+      "symbol": "P1",
+      "direction": "Short",
+      "entry": "3,764.2",
+      "exit": "3,704.0",
+      "pnl": "+$1,204",
+      "pnlNum": 1204.0,
+      "rMultiple": "",
+      "note": "recovery exit \u00b7 IB gross",
+      "source": "IB recorded fills"
+    },
     {
       "date": "2026-12-10 23:39",
       "entryDate": "2026-12-10 23:17",
@@ -118,31 +131,28 @@
       "rMultiple": "",
       "note": "stop loss \u00b7 IB gross",
       "source": "IB recorded fills"
-    },
-    {
-      "date": "2026-12-04 21:31",
-      "entryDate": "2026-12-04 21:07",
-      "symbol": "P2",
-      "direction": "Short",
-      "entry": "3,659.2",
-      "exit": "3,711.6",
-      "pnl": "-$1,047",
-      "pnlNum": -1047.0,
-      "rMultiple": "",
-      "note": "stop loss \u00b7 IB gross",
-      "source": "IB recorded fills"
     }
   ],
   "positions": [
     {
+      "symbol": "P2",
+      "direction": "Short",
+      "entry": "3,693.5",
+      "current": "3,680.9",
+      "size": "2 MGC",
+      "pnl": "+$252",
+      "pnlNum": 252.0,
+      "open": "2026-12-11 07:47 HKT"
+    },
+    {
       "symbol": "P1",
       "direction": "Short",
-      "entry": "3,764.2",
-      "current": "3,739.7",
+      "entry": "3,697.4",
+      "current": "3,680.9",
       "size": "2 MGC",
-      "pnl": "+$490",
-      "pnlNum": 490.0,
-      "open": "2026-12-10 23:52 HKT"
+      "pnl": "+$330",
+      "pnlNum": 330.0,
+      "open": "2026-12-11 07:33 HKT"
     }
   ],
   "monthlyReturns": [
@@ -296,7 +306,7 @@
   "modelVersion": "gc.h4_daily5.20261101",
   "liveMonthly": {
     "basis": "gross before commissions and fees",
-    "lastClose": "2026-12-10",
+    "lastClose": "2026-12-11",
     "rows": [
       {
         "month": "2026-11",
@@ -304,7 +314,7 @@
       },
       {
         "month": "2026-12",
-        "returnPct": -1.9267
+        "returnPct": -1.0003
       }
     ]
   }
