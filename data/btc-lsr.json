@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T01:55:03Z",
+  "lastUpdated": "2026-12-11T01:55:02Z",
   "basis": "Card metrics and monthlyReturns are the strategy signal record, 40% of equity per signal, unlevered, mark-to-market daily. Headline CAGR 26.0% is measured from the first signal (2022-12-21); the same curve compounds at 20.2% from 2022-01-01 and 16.7% from 2014. Trade 54 entered on 2026-11-22 at 60,078 and closed on 2026-12-03 at its fixed 5% stop, 57,074. Trading live since 2025-04-10; live fills are recorded separately with exchange order IDs.",
   "recentTrades": [
     {
@@ -125,10 +125,10 @@
       "symbol": "BTC",
       "direction": "Long",
       "entry": "59,983",
-      "current": "48,872",
+      "current": "47,185",
       "size": "40% eq",
-      "pnl": "-18.5%",
-      "pnlNum": -18.5
+      "pnl": "-21.3%",
+      "pnlNum": -21.3
     }
   ],
   "monthlyReturns": [
@@ -218,9 +218,9 @@
         2.99,
         -3.48,
         -10.72,
-        -7.18
+        -8.31
       ],
-      "ytd": -4.6,
+      "ytd": -5.8,
       "isLive": true
     }
   ]
