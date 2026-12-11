@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T04:08:01.128889+00:00",
+  "lastUpdated": "2026-12-11T04:10:01.653396+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -42,33 +42,6 @@
       "stop": "55,900",
       "targets": "53,100 / 50,450 / 40,950",
       "conviction": 3,
-      "status": "Waiting"
-    },
-    {
-      "symbol": "ETOO",
-      "direction": "Long",
-      "zone": "40,700 - 41,600",
-      "stop": "40,400",
-      "targets": "43,000 / 44,400 / 46,100",
-      "conviction": 0,
-      "status": "Waiting"
-    },
-    {
-      "symbol": "INZAGHI",
-      "direction": "Long",
-      "zone": "44,850 - 45,460",
-      "stop": "44,300",
-      "targets": "46,950 / 48,650 / 54,450",
-      "conviction": 0,
-      "status": "Waiting"
-    },
-    {
-      "symbol": "DROGBA",
-      "direction": "Short",
-      "zone": "58,800 - 59,700",
-      "stop": "60,250",
-      "targets": "57,950 / 55,200 / 39,100",
-      "conviction": 0,
       "status": "Waiting"
     }
   ],
@@ -722,5 +695,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $46,720"
+  "priceNote": "Unrealised P&L marked at $46,778"
 }
