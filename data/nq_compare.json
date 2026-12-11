@@ -1,7 +1,7 @@
 {
   "schema": "nq4.dashboard.1",
   "version": "nq4-cci05-v1",
-  "updated_utc": "2026-12-11T15:31:01.551237+00:00",
+  "updated_utc": "2026-12-11T15:32:02.035184+00:00",
   "legacy_entries_disabled": true,
   "allocation": [
     {
@@ -33,6 +33,50 @@
   "lanes": {
     "theoretical": {
       "records": [
+        {
+          "position_id": "fa63914eebd6b4c42136",
+          "signal_id": "85a47f6efe82a394551f",
+          "version": "nq4-cci05-v1",
+          "source": "canonical_signal_model_reconstruction",
+          "sleeve": "OSR",
+          "venue": "theoretical",
+          "status": "OPEN",
+          "side": 1,
+          "revision": 0,
+          "instrument": "NQ signal / MNQ model",
+          "unit": "MNQ",
+          "entry_utc": "2026-12-11T15:31:00+00:00",
+          "exit_utc": null,
+          "updated_utc": "2026-12-11T15:32:02.035184+00:00",
+          "size": 1,
+          "remaining": 1,
+          "entry": 26249.25,
+          "exit": null,
+          "stop": 25722.25,
+          "target": null,
+          "gross_usd": 0.0,
+          "fees_usd": 0.61,
+          "swap_usd": 0.0,
+          "initial_risk_usd": 1054.0,
+          "entry_reference": 26248.0,
+          "exit_reference": null,
+          "entry_bid": null,
+          "entry_ask": null,
+          "nq_mid": null,
+          "venue_mid": null,
+          "quote_age_ms": null,
+          "exit_quote_age_ms": null,
+          "model_origin": "RECONSTRUCTED_FROM_RECORDED_SIGNAL",
+          "model_policy": "recorded-canonical-signal-core-fill-v1",
+          "model_exit_reason": "",
+          "net_usd": -0.61,
+          "net_r": -0.0005787476280834915,
+          "entry_slippage_pts": null,
+          "exit_slippage_pts": null,
+          "basis_pts": null,
+          "entry_spread_pts": null,
+          "planned_stop_risk_usd": 1054.0
+        },
         {
           "position_id": "5cb57189a519946c635d",
           "signal_id": "a2a31824d99b63c07f2a",
@@ -457,7 +501,7 @@
           "unit": "MNQ",
           "entry_utc": "2026-11-18T14:36:00+00:00",
           "exit_utc": "2026-11-18T15:00:00+00:00",
-          "updated_utc": "2026-12-11T15:31:01.551237+00:00",
+          "updated_utc": "2026-12-11T15:32:02.035184+00:00",
           "size": 2,
           "remaining": 0,
           "entry": 27150.25,
@@ -624,7 +668,7 @@
           "unit": "MNQ",
           "entry_utc": "2026-11-10T15:57:00+00:00",
           "exit_utc": "2026-11-10T16:00:00+00:00",
-          "updated_utc": "2026-12-11T15:31:01.551237+00:00",
+          "updated_utc": "2026-12-11T15:32:02.035184+00:00",
           "size": 2,
           "remaining": 0,
           "entry": 27733.25,
@@ -668,7 +712,7 @@
           "unit": "MNQ",
           "entry_utc": "2026-11-09T17:38:00+00:00",
           "exit_utc": "2026-11-09T19:00:00+00:00",
-          "updated_utc": "2026-12-11T15:31:01.551237+00:00",
+          "updated_utc": "2026-12-11T15:32:02.035184+00:00",
           "size": 2,
           "remaining": 0,
           "entry": 27959.5,
@@ -712,7 +756,7 @@
           "unit": "MNQ",
           "entry_utc": "2026-11-06T17:37:00+00:00",
           "exit_utc": "2026-11-06T18:57:00+00:00",
-          "updated_utc": "2026-12-11T15:31:01.551237+00:00",
+          "updated_utc": "2026-12-11T15:32:02.035184+00:00",
           "size": 2,
           "remaining": 0,
           "entry": 27088.5,
@@ -756,7 +800,7 @@
           "unit": "MNQ",
           "entry_utc": "2026-11-04T18:47:00+00:00",
           "exit_utc": "2026-11-04T19:00:00+00:00",
-          "updated_utc": "2026-12-11T15:31:01.551237+00:00",
+          "updated_utc": "2026-12-11T15:32:02.035184+00:00",
           "size": 2,
           "remaining": 0,
           "entry": 28630.0,
@@ -800,7 +844,7 @@
           "unit": "MNQ",
           "entry_utc": "2026-11-04T15:31:00+00:00",
           "exit_utc": "2026-11-04T20:56:00+00:00",
-          "updated_utc": "2026-12-11T15:31:01.551237+00:00",
+          "updated_utc": "2026-12-11T15:32:02.035184+00:00",
           "size": 1,
           "remaining": 0,
           "entry": 28800.25,
@@ -844,7 +888,7 @@
           "unit": "MNQ",
           "entry_utc": "2026-11-03T16:33:00+00:00",
           "exit_utc": "2026-11-03T17:08:00+00:00",
-          "updated_utc": "2026-12-11T15:31:01.551237+00:00",
+          "updated_utc": "2026-12-11T15:32:02.035184+00:00",
           "size": 2,
           "remaining": 0,
           "entry": 28302.25,
@@ -888,7 +932,7 @@
           "unit": "MNQ",
           "entry_utc": "2026-11-03T04:30:00+00:00",
           "exit_utc": "2026-11-03T04:40:00+00:00",
-          "updated_utc": "2026-12-11T15:31:01.551237+00:00",
+          "updated_utc": "2026-12-11T15:32:02.035184+00:00",
           "size": 1,
           "remaining": 0,
           "entry": 28185.75,
@@ -932,7 +976,7 @@
           "unit": "MNQ",
           "entry_utc": "2026-11-02T18:05:00+00:00",
           "exit_utc": "2026-11-02T18:41:00+00:00",
-          "updated_utc": "2026-12-11T15:31:01.551237+00:00",
+          "updated_utc": "2026-12-11T15:32:02.035184+00:00",
           "size": 1,
           "remaining": 0,
           "entry": 28582.75,
@@ -964,10 +1008,10 @@
         }
       ],
       "source_present": true,
-      "errors": 1,
-      "state": "DATA_ERROR",
-      "heartbeat_utc": "2026-12-11T15:31:01.052673+00:00",
-      "data_final_utc": "2026-12-11T15:30:00+00:00",
+      "errors": 0,
+      "state": "OBSERVING",
+      "heartbeat_utc": "2026-12-11T15:32:02.035184+00:00",
+      "data_final_utc": "2026-12-11T15:31:00+00:00",
       "halt_reasons": [],
       "pilot_hold": false,
       "broker_connected": null,
@@ -975,17 +1019,58 @@
       "warmup_verified": true,
       "summary": {
         "closed": 22,
-        "open": 0,
+        "open": 1,
         "measured": 22,
-        "net_usd": null,
+        "net_usd": -3955.26,
         "gross_usd": -3915.0,
         "swap_usd": 0.0,
         "fees_usd": 40.26
       },
-      "model_reference_state": "DATA_WAIT"
+      "model_reference_state": "READY"
     },
     "ib": {
       "records": [
+        {
+          "position_id": "6e5212ca3348d568fad1",
+          "signal_id": "85a47f6efe82a394551f",
+          "version": "nq4-cci05-v1",
+          "source": null,
+          "sleeve": "OSR",
+          "venue": "ib",
+          "status": "OPEN",
+          "side": 1,
+          "revision": 0,
+          "instrument": "MNQ20261218",
+          "unit": "MNQ",
+          "entry_utc": "2026-12-11T15:31:02+00:00",
+          "exit_utc": null,
+          "updated_utc": "2026-12-11T15:31:04.323449+00:00",
+          "size": 1.0,
+          "remaining": 1.0,
+          "entry": 26251.25,
+          "exit": null,
+          "stop": 25722.25,
+          "target": null,
+          "gross_usd": 0,
+          "fees_usd": 0.61,
+          "swap_usd": 0.0,
+          "initial_risk_usd": 1058.0,
+          "entry_reference": 26246.25,
+          "exit_reference": null,
+          "entry_bid": 26245.5,
+          "entry_ask": 26246.25,
+          "nq_mid": 26245.75,
+          "venue_mid": 26245.875,
+          "quote_age_ms": 1007.2104930877686,
+          "exit_quote_age_ms": null,
+          "net_usd": -0.61,
+          "net_r": -0.0005765595463137996,
+          "entry_slippage_pts": 5.0,
+          "exit_slippage_pts": null,
+          "basis_pts": -0.125,
+          "entry_spread_pts": 0.75,
+          "planned_stop_risk_usd": 1048.0
+        },
         {
           "position_id": "05a39b2a71302d936803",
           "signal_id": "a2a31824d99b63c07f2a",
@@ -1810,16 +1895,18 @@
       "source_present": true,
       "errors": 0,
       "state": "ACTIVE",
-      "heartbeat_utc": "2026-12-11T15:31:01.052673+00:00",
-      "data_final_utc": "2026-12-11T15:30:00+00:00",
-      "halt_reasons": [],
+      "heartbeat_utc": "2026-12-11T15:32:00.731474+00:00",
+      "data_final_utc": "2026-12-11T15:31:00+00:00",
+      "halt_reasons": [
+        "VENUE_RECOVERY_NOT_VERIFIED"
+      ],
       "pilot_hold": false,
       "broker_connected": true,
-      "armed": true,
+      "armed": false,
       "warmup_verified": true,
       "summary": {
         "closed": 20,
-        "open": 0,
+        "open": 1,
         "measured": 20,
         "net_usd": -4676.320000000001,
         "gross_usd": -4638.5,
@@ -2654,7 +2741,7 @@
       "errors": 0,
       "journal_projection": "CURRENT",
       "state": "ACTIVE",
-      "heartbeat_utc": "2026-12-11T15:31:04.600662+00:00",
+      "heartbeat_utc": "2026-12-11T15:32:04.715219+00:00",
       "data_final_utc": null,
       "halt_reasons": [],
       "pilot_hold": false,
@@ -2679,76 +2766,457 @@
     "68dc05126e12913c4be3": "EXPIRED_NO_SEND"
   },
   "model_reference": {
-    "state": "DATA_WAIT",
+    "state": "READY",
     "policy": "recorded-canonical-signal-core-fill-v1",
     "origin": "RECONSTRUCTED_FROM_RECORDED_SIGNAL",
-    "records": 9,
+    "records": 10,
     "unpaired_signals": 2,
-    "checked_utc": "2026-12-11T15:31:01.551237+00:00",
+    "checked_utc": "2026-12-11T15:32:02.035184+00:00",
     "fill_model": {
       "slippage_points_per_side": 1.045,
       "commission_usd_per_mnq_side": 0.61,
       "tie": "stop"
     },
-    "error_count": 1
+    "error_count": 0
   },
   "paired_entries_enabled": null,
   "entry_policy": "INDEPENDENT_VENUES",
   "venue_entries_enabled": {
-    "IB": false,
+    "IB": true,
     "FTMO": true
   },
   "matched_execution": {
     "schema": "nq.matched-execution.3",
     "basis": "Same completed signals at equal planned stop risk",
     "reference_risk_usd": 100.0,
-    "state": "DATA_ERROR",
+    "state": "READY",
     "counts": {
       "signals": 23,
-      "matched_closed": 0,
+      "matched_closed": 19,
       "missing_record": {
-        "theoretical": 1,
-        "ib": 3,
+        "theoretical": 0,
+        "ib": 2,
         "ftmo": 3
       },
-      "waiting_for_close": 0,
+      "waiting_for_close": 1,
       "missing_costs": 0,
       "missing_risk": 0,
       "ambiguous_or_inconsistent": 0
     },
     "lanes": {
       "theoretical": {
-        "net_usd": null,
-        "gross_usd": null,
-        "fees_usd": null,
-        "swap_usd": null,
+        "net_usd": -818.7175371432542,
+        "gross_usd": -807.7045723754895,
+        "fees_usd": 11.012964767764679,
+        "swap_usd": 0.0,
         "entry_slippage_count": 0,
         "entry_slippage_pts": null,
         "exit_slippage_count": 0,
         "exit_slippage_pts": null
       },
       "ib": {
-        "net_usd": null,
-        "gross_usd": null,
-        "fees_usd": null,
-        "swap_usd": null,
-        "entry_slippage_count": 0,
-        "entry_slippage_pts": null,
+        "net_usd": -917.4173082604154,
+        "gross_usd": -906.1724923797798,
+        "fees_usd": 11.244815880635592,
+        "swap_usd": 0.0,
+        "entry_slippage_count": 19,
+        "entry_slippage_pts": 1.8026315789473684,
         "exit_slippage_count": 0,
         "exit_slippage_pts": null
       },
       "ftmo": {
-        "net_usd": null,
-        "gross_usd": null,
-        "fees_usd": null,
-        "swap_usd": null,
+        "net_usd": -817.5813900571679,
+        "gross_usd": -817.5813900571679,
+        "fees_usd": 0.0,
+        "swap_usd": 0.0,
         "entry_slippage_count": 0,
         "entry_slippage_pts": null,
         "exit_slippage_count": 0,
         "exit_slippage_pts": null
       }
     },
-    "per_signal": {}
+    "per_signal": {
+      "a2a31824d99b63c07f2a": {
+        "theoretical": {
+          "net_usd": 69.21649484536083,
+          "gross_usd": 69.84536082474227,
+          "fees_usd": 0.6288659793814433,
+          "swap_usd": 0.0
+        },
+        "ib": {
+          "net_usd": 32.64853556485355,
+          "gross_usd": 33.15899581589958,
+          "fees_usd": 0.5104602510460251,
+          "swap_usd": 0.0
+        },
+        "ftmo": {
+          "net_usd": 37.19780647384834,
+          "gross_usd": 37.19780647384834,
+          "fees_usd": 0.0,
+          "swap_usd": 0.0
+        }
+      },
+      "8c007b21f428f1a0ae0d": {
+        "theoretical": {
+          "net_usd": -102.57439446366782,
+          "gross_usd": -101.73010380622837,
+          "fees_usd": 0.8442906574394463,
+          "swap_usd": 0.0
+        },
+        "ib": {
+          "net_usd": -101.6028880866426,
+          "gross_usd": -100.72202166064982,
+          "fees_usd": 0.8808664259927798,
+          "swap_usd": 0.0
+        },
+        "ftmo": {
+          "net_usd": -97.3668256095152,
+          "gross_usd": -97.3668256095152,
+          "fees_usd": 0.0,
+          "swap_usd": 0.0
+        }
+      },
+      "31d00a7fd4a1edc34ace": {
+        "theoretical": {
+          "net_usd": -101.88354430379746,
+          "gross_usd": -101.26582278481013,
+          "fees_usd": 0.6177215189873417,
+          "swap_usd": 0.0
+        },
+        "ib": {
+          "net_usd": -101.89171974522293,
+          "gross_usd": -101.11464968152866,
+          "fees_usd": 0.7770700636942676,
+          "swap_usd": 0.0
+        },
+        "ftmo": {
+          "net_usd": -97.77743892853402,
+          "gross_usd": -97.77743892853402,
+          "fees_usd": 0.0,
+          "swap_usd": 0.0
+        }
+      },
+      "fa04a79e477a9bd734fa": {
+        "theoretical": {
+          "net_usd": 12.378280542986426,
+          "gross_usd": 12.48868778280543,
+          "fees_usd": 0.11040723981900452,
+          "swap_usd": 0.0
+        },
+        "ib": {
+          "net_usd": 12.406349206349207,
+          "gross_usd": 12.517006802721088,
+          "fees_usd": 0.11065759637188209,
+          "swap_usd": 0.0
+        },
+        "ftmo": {
+          "net_usd": 12.385210395381984,
+          "gross_usd": 12.385210395381984,
+          "fees_usd": 0.0,
+          "swap_usd": 0.0
+        }
+      },
+      "7a67b52541b072bb21f6": {
+        "theoretical": {
+          "net_usd": -52.36974789915966,
+          "gross_usd": -52.24913494809689,
+          "fees_usd": 0.12061295106277806,
+          "swap_usd": 0.0
+        },
+        "ib": {
+          "net_usd": -100.6179831097864,
+          "gross_usd": -100.49677098857427,
+          "fees_usd": 0.12121212121212122,
+          "swap_usd": 0.0
+        },
+        "ftmo": {
+          "net_usd": -52.44684895442193,
+          "gross_usd": -52.44684895442193,
+          "fees_usd": 0.0,
+          "swap_usd": 0.0
+        }
+      },
+      "b0034dd133974713a363": {
+        "theoretical": {
+          "net_usd": -33.7501187648456,
+          "gross_usd": -33.634204275534444,
+          "fees_usd": 0.1159144893111639,
+          "swap_usd": 0.0
+        },
+        "ib": {
+          "net_usd": -12.800777453838679,
+          "gross_usd": -12.682215743440233,
+          "fees_usd": 0.1185617103984451,
+          "swap_usd": 0.0
+        },
+        "ftmo": {
+          "net_usd": -34.02166843766312,
+          "gross_usd": -34.02166843766312,
+          "fees_usd": 0.0,
+          "swap_usd": 0.0
+        }
+      },
+      "1a3980349f537c597f70": {
+        "theoretical": {
+          "net_usd": -53.29520295202952,
+          "gross_usd": -53.18265682656826,
+          "fees_usd": 0.11254612546125461,
+          "swap_usd": 0.0
+        },
+        "ib": {
+          "net_usd": -51.45286506469501,
+          "gross_usd": -51.34011090573013,
+          "fees_usd": 0.11275415896487985,
+          "swap_usd": 0.0
+        },
+        "ftmo": {
+          "net_usd": -51.57760220876909,
+          "gross_usd": -51.57760220876909,
+          "fees_usd": 0.0,
+          "swap_usd": 0.0
+        }
+      },
+      "17f097730a6b28216080": {
+        "theoretical": {
+          "net_usd": 89.28125,
+          "gross_usd": 90.234375,
+          "fees_usd": 0.953125,
+          "swap_usd": 0.0
+        },
+        "ib": {
+          "net_usd": 87.32539682539682,
+          "gross_usd": 88.2936507936508,
+          "fees_usd": 0.9682539682539683,
+          "swap_usd": 0.0
+        },
+        "ftmo": {
+          "net_usd": 90.85543749169243,
+          "gross_usd": 90.85543749169243,
+          "fees_usd": 0.0,
+          "swap_usd": 0.0
+        }
+      },
+      "ee34e263118bea8f074e": {
+        "theoretical": {
+          "net_usd": -101.5340206185567,
+          "gross_usd": -101.03092783505154,
+          "fees_usd": 0.5030927835051546,
+          "swap_usd": 0.0
+        },
+        "ib": {
+          "net_usd": -141.1638655462185,
+          "gross_usd": -140.65126050420167,
+          "fees_usd": 0.5126050420168067,
+          "swap_usd": 0.0
+        },
+        "ftmo": {
+          "net_usd": -102.50434241549901,
+          "gross_usd": -102.50434241549901,
+          "fees_usd": 0.0,
+          "swap_usd": 0.0
+        }
+      },
+      "0387b16ca67b8584d5ff": {
+        "theoretical": {
+          "net_usd": -102.01081081081081,
+          "gross_usd": -101.35135135135135,
+          "fees_usd": 0.6594594594594595,
+          "swap_usd": 0.0
+        },
+        "ib": {
+          "net_usd": -105.66204986149584,
+          "gross_usd": -104.98614958448753,
+          "fees_usd": 0.6759002770083102,
+          "swap_usd": 0.0
+        },
+        "ftmo": {
+          "net_usd": -101.18421279147277,
+          "gross_usd": -101.18421279147277,
+          "fees_usd": 0.0,
+          "swap_usd": 0.0
+        }
+      },
+      "9bfb6b4c426abb4cd09a": {
+        "theoretical": {
+          "net_usd": 28.96087352138307,
+          "gross_usd": 29.071883530482257,
+          "fees_usd": 0.11101000909918107,
+          "swap_usd": 0.0
+        },
+        "ib": {
+          "net_usd": 27.314806378132115,
+          "gross_usd": 27.425968109339408,
+          "fees_usd": 0.1111617312072893,
+          "swap_usd": 0.0
+        },
+        "ftmo": {
+          "net_usd": 27.340032058754712,
+          "gross_usd": 27.340032058754712,
+          "fees_usd": 0.0,
+          "swap_usd": 0.0
+        }
+      },
+      "81e5a0fbb414ac034d13": {
+        "theoretical": {
+          "net_usd": -10.596923076923076,
+          "gross_usd": -9.846153846153847,
+          "fees_usd": 0.7507692307692307,
+          "swap_usd": 0.0
+        },
+        "ib": {
+          "net_usd": -7.124223602484472,
+          "gross_usd": -6.366459627329193,
+          "fees_usd": 0.7577639751552795,
+          "swap_usd": 0.0
+        },
+        "ftmo": {
+          "net_usd": -11.298579598958389,
+          "gross_usd": -11.298579598958389,
+          "fees_usd": 0.0,
+          "swap_usd": 0.0
+        }
+      },
+      "64c53a7f2310d64d7e62": {
+        "theoretical": {
+          "net_usd": -16.71559633027523,
+          "gross_usd": -15.596330275229358,
+          "fees_usd": 1.1192660550458715,
+          "swap_usd": 0.0
+        },
+        "ib": {
+          "net_usd": -8.576744186046513,
+          "gross_usd": -7.441860465116279,
+          "fees_usd": 1.1348837209302325,
+          "swap_usd": 0.0
+        },
+        "ftmo": {
+          "net_usd": -9.148790059927764,
+          "gross_usd": -9.148790059927764,
+          "fees_usd": 0.0,
+          "swap_usd": 0.0
+        }
+      },
+      "4af3ff4c5c0c82be7a89": {
+        "theoretical": {
+          "net_usd": -101.57293868921776,
+          "gross_usd": -101.05708245243129,
+          "fees_usd": 0.5158562367864693,
+          "swap_usd": 0.0
+        },
+        "ib": {
+          "net_usd": -110.29067245119306,
+          "gross_usd": -109.76138828633405,
+          "fees_usd": 0.5292841648590022,
+          "swap_usd": 0.0
+        },
+        "ftmo": {
+          "net_usd": -98.32819626014931,
+          "gross_usd": -98.32819626014931,
+          "fees_usd": 0.0,
+          "swap_usd": 0.0
+        }
+      },
+      "073dd6ff75f933e31ef4": {
+        "theoretical": {
+          "net_usd": 11.399141630901287,
+          "gross_usd": 12.446351931330472,
+          "fees_usd": 1.0472103004291846,
+          "swap_usd": 0.0
+        },
+        "ib": {
+          "net_usd": 20.070484581497798,
+          "gross_usd": 21.145374449339208,
+          "fees_usd": 1.0748898678414096,
+          "swap_usd": 0.0
+        },
+        "ftmo": {
+          "net_usd": 17.84274802066519,
+          "gross_usd": 17.84274802066519,
+          "fees_usd": 0.0,
+          "swap_usd": 0.0
+        }
+      },
+      "d8e4a883b3d2ac8ac980": {
+        "theoretical": {
+          "net_usd": -45.4263431542461,
+          "gross_usd": -45.320623916811094,
+          "fees_usd": 0.10571923743500866,
+          "swap_usd": 0.0
+        },
+        "ib": {
+          "net_usd": -46.04945770065076,
+          "gross_usd": -45.94360086767896,
+          "fees_usd": 0.10585683297180043,
+          "swap_usd": 0.0
+        },
+        "ftmo": {
+          "net_usd": -46.69359939605377,
+          "gross_usd": -46.69359939605377,
+          "fees_usd": 0.0,
+          "swap_usd": 0.0
+        }
+      },
+      "08a7e0df4c28f14aa02f": {
+        "theoretical": {
+          "net_usd": -102.38461538461539,
+          "gross_usd": -101.6025641025641,
+          "fees_usd": 0.782051282051282,
+          "swap_usd": 0.0
+        },
+        "ib": {
+          "net_usd": -97.73717948717949,
+          "gross_usd": -96.9551282051282,
+          "fees_usd": 0.782051282051282,
+          "swap_usd": 0.0
+        },
+        "ftmo": {
+          "net_usd": -99.2956329241296,
+          "gross_usd": -99.2956329241296,
+          "fees_usd": 0.0,
+          "swap_usd": 0.0
+        }
+      },
+      "b864400955011d731d77": {
+        "theoretical": {
+          "net_usd": -103.93650793650794,
+          "gross_usd": -102.64550264550265,
+          "fees_usd": 1.291005291005291,
+          "swap_usd": 0.0
+        },
+        "ib": {
+          "net_usd": -105.1584699453552,
+          "gross_usd": -103.82513661202186,
+          "fees_usd": 1.3333333333333333,
+          "swap_usd": 0.0
+        },
+        "ftmo": {
+          "net_usd": -99.67732884400179,
+          "gross_usd": -99.67732884400179,
+          "fees_usd": 0.0,
+          "swap_usd": 0.0
+        }
+      },
+      "76df324cef56c7b421d2": {
+        "theoretical": {
+          "net_usd": -101.90281329923273,
+          "gross_usd": -101.27877237851662,
+          "fees_usd": 0.6240409207161125,
+          "swap_usd": 0.0
+        },
+        "ib": {
+          "net_usd": -107.05398457583547,
+          "gross_usd": -106.426735218509,
+          "fees_usd": 0.6272493573264781,
+          "swap_usd": 0.0
+        },
+        "ftmo": {
+          "net_usd": -101.88155806841482,
+          "gross_usd": -101.88155806841482,
+          "fees_usd": 0.0,
+          "swap_usd": 0.0
+        }
+      }
+    }
   },
   "archive_path": "data/nq_compare_archive_20261101T160524Z.json",
   "osr_paper": {
@@ -2756,14 +3224,14 @@
     "mode": "PAPER_OBSERVE_ONLY",
     "orders_possible": false,
     "healthy": false,
-    "state": "DATA_WAIT",
+    "state": "VALIDATION_WAITING_FOR_SAME_SNAPSHOT",
     "validator_state": "WAITING_FOR_SAME_SNAPSHOT",
-    "data_error": "Waiting for required volatility/regime history",
-    "heartbeat_utc": "2026-12-11T15:31:00.362820+00:00",
-    "last_bar_utc": "2026-12-11T15:29:00+00:00",
+    "data_error": null,
+    "heartbeat_utc": "2026-12-11T15:32:03.479219+00:00",
+    "last_bar_utc": "2026-12-11T15:30:00+00:00",
     "position": null,
     "summary": {
-      "reads": 40,
+      "reads": 41,
       "trades": 10,
       "net_usd": -535.1185200000002,
       "wins": 5,
@@ -3019,6 +3487,24 @@
         "reason": "15:55 ET",
         "gross_usd": 143.0,
         "cost_usd": 3.311852,
+        "origin": "FORWARD"
+      },
+      {
+        "id": "OSR:2026-12-11",
+        "day": "2026-12-11",
+        "side": 1,
+        "size": 1,
+        "unit": "MNQ",
+        "signal_utc": "2026-12-11T15:31:00+00:00",
+        "entry_utc": "2026-12-11T15:31:00+00:00",
+        "entry_t": 29950051,
+        "signal_vwap": 25978.009783530153,
+        "paper_only": true,
+        "status": "PENDING",
+        "exit": null,
+        "exit_t": null,
+        "exit_utc": null,
+        "net_usd": null,
         "origin": "FORWARD"
       }
     ],
@@ -4214,6 +4700,36 @@
         "regime_provisional": true,
         "read_hash": "ed2d38b121d9312ad991d4981f4702fc84c2c1cc9539cc93d98ce08996f4fae4",
         "origin": "BACKFILLED_REPLAY"
+      },
+      {
+        "day": "2026-12-11",
+        "read_t": 29950050,
+        "read_utc": "2026-12-11T15:31:00+00:00",
+        "coverage": {
+          "expected": 991,
+          "present": 991,
+          "missing": 0,
+          "seeded": 0,
+          "contracts": [
+            "NQ20261218"
+          ],
+          "ready": true,
+          "missing_ranges": []
+        },
+        "qualifies": true,
+        "take": true,
+        "side": 1,
+        "distance_pct": 1.0364158713980585,
+        "vwap": 25978.009783530153,
+        "vol_ratio": 0.9480212103726849,
+        "busy": false,
+        "regime": "BOTH_BEAR",
+        "why": "take",
+        "data_ready": true,
+        "regime_asof": "2026-12-10",
+        "regime_provisional": true,
+        "read_hash": "49a1dbda1f3935b0f274c41d41ecbb36f581f6a6572948f47b7ee5a96328893a",
+        "origin": "FORWARD"
       }
     ],
     "missing_expected_bars": 0,
@@ -4237,6 +4753,6 @@
       "trades": 0
     },
     "ready_for_live_review": false,
-    "validation_updated_utc": "2026-12-11T15:30:10.719751+00:00"
+    "validation_updated_utc": "2026-12-11T15:31:07.505739+00:00"
   }
 }
