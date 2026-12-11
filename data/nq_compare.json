@@ -1,7 +1,7 @@
 {
   "schema": "nq4.dashboard.1",
   "version": "nq4-cci05-v1",
-  "updated_utc": "2026-12-11T20:56:02.042379+00:00",
+  "updated_utc": "2026-12-11T20:57:01.188047+00:00",
   "legacy_entries_disabled": true,
   "allocation": [
     {
@@ -539,7 +539,7 @@
           "unit": "MNQ",
           "entry_utc": "2026-11-18T14:36:00+00:00",
           "exit_utc": "2026-11-18T15:00:00+00:00",
-          "updated_utc": "2026-12-11T20:56:02.042379+00:00",
+          "updated_utc": "2026-12-11T20:57:01.188047+00:00",
           "size": 2,
           "remaining": 0,
           "entry": 27150.25,
@@ -706,7 +706,7 @@
           "unit": "MNQ",
           "entry_utc": "2026-11-10T15:57:00+00:00",
           "exit_utc": "2026-11-10T16:00:00+00:00",
-          "updated_utc": "2026-12-11T20:56:02.042379+00:00",
+          "updated_utc": "2026-12-11T20:57:01.188047+00:00",
           "size": 2,
           "remaining": 0,
           "entry": 27733.25,
@@ -750,7 +750,7 @@
           "unit": "MNQ",
           "entry_utc": "2026-11-09T17:38:00+00:00",
           "exit_utc": "2026-11-09T19:00:00+00:00",
-          "updated_utc": "2026-12-11T20:56:02.042379+00:00",
+          "updated_utc": "2026-12-11T20:57:01.188047+00:00",
           "size": 2,
           "remaining": 0,
           "entry": 27959.5,
@@ -794,7 +794,7 @@
           "unit": "MNQ",
           "entry_utc": "2026-11-06T17:37:00+00:00",
           "exit_utc": "2026-11-06T18:57:00+00:00",
-          "updated_utc": "2026-12-11T20:56:02.042379+00:00",
+          "updated_utc": "2026-12-11T20:57:01.188047+00:00",
           "size": 2,
           "remaining": 0,
           "entry": 27088.5,
@@ -838,7 +838,7 @@
           "unit": "MNQ",
           "entry_utc": "2026-11-04T18:47:00+00:00",
           "exit_utc": "2026-11-04T19:00:00+00:00",
-          "updated_utc": "2026-12-11T20:56:02.042379+00:00",
+          "updated_utc": "2026-12-11T20:57:01.188047+00:00",
           "size": 2,
           "remaining": 0,
           "entry": 28630.0,
@@ -882,7 +882,7 @@
           "unit": "MNQ",
           "entry_utc": "2026-11-04T15:31:00+00:00",
           "exit_utc": "2026-11-04T20:56:00+00:00",
-          "updated_utc": "2026-12-11T20:56:02.042379+00:00",
+          "updated_utc": "2026-12-11T20:57:01.188047+00:00",
           "size": 1,
           "remaining": 0,
           "entry": 28800.25,
@@ -926,7 +926,7 @@
           "unit": "MNQ",
           "entry_utc": "2026-11-03T16:33:00+00:00",
           "exit_utc": "2026-11-03T17:08:00+00:00",
-          "updated_utc": "2026-12-11T20:56:02.042379+00:00",
+          "updated_utc": "2026-12-11T20:57:01.188047+00:00",
           "size": 2,
           "remaining": 0,
           "entry": 28302.25,
@@ -970,7 +970,7 @@
           "unit": "MNQ",
           "entry_utc": "2026-11-03T04:30:00+00:00",
           "exit_utc": "2026-11-03T04:40:00+00:00",
-          "updated_utc": "2026-12-11T20:56:02.042379+00:00",
+          "updated_utc": "2026-12-11T20:57:01.188047+00:00",
           "size": 1,
           "remaining": 0,
           "entry": 28185.75,
@@ -1014,7 +1014,7 @@
           "unit": "MNQ",
           "entry_utc": "2026-11-02T18:05:00+00:00",
           "exit_utc": "2026-11-02T18:41:00+00:00",
-          "updated_utc": "2026-12-11T20:56:02.042379+00:00",
+          "updated_utc": "2026-12-11T20:57:01.188047+00:00",
           "size": 1,
           "remaining": 0,
           "entry": 28582.75,
@@ -1048,8 +1048,8 @@
       "source_present": true,
       "errors": 0,
       "state": "OBSERVING",
-      "heartbeat_utc": "2026-12-11T20:56:02.042379+00:00",
-      "data_final_utc": "2026-12-11T20:55:00+00:00",
+      "heartbeat_utc": "2026-12-11T20:57:01.188047+00:00",
+      "data_final_utc": "2026-12-11T20:56:00+00:00",
       "halt_reasons": [],
       "pilot_hold": false,
       "broker_connected": null,
@@ -1068,6 +1068,47 @@
     },
     "ib": {
       "records": [
+        {
+          "position_id": "6e5212ca3348d568fad1",
+          "signal_id": "85a47f6efe82a394551f",
+          "version": "nq4-cci05-v1",
+          "source": null,
+          "sleeve": "OSR",
+          "venue": "ib",
+          "status": "CLOSED",
+          "side": 1,
+          "revision": 1,
+          "instrument": "MNQ20261218",
+          "unit": "MNQ",
+          "entry_utc": "2026-12-11T15:31:02+00:00",
+          "exit_utc": "2026-12-11T20:56:00+00:00",
+          "updated_utc": "2026-12-11T20:56:02.779478+00:00",
+          "size": 1.0,
+          "remaining": 0.0,
+          "entry": 26251.25,
+          "exit": 26330.0,
+          "stop": 25722.25,
+          "target": null,
+          "gross_usd": 157.5,
+          "fees_usd": 1.22,
+          "swap_usd": 0.0,
+          "initial_risk_usd": 1058.0,
+          "entry_reference": 26246.25,
+          "exit_reference": null,
+          "entry_bid": 26245.5,
+          "entry_ask": 26246.25,
+          "nq_mid": 26245.75,
+          "venue_mid": 26245.875,
+          "quote_age_ms": 1007.2104930877686,
+          "exit_quote_age_ms": null,
+          "net_usd": 156.28,
+          "net_r": 0.14771266540642722,
+          "entry_slippage_pts": 5.0,
+          "exit_slippage_pts": null,
+          "basis_pts": -0.125,
+          "entry_spread_pts": 0.75,
+          "planned_stop_risk_usd": 1048.0
+        },
         {
           "position_id": "d3c7504521d6d3f48f71",
           "signal_id": "e89b8014406068c6a956",
@@ -1108,47 +1149,6 @@
           "basis_pts": 0.375,
           "entry_spread_pts": 0.5,
           "planned_stop_risk_usd": 167.5
-        },
-        {
-          "position_id": "6e5212ca3348d568fad1",
-          "signal_id": "85a47f6efe82a394551f",
-          "version": "nq4-cci05-v1",
-          "source": null,
-          "sleeve": "OSR",
-          "venue": "ib",
-          "status": "OPEN",
-          "side": 1,
-          "revision": 0,
-          "instrument": "MNQ20261218",
-          "unit": "MNQ",
-          "entry_utc": "2026-12-11T15:31:02+00:00",
-          "exit_utc": null,
-          "updated_utc": "2026-12-11T15:31:04.323449+00:00",
-          "size": 1.0,
-          "remaining": 1.0,
-          "entry": 26251.25,
-          "exit": null,
-          "stop": 25722.25,
-          "target": null,
-          "gross_usd": 0,
-          "fees_usd": 0.61,
-          "swap_usd": 0.0,
-          "initial_risk_usd": 1058.0,
-          "entry_reference": 26246.25,
-          "exit_reference": null,
-          "entry_bid": 26245.5,
-          "entry_ask": 26246.25,
-          "nq_mid": 26245.75,
-          "venue_mid": 26245.875,
-          "quote_age_ms": 1007.2104930877686,
-          "exit_quote_age_ms": null,
-          "net_usd": -0.61,
-          "net_r": -0.0005765595463137996,
-          "entry_slippage_pts": 5.0,
-          "exit_slippage_pts": null,
-          "basis_pts": -0.125,
-          "entry_spread_pts": 0.75,
-          "planned_stop_risk_usd": 1048.0
         },
         {
           "position_id": "05a39b2a71302d936803",
@@ -1974,8 +1974,8 @@
       "source_present": true,
       "errors": 0,
       "state": "ACTIVE",
-      "heartbeat_utc": "2026-12-11T20:56:01.297579+00:00",
-      "data_final_utc": "2026-12-11T20:55:00+00:00",
+      "heartbeat_utc": "2026-12-11T20:56:59.731601+00:00",
+      "data_final_utc": "2026-12-11T20:56:00+00:00",
       "halt_reasons": [
         "VENUE_RECOVERY_NOT_VERIFIED"
       ],
@@ -1984,13 +1984,13 @@
       "armed": false,
       "warmup_verified": true,
       "summary": {
-        "closed": 21,
-        "open": 1,
-        "measured": 21,
-        "net_usd": -4841.04,
-        "gross_usd": -4802.0,
+        "closed": 22,
+        "open": 0,
+        "measured": 22,
+        "net_usd": -4684.76,
+        "gross_usd": -4644.5,
         "swap_usd": 0.0,
-        "fees_usd": 39.04
+        "fees_usd": 40.26
       }
     },
     "ftmo": {
@@ -2045,19 +2045,19 @@
           "venue": "ftmo",
           "status": "CLOSED",
           "side": 1,
-          "revision": 3697,
+          "revision": 3698,
           "instrument": "US100.cash",
           "unit": "lots",
           "entry_utc": "2026-12-11T15:31:02.990000+00:00",
           "exit_utc": "2026-12-11T20:56:00.506000+00:00",
-          "updated_utc": "2026-12-11T20:56:01.235819+00:00",
+          "updated_utc": "2026-12-11T20:56:06.419868+00:00",
           "size": 0.19,
           "remaining": 0.0,
           "entry": 26227.58,
           "exit": 26305.23,
           "stop": 25703.45,
           "target": null,
-          "gross_usd": 29.64,
+          "gross_usd": 14.75,
           "fees_usd": 0.0,
           "swap_usd": 0.0,
           "initial_risk_usd": 99.58,
@@ -2069,8 +2069,8 @@
           "venue_mid": 26226.955,
           "quote_age_ms": -1485.687494277954,
           "exit_quote_age_ms": null,
-          "net_usd": 29.64,
-          "net_r": 0.29765013054830286,
+          "net_usd": 14.75,
+          "net_r": 0.1481221128740711,
           "entry_slippage_pts": null,
           "exit_slippage_pts": null,
           "basis_pts": null,
@@ -2861,7 +2861,7 @@
       "errors": 0,
       "journal_projection": "CURRENT",
       "state": "ACTIVE",
-      "heartbeat_utc": "2026-12-11T20:56:04.795853+00:00",
+      "heartbeat_utc": "2026-12-11T20:57:04.146412+00:00",
       "data_final_utc": null,
       "halt_reasons": [],
       "pilot_hold": false,
@@ -2872,8 +2872,8 @@
         "closed": 21,
         "open": 0,
         "measured": 21,
-        "net_usd": -874.16,
-        "gross_usd": -874.16,
+        "net_usd": -889.0500000000001,
+        "gross_usd": -889.0500000000001,
         "swap_usd": 0.0,
         "fees_usd": 0.0
       }
@@ -2891,7 +2891,7 @@
     "origin": "RECONSTRUCTED_FROM_RECORDED_SIGNAL",
     "records": 9,
     "unpaired_signals": 2,
-    "checked_utc": "2026-12-11T20:56:02.042379+00:00",
+    "checked_utc": "2026-12-11T20:57:01.188047+00:00",
     "fill_model": {
       "slippage_points_per_side": 1.045,
       "commission_usd_per_mnq_side": 0.61,
@@ -2902,7 +2902,7 @@
   "paired_entries_enabled": null,
   "entry_policy": "INDEPENDENT_VENUES",
   "venue_entries_enabled": {
-    "IB": false,
+    "IB": true,
     "FTMO": true
   },
   "matched_execution": {
@@ -2912,22 +2912,22 @@
     "state": "READY",
     "counts": {
       "signals": 24,
-      "matched_closed": 20,
+      "matched_closed": 21,
       "missing_record": {
         "theoretical": 0,
         "ib": 2,
         "ftmo": 3
       },
-      "waiting_for_close": 1,
+      "waiting_for_close": 0,
       "missing_costs": 0,
       "missing_risk": 0,
       "ambiguous_or_inconsistent": 0
     },
     "lanes": {
       "theoretical": {
-        "net_usd": -920.9057724373719,
-        "gross_usd": -909.1751606107837,
-        "fees_usd": 11.730611826588207,
+        "net_usd": -905.8886946385104,
+        "gross_usd": -894.0423332863054,
+        "fees_usd": 11.846361352204905,
         "swap_usd": 0.0,
         "entry_slippage_count": 0,
         "entry_slippage_pts": null,
@@ -2935,18 +2935,18 @@
         "exit_slippage_pts": null
       },
       "ib": {
-        "net_usd": -1015.7576067678781,
-        "gross_usd": -1003.7844326782872,
-        "fees_usd": 11.973174089590817,
+        "net_usd": -1000.8453930274201,
+        "gross_usd": -988.7558067240888,
+        "fees_usd": 12.089586303331275,
         "swap_usd": 0.0,
-        "entry_slippage_count": 20,
-        "entry_slippage_pts": 1.625,
+        "entry_slippage_count": 21,
+        "entry_slippage_pts": 1.7857142857142858,
         "exit_slippage_count": 0,
         "exit_slippage_pts": null
       },
       "ftmo": {
-        "net_usd": -913.1798503244019,
-        "gross_usd": -913.1798503244019,
+        "net_usd": -898.3704645546658,
+        "gross_usd": -898.3704645546658,
         "fees_usd": 0.0,
         "swap_usd": 0.0,
         "entry_slippage_count": 0,
@@ -2972,6 +2972,26 @@
         "ftmo": {
           "net_usd": -95.59846026723386,
           "gross_usd": -95.59846026723386,
+          "fees_usd": 0.0,
+          "swap_usd": 0.0
+        }
+      },
+      "85a47f6efe82a394551f": {
+        "theoretical": {
+          "net_usd": 15.01707779886148,
+          "gross_usd": 15.132827324478178,
+          "fees_usd": 0.1157495256166983,
+          "swap_usd": 0.0
+        },
+        "ib": {
+          "net_usd": 14.912213740458014,
+          "gross_usd": 15.028625954198473,
+          "fees_usd": 0.11641221374045801,
+          "swap_usd": 0.0
+        },
+        "ftmo": {
+          "net_usd": 14.809385769736013,
+          "gross_usd": 14.809385769736013,
           "fees_usd": 0.0,
           "swap_usd": 0.0
         }
@@ -3367,37 +3387,16 @@
     "state": "VALIDATION_MISMATCH",
     "validator_state": "MISMATCH",
     "data_error": null,
-    "heartbeat_utc": "2026-12-11T20:56:04.126097+00:00",
-    "last_bar_utc": "2026-12-11T20:54:00+00:00",
-    "position": {
-      "id": "OSR:2026-12-11",
-      "day": "2026-12-11",
-      "side": 1,
-      "size": 1,
-      "unit": "MNQ",
-      "signal_utc": "2026-12-11T15:31:00+00:00",
-      "entry_utc": "2026-12-11T15:31:00+00:00",
-      "entry_t": 29950051,
-      "signal_vwap": 25978.009783530153,
-      "paper_only": true,
-      "status": "OPEN",
-      "exit": null,
-      "exit_t": null,
-      "exit_utc": null,
-      "net_usd": null,
-      "entry": 26248.0,
-      "contract": "NQ20261218",
-      "mark": 26295.0,
-      "mark_utc": "2026-12-11T20:55:00+00:00",
-      "origin": "FORWARD"
-    },
+    "heartbeat_utc": "2026-12-11T20:57:02.650256+00:00",
+    "last_bar_utc": "2026-12-11T20:55:00+00:00",
+    "position": null,
     "summary": {
       "reads": 41,
-      "trades": 10,
-      "net_usd": -535.1185200000002,
-      "wins": 5,
+      "trades": 11,
+      "net_usd": -373.93037200000015,
+      "wins": 6,
       "replayed_trades": 4,
-      "forward_trades": 6
+      "forward_trades": 7
     },
     "trades": [
       {
@@ -3661,15 +3660,18 @@
         "entry_t": 29950051,
         "signal_vwap": 25978.009783530153,
         "paper_only": true,
-        "status": "OPEN",
-        "exit": null,
-        "exit_t": null,
-        "exit_utc": null,
-        "net_usd": null,
+        "status": "CLOSED",
+        "exit": 26330.25,
+        "exit_t": 29950375,
+        "exit_utc": "2026-12-11T20:56:00+00:00",
+        "net_usd": 161.188148,
         "entry": 26248.0,
         "contract": "NQ20261218",
         "mark": 26295.0,
         "mark_utc": "2026-12-11T20:55:00+00:00",
+        "reason": "15:55 ET",
+        "gross_usd": 164.5,
+        "cost_usd": 3.311852,
         "origin": "FORWARD"
       }
     ],
@@ -4907,17 +4909,17 @@
     },
     "validated": {
       "reads": 38,
-      "trades": 10
+      "trades": 11
     },
     "forward_validated": {
       "reads": 19,
-      "trades": 6
+      "trades": 7
     },
     "failures": {
       "reads": 1,
       "trades": 0
     },
     "ready_for_live_review": false,
-    "validation_updated_utc": "2026-12-11T20:56:01.557030+00:00"
+    "validation_updated_utc": "2026-12-11T20:57:01.764234+00:00"
   }
 }
