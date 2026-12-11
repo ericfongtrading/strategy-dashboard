@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T03:02:02.028917+00:00",
+  "lastUpdated": "2026-12-11T03:10:02.208500+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -20,7 +20,7 @@
     },
     {
       "label": "Lessons Learned",
-      "value": "135",
+      "value": "136",
       "sub": "rules written from its own trades"
     }
   ],
@@ -38,8 +38,8 @@
     {
       "symbol": "INZAGHI",
       "direction": "Long",
-      "zone": "44,850 - 45,300",
-      "stop": "43,950",
+      "zone": "44,850 - 45,460",
+      "stop": "44,300",
       "targets": "46,950 / 48,650 / 54,450",
       "conviction": 3,
       "status": "Waiting"
@@ -722,5 +722,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $46,442"
+  "priceNote": "Unrealised P&L marked at $46,678"
 }
