@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T23:58:02.023511+00:00",
+  "lastUpdated": "2026-12-11T01:48:01.734917+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -20,7 +20,7 @@
     },
     {
       "label": "Lessons Learned",
-      "value": "132",
+      "value": "134",
       "sub": "rules written from its own trades"
     }
   ],
@@ -29,10 +29,10 @@
       "symbol": "KAKA",
       "direction": "Long",
       "entry": "47,609",
-      "current": "46,906",
+      "current": "47,110",
       "size": "1 BTC",
-      "pnl": "-$703",
-      "pnlNum": -703,
+      "pnl": "-$499",
+      "pnlNum": -499,
       "stop": "46,650",
       "targets": "48,650 / 50,100 / 54,450",
       "realized": "-",
@@ -724,5 +724,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $46,906"
+  "priceNote": "Unrealised P&L marked at $47,110"
 }
