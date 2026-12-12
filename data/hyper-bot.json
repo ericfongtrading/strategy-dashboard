@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T04:10:02.461240+00:00",
+  "lastUpdated": "2026-12-12T16:08:02.098235+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -41,6 +41,15 @@
       "zone": "45,500 - 45,960",
       "stop": "44,600",
       "targets": "46,950 / 48,650 / 54,450",
+      "conviction": 3,
+      "status": "Waiting"
+    },
+    {
+      "symbol": "SHEVCHENKO",
+      "direction": "Short",
+      "zone": "48,350 - 49,250",
+      "stop": "49,900",
+      "targets": "47,300 / 46,200 / 45,500",
       "conviction": 3,
       "status": "Waiting"
     },
@@ -704,5 +713,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $47,535"
+  "priceNote": "Unrealised P&L marked at $48,142"
 }
