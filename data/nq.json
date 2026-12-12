@@ -1,7 +1,27 @@
 {
-  "lastUpdated": "2026-12-11T08:40:06Z",
+  "lastUpdated": "2026-12-12T08:40:04Z",
   "basis": "Recent trades use the IB ledger. net of recorded IB commissions and fees.",
   "recentTrades": [
+    {
+      "date": "2026-12-12",
+      "symbol": "MNQ",
+      "direction": "Long",
+      "entry": "26,251.25",
+      "exit": "26,330",
+      "pnl": "+$156.28",
+      "pnlNum": 156.28,
+      "note": "Actual IB fill \u00b7 OSR \u00b7 1 MNQ \u00b7 net"
+    },
+    {
+      "date": "2026-12-12",
+      "symbol": "MNQ",
+      "direction": "Long",
+      "entry": "26,348.75",
+      "exit": "26,267",
+      "pnl": "-$164.72",
+      "pnlNum": -164.72,
+      "note": "Actual IB fill \u00b7 CCI_AM \u00b7 1 MNQ \u00b7 net"
+    },
     {
       "date": "2026-12-10",
       "symbol": "MNQ",
@@ -31,26 +51,6 @@
       "pnl": "-$319.94",
       "pnlNum": -319.94,
       "note": "Actual IB fill \u00b7 TBS \u00b7 2 MNQ \u00b7 net"
-    },
-    {
-      "date": "2026-12-04",
-      "symbol": "MNQ",
-      "direction": "Long",
-      "entry": "27,552.5",
-      "exit": "27,621.5",
-      "pnl": "+$136.78",
-      "pnlNum": 136.78,
-      "note": "Actual IB fill \u00b7 OSR \u00b7 1 MNQ \u00b7 net"
-    },
-    {
-      "date": "2026-11-26",
-      "symbol": "MNQ",
-      "direction": "Short",
-      "entry": "25,182.75",
-      "exit": "25,688.5",
-      "pnl": "-$1,012.72",
-      "pnlNum": -1012.72,
-      "note": "Actual IB fill \u00b7 OSR \u00b7 1 MNQ \u00b7 net"
     }
   ],
   "positions": [],
@@ -193,7 +193,7 @@
   "monthlyNote": "Model-only results for the modified four-sleeve 1/1/1/1 research allocation. Monthly return = monthly net P&L / fixed $27,412.87 portfolio capital; values are additive and do not compound. The capital reserves $6,800 for each of four possible MNQ sleeve positions plus the mean drawdown buffer. Sharpe uses the complete daily calendar including zero-P&L days.",
   "liveMonthly": {
     "basis": "net of recorded IB commissions and fees",
-    "lastClose": "2026-12-10",
+    "lastClose": "2026-12-12",
     "rows": [
       {
         "month": "2026-11",
@@ -201,7 +201,7 @@
       },
       {
         "month": "2026-12",
-        "returnPct": -0.5369
+        "returnPct": -0.5516
       }
     ]
   }
