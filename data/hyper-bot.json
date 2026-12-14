@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T02:22:01.950368+00:00",
+  "lastUpdated": "2026-12-14T12:26:02.046718+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -36,10 +36,19 @@
       "status": "Waiting"
     },
     {
+      "symbol": "PIRLO",
+      "direction": "Long",
+      "zone": "43,200 - 43,700",
+      "stop": "42,450",
+      "targets": "45,300 / 48,650 / 54,800",
+      "conviction": 3,
+      "status": "Waiting"
+    },
+    {
       "symbol": "GRIEZMANN",
       "direction": "Long",
-      "zone": "44,650 - 45,960",
-      "stop": "42,950",
+      "zone": "44,650 - 45,600",
+      "stop": "44,300",
       "targets": "48,650 / 50,850 / 54,800",
       "conviction": 3,
       "status": "Waiting"
@@ -713,5 +722,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $47,696"
+  "priceNote": "Unrealised P&L marked at $46,809"
 }
