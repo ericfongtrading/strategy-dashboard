@@ -1,21 +1,21 @@
 {
-  "lastUpdated": "2026-12-15T00:04:01.648775+00:00",
+  "lastUpdated": "2026-12-15T04:52:01.990702+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
       "label": "Cumulative P&L",
-      "value": "+$2,223",
+      "value": "+$1,071",
       "tone": "good",
-      "sub": "54 trades, 1 BTC each"
+      "sub": "55 trades, 1 BTC each"
     },
     {
       "label": "Win Rate",
-      "value": "59%",
-      "sub": "32W / 22L"
+      "value": "58%",
+      "sub": "32W / 23L"
     },
     {
       "label": "Profit Factor",
-      "value": "1.08",
+      "value": "1.04",
       "sub": "gross win / gross loss"
     },
     {
@@ -24,21 +24,7 @@
       "sub": "rules written from its own trades"
     }
   ],
-  "positions": [
-    {
-      "symbol": "GRIEZMANN",
-      "direction": "Long",
-      "entry": "45,696",
-      "current": "45,685",
-      "size": "1 BTC",
-      "pnl": "-$11",
-      "pnlNum": -11,
-      "stop": "44,563",
-      "targets": "48,650 / 50,850 / 54,500",
-      "realized": "-",
-      "open": "100%"
-    }
-  ],
+  "positions": [],
   "plans": [
     {
       "symbol": "HAALAND",
@@ -78,6 +64,18 @@
     }
   ],
   "recentTrades": [
+    {
+      "date": "2026-12-15",
+      "entryDate": "2026-12-15",
+      "symbol": "GRIEZMANN",
+      "direction": "Long",
+      "entry": "45,696",
+      "exit": "44,544",
+      "pnl": "-$1,152",
+      "pnlNum": -1152,
+      "rMultiple": "-1.02R",
+      "note": "Stopped out"
+    },
     {
       "date": "2026-12-11",
       "entryDate": "2026-12-10",
@@ -727,5 +725,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $45,685"
+  "priceNote": "Unrealised P&L marked at $44,597"
 }
