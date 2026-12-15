@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T05:08:01.811383+00:00",
+  "lastUpdated": "2026-12-15T10:56:02.124518+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -20,7 +20,7 @@
     },
     {
       "label": "Lessons Learned",
-      "value": "147",
+      "value": "148",
       "sub": "rules written from its own trades"
     }
   ],
@@ -38,18 +38,9 @@
     {
       "symbol": "PIRLO",
       "direction": "Long",
-      "zone": "43,000 - 43,700",
-      "stop": "42,450",
-      "targets": "45,300 / 48,650 / 54,800",
-      "conviction": 3,
-      "status": "Waiting"
-    },
-    {
-      "symbol": "SHEVCHENKO",
-      "direction": "Short",
-      "zone": "48,700 - 49,150",
-      "stop": "50,100",
-      "targets": "47,350 / 46,250 / 45,600",
+      "zone": "44,300 - 44,450",
+      "stop": "42,850",
+      "targets": "46,350 / 48,650 / 54,800",
       "conviction": 3,
       "status": "Waiting"
     },
@@ -725,5 +716,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $44,702"
+  "priceNote": "Unrealised P&L marked at $45,305"
 }
