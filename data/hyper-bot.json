@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T15:14:01.953613+00:00",
+  "lastUpdated": "2026-12-15T00:04:01.648775+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -24,7 +24,21 @@
       "sub": "rules written from its own trades"
     }
   ],
-  "positions": [],
+  "positions": [
+    {
+      "symbol": "GRIEZMANN",
+      "direction": "Long",
+      "entry": "45,696",
+      "current": "45,685",
+      "size": "1 BTC",
+      "pnl": "-$11",
+      "pnlNum": -11,
+      "stop": "44,563",
+      "targets": "48,650 / 50,850 / 54,500",
+      "realized": "-",
+      "open": "100%"
+    }
+  ],
   "plans": [
     {
       "symbol": "HAALAND",
@@ -41,15 +55,6 @@
       "zone": "43,000 - 43,700",
       "stop": "42,450",
       "targets": "45,300 / 48,650 / 54,800",
-      "conviction": 3,
-      "status": "Waiting"
-    },
-    {
-      "symbol": "GRIEZMANN",
-      "direction": "Long",
-      "zone": "45,450 - 45,900",
-      "stop": "44,563",
-      "targets": "48,650 / 50,850 / 54,500",
       "conviction": 3,
       "status": "Waiting"
     },
@@ -722,5 +727,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $46,835"
+  "priceNote": "Unrealised P&L marked at $45,685"
 }
