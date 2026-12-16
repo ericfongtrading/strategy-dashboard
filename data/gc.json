@@ -1,7 +1,20 @@
 {
-  "lastUpdated": "2026-12-16T10:40:04Z",
+  "lastUpdated": "2026-12-16T14:40:06Z",
   "basis": "Recent trades and open positions use recorded IB execution. Closed trade P&L is gross before commissions and fees. Timestamps are HKT.",
   "recentTrades": [
+    {
+      "date": "2026-12-16 21:50",
+      "entryDate": "2026-12-16 21:31",
+      "symbol": "P2",
+      "direction": "Short",
+      "entry": "3,646.8",
+      "exit": "3,660.7",
+      "pnl": "-$278",
+      "pnlNum": -278.0,
+      "rMultiple": "",
+      "note": "stop loss \u00b7 IB gross",
+      "source": "IB recorded fills"
+    },
     {
       "date": "2026-12-16 17:34",
       "entryDate": "2026-12-16 09:26",
@@ -118,22 +131,20 @@
       "rMultiple": "",
       "note": "stop loss \u00b7 IB gross",
       "source": "IB recorded fills"
-    },
-    {
-      "date": "2026-12-11 23:31",
-      "entryDate": "2026-12-11 23:01",
-      "symbol": "P2",
-      "direction": "Short",
-      "entry": "3,709.3",
-      "exit": "3,724.6",
-      "pnl": "-$306",
-      "pnlNum": -306.0,
-      "rMultiple": "",
-      "note": "stop loss \u00b7 IB gross",
-      "source": "IB recorded fills"
     }
   ],
-  "positions": [],
+  "positions": [
+    {
+      "symbol": "P1",
+      "direction": "Short",
+      "entry": "3,659.2",
+      "current": "3,658.4",
+      "size": "2 MGC",
+      "pnl": "+$16",
+      "pnlNum": 16.0,
+      "open": "2026-12-16 21:12 HKT"
+    }
+  ],
   "monthlyReturns": [
     {
       "year": 2019,
@@ -293,7 +304,7 @@
       },
       {
         "month": "2026-12",
-        "returnPct": -1.0965
+        "returnPct": -1.3104
       }
     ]
   }
