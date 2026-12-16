@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T10:02:02.079653+00:00",
+  "lastUpdated": "2026-12-16T10:08:01.714000+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -20,7 +20,7 @@
     },
     {
       "label": "Lessons Learned",
-      "value": "149",
+      "value": "150",
       "sub": "rules written from its own trades"
     }
   ],
@@ -29,10 +29,10 @@
       "symbol": "BERGKAMP",
       "direction": "Long",
       "entry": "43,800",
-      "current": "43,823",
+      "current": "43,793",
       "size": "1 BTC",
-      "pnl": "+$23",
-      "pnlNum": 23,
+      "pnl": "-$7",
+      "pnlNum": -7,
       "stop": "42,850",
       "targets": "45,450 / 48,650 / 54,800",
       "realized": "-",
@@ -733,5 +733,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $43,823"
+  "priceNote": "Unrealised P&L marked at $43,793"
 }
