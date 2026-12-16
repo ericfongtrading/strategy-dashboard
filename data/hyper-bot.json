@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T23:32:01.577721+00:00",
+  "lastUpdated": "2026-12-16T00:56:01.526091+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -29,11 +29,11 @@
       "symbol": "PIRLO",
       "direction": "Long",
       "entry": "44,300",
-      "current": "44,177",
+      "current": "44,422",
       "size": "1 BTC",
-      "pnl": "-$123",
-      "pnlNum": -123,
-      "stop": "42,850",
+      "pnl": "+$122",
+      "pnlNum": 122,
+      "stop": "43,550",
       "targets": "46,350 / 48,650 / 54,800",
       "realized": "-",
       "open": "100%"
@@ -46,6 +46,15 @@
       "zone": "40,850 - 41,300",
       "stop": "40,100",
       "targets": "42,950 / 44,050 / 46,900",
+      "conviction": 3,
+      "status": "Waiting"
+    },
+    {
+      "symbol": "BERGKAMP",
+      "direction": "Long",
+      "zone": "43,700 - 44,150",
+      "stop": "42,850",
+      "targets": "45,450 / 48,650 / 54,800",
       "conviction": 3,
       "status": "Waiting"
     },
@@ -721,5 +730,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $44,177"
+  "priceNote": "Unrealised P&L marked at $44,422"
 }
