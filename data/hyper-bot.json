@@ -1,21 +1,21 @@
 {
-  "lastUpdated": "2026-12-16T10:08:01.714000+00:00",
+  "lastUpdated": "2026-12-16T15:38:01.718720+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
       "label": "Cumulative P&L",
-      "value": "+$242",
-      "tone": "good",
-      "sub": "56 trades, 1 BTC each"
+      "value": "-$728",
+      "tone": "bad",
+      "sub": "57 trades, 1 BTC each"
     },
     {
       "label": "Win Rate",
-      "value": "57%",
-      "sub": "32W / 24L"
+      "value": "56%",
+      "sub": "32W / 25L"
     },
     {
       "label": "Profit Factor",
-      "value": "1.01",
+      "value": "0.98",
       "sub": "gross win / gross loss"
     },
     {
@@ -24,21 +24,7 @@
       "sub": "rules written from its own trades"
     }
   ],
-  "positions": [
-    {
-      "symbol": "BERGKAMP",
-      "direction": "Long",
-      "entry": "43,800",
-      "current": "43,793",
-      "size": "1 BTC",
-      "pnl": "-$7",
-      "pnlNum": -7,
-      "stop": "42,850",
-      "targets": "45,450 / 48,650 / 54,800",
-      "realized": "-",
-      "open": "100%"
-    }
-  ],
+  "positions": [],
   "plans": [
     {
       "symbol": "HAALAND",
@@ -60,6 +46,18 @@
     }
   ],
   "recentTrades": [
+    {
+      "date": "2026-12-16",
+      "entryDate": "2026-12-16",
+      "symbol": "BERGKAMP",
+      "direction": "Long",
+      "entry": "43,800",
+      "exit": "42,830",
+      "pnl": "-$970",
+      "pnlNum": -970,
+      "rMultiple": "-1.02R",
+      "note": "Stopped out"
+    },
     {
       "date": "2026-12-16",
       "entryDate": "2026-12-15",
@@ -733,5 +731,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $43,793"
+  "priceNote": "Unrealised P&L marked at $42,906"
 }
