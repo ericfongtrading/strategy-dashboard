@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T09:20:03.650661+00:00",
+  "lastUpdated": "2026-12-16T10:02:02.079653+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -24,7 +24,21 @@
       "sub": "rules written from its own trades"
     }
   ],
-  "positions": [],
+  "positions": [
+    {
+      "symbol": "BERGKAMP",
+      "direction": "Long",
+      "entry": "43,800",
+      "current": "43,823",
+      "size": "1 BTC",
+      "pnl": "+$23",
+      "pnlNum": 23,
+      "stop": "42,850",
+      "targets": "45,450 / 48,650 / 54,800",
+      "realized": "-",
+      "open": "100%"
+    }
+  ],
   "plans": [
     {
       "symbol": "HAALAND",
@@ -32,15 +46,6 @@
       "zone": "40,850 - 41,300",
       "stop": "40,100",
       "targets": "42,950 / 44,050 / 46,900",
-      "conviction": 3,
-      "status": "Waiting"
-    },
-    {
-      "symbol": "BERGKAMP",
-      "direction": "Long",
-      "zone": "43,700 - 44,150",
-      "stop": "42,850",
-      "targets": "45,450 / 48,650 / 54,800",
       "conviction": 3,
       "status": "Waiting"
     },
@@ -728,5 +733,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $43,604"
+  "priceNote": "Unrealised P&L marked at $43,823"
 }
