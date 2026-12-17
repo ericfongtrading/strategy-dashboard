@@ -1,7 +1,7 @@
 {
   "schema": "nq4.dashboard.1",
   "version": "nq4-cci05-v1",
-  "updated_utc": "2026-12-17T22:15:02.271843+00:00",
+  "updated_utc": "2026-12-17T22:16:01.330494+00:00",
   "legacy_entries_disabled": true,
   "allocation": [
     {
@@ -580,7 +580,7 @@
           "unit": "MNQ",
           "entry_utc": "2026-11-18T14:36:00+00:00",
           "exit_utc": "2026-11-18T15:00:00+00:00",
-          "updated_utc": "2026-12-17T22:15:02.271843+00:00",
+          "updated_utc": "2026-12-17T22:16:01.330494+00:00",
           "size": 2,
           "remaining": 0,
           "entry": 27150.25,
@@ -747,7 +747,7 @@
           "unit": "MNQ",
           "entry_utc": "2026-11-10T15:57:00+00:00",
           "exit_utc": "2026-11-10T16:00:00+00:00",
-          "updated_utc": "2026-12-17T22:15:02.271843+00:00",
+          "updated_utc": "2026-12-17T22:16:01.330494+00:00",
           "size": 2,
           "remaining": 0,
           "entry": 27733.25,
@@ -791,7 +791,7 @@
           "unit": "MNQ",
           "entry_utc": "2026-11-09T17:38:00+00:00",
           "exit_utc": "2026-11-09T19:00:00+00:00",
-          "updated_utc": "2026-12-17T22:15:02.271843+00:00",
+          "updated_utc": "2026-12-17T22:16:01.330494+00:00",
           "size": 2,
           "remaining": 0,
           "entry": 27959.5,
@@ -835,7 +835,7 @@
           "unit": "MNQ",
           "entry_utc": "2026-11-06T17:37:00+00:00",
           "exit_utc": "2026-11-06T18:57:00+00:00",
-          "updated_utc": "2026-12-17T22:15:02.271843+00:00",
+          "updated_utc": "2026-12-17T22:16:01.330494+00:00",
           "size": 2,
           "remaining": 0,
           "entry": 27088.5,
@@ -879,7 +879,7 @@
           "unit": "MNQ",
           "entry_utc": "2026-11-04T18:47:00+00:00",
           "exit_utc": "2026-11-04T19:00:00+00:00",
-          "updated_utc": "2026-12-17T22:15:02.271843+00:00",
+          "updated_utc": "2026-12-17T22:16:01.330494+00:00",
           "size": 2,
           "remaining": 0,
           "entry": 28630.0,
@@ -923,7 +923,7 @@
           "unit": "MNQ",
           "entry_utc": "2026-11-04T15:31:00+00:00",
           "exit_utc": "2026-11-04T20:56:00+00:00",
-          "updated_utc": "2026-12-17T22:15:02.271843+00:00",
+          "updated_utc": "2026-12-17T22:16:01.330494+00:00",
           "size": 1,
           "remaining": 0,
           "entry": 28800.25,
@@ -967,7 +967,7 @@
           "unit": "MNQ",
           "entry_utc": "2026-11-03T16:33:00+00:00",
           "exit_utc": "2026-11-03T17:08:00+00:00",
-          "updated_utc": "2026-12-17T22:15:02.271843+00:00",
+          "updated_utc": "2026-12-17T22:16:01.330494+00:00",
           "size": 2,
           "remaining": 0,
           "entry": 28302.25,
@@ -1011,7 +1011,7 @@
           "unit": "MNQ",
           "entry_utc": "2026-11-03T04:30:00+00:00",
           "exit_utc": "2026-11-03T04:40:00+00:00",
-          "updated_utc": "2026-12-17T22:15:02.271843+00:00",
+          "updated_utc": "2026-12-17T22:16:01.330494+00:00",
           "size": 1,
           "remaining": 0,
           "entry": 28185.75,
@@ -1055,7 +1055,7 @@
           "unit": "MNQ",
           "entry_utc": "2026-11-02T18:05:00+00:00",
           "exit_utc": "2026-11-02T18:41:00+00:00",
-          "updated_utc": "2026-12-17T22:15:02.271843+00:00",
+          "updated_utc": "2026-12-17T22:16:01.330494+00:00",
           "size": 1,
           "remaining": 0,
           "entry": 28582.75,
@@ -1089,7 +1089,7 @@
       "source_present": true,
       "errors": 0,
       "state": "OBSERVING",
-      "heartbeat_utc": "2026-12-17T22:15:02.271843+00:00",
+      "heartbeat_utc": "2026-12-17T22:16:01.330494+00:00",
       "data_final_utc": "2026-12-17T12:15:00+00:00",
       "halt_reasons": [],
       "pilot_hold": false,
@@ -2015,7 +2015,7 @@
       "source_present": true,
       "errors": 0,
       "state": "ACTIVE",
-      "heartbeat_utc": "2026-12-17T22:15:00.905916+00:00",
+      "heartbeat_utc": "2026-12-17T22:16:00.364218+00:00",
       "data_final_utc": "2026-12-17T12:15:00+00:00",
       "halt_reasons": [
         "NQ_FEED_STALE",
@@ -2905,7 +2905,7 @@
       "errors": 0,
       "journal_projection": "CURRENT",
       "state": "ACTIVE",
-      "heartbeat_utc": "2026-12-17T22:15:05.762662+00:00",
+      "heartbeat_utc": "2026-12-17T22:16:04.190208+00:00",
       "data_final_utc": null,
       "halt_reasons": [],
       "pilot_hold": false,
@@ -2935,7 +2935,7 @@
     "origin": "RECONSTRUCTED_FROM_RECORDED_SIGNAL",
     "records": 9,
     "unpaired_signals": 2,
-    "checked_utc": "2026-12-17T22:15:02.271843+00:00",
+    "checked_utc": "2026-12-17T22:16:01.330494+00:00",
     "fill_model": {
       "slippage_points_per_side": 1.045,
       "commission_usd_per_mnq_side": 0.61,
@@ -3428,14 +3428,14 @@
     "mode": "PAPER_OBSERVE_ONLY",
     "orders_possible": false,
     "healthy": false,
-    "state": "VALIDATION_MISMATCH",
-    "validator_state": "MISMATCH",
-    "data_error": null,
-    "heartbeat_utc": "2026-12-17T22:15:05.054318+00:00",
-    "last_bar_utc": "2026-12-17T12:14:00+00:00",
+    "state": "DATA_WAIT",
+    "validator_state": "WAITING_FOR_SAME_SNAPSHOT",
+    "data_error": "Waiting for clean session bars: 196 missing, 0 seed-only",
+    "heartbeat_utc": "2026-12-17T22:15:50.076611+00:00",
+    "last_bar_utc": "2026-12-17T21:58:00+00:00",
     "position": null,
     "summary": {
-      "reads": 44,
+      "reads": 45,
       "trades": 11,
       "net_usd": -373.93037200000015,
       "wins": 6,
@@ -5031,10 +5031,37 @@
         "regime_provisional": true,
         "read_hash": "1ef538b82ce9849616f2376f0818cc8df120e47106c8c8058983e9c756b903c2",
         "origin": "FORWARD"
+      },
+      {
+        "day": "2026-12-17",
+        "read_t": 29958690,
+        "read_utc": "2026-12-17T15:31:00+00:00",
+        "coverage": {
+          "expected": 991,
+          "present": 795,
+          "missing": 196,
+          "seeded": 0,
+          "contracts": [
+            "NQ20261218"
+          ],
+          "ready": false,
+          "missing_ranges": [
+            [
+              29958495,
+              29958690
+            ]
+          ]
+        },
+        "data_ready": false,
+        "qualifies": false,
+        "take": false,
+        "why": "Waiting for clean session bars: 196 missing, 0 seed-only",
+        "read_hash": "bb7735a86b90c89811cf6e3d2396613506d6806d431a0ca5f1bd203a58f225a1",
+        "origin": "BACKFILLED_REPLAY"
       }
     ],
-    "missing_expected_bars": 0,
-    "historical_data_waits": 2,
+    "missing_expected_bars": 196,
+    "historical_data_waits": 3,
     "regime_history_latest_et": "2026-12-16",
     "regime_pending_closes": 1,
     "required": {
@@ -5054,6 +5081,6 @@
       "trades": 0
     },
     "ready_for_live_review": false,
-    "validation_updated_utc": "2026-12-17T22:14:23.430586+00:00"
+    "validation_updated_utc": "2026-12-17T22:15:25.736768+00:00"
   }
 }
