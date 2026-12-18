@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T00:30:02.665569+00:00",
+  "lastUpdated": "2026-12-18T01:34:01.985172+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -50,6 +50,15 @@
       "zone": "43,650 - 44,250",
       "stop": "43,150",
       "targets": "45,800 / 48,600 / 52,700",
+      "conviction": 3,
+      "status": "Waiting"
+    },
+    {
+      "symbol": "TREZEGUET",
+      "direction": "Short",
+      "zone": "46,000 - 46,400",
+      "stop": "46,850",
+      "targets": "44,950 / 44,550 / 44,100",
       "conviction": 3,
       "status": "Waiting"
     },
@@ -758,5 +767,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $45,340"
+  "priceNote": "Unrealised P&L marked at $45,382"
 }
