@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T13:32:02.097465+00:00",
+  "lastUpdated": "2026-12-18T14:10:02.303293+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -20,7 +20,7 @@
     },
     {
       "label": "Lessons Learned",
-      "value": "157",
+      "value": "158",
       "sub": "rules written from its own trades"
     }
   ],
@@ -48,7 +48,7 @@
       "symbol": "ROMARIO",
       "direction": "Long",
       "zone": "43,850 - 44,500",
-      "stop": "43,600",
+      "stop": "42,400",
       "targets": "46,100 / 48,600 / 50,600",
       "conviction": 3,
       "status": "Waiting"
@@ -770,5 +770,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $43,956"
+  "priceNote": "Unrealised P&L marked at $44,015"
 }
