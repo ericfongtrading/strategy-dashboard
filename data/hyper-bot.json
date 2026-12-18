@@ -1,21 +1,21 @@
 {
-  "lastUpdated": "2026-12-18T12:54:01.315994+00:00",
+  "lastUpdated": "2026-12-18T13:18:02.058524+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
       "label": "Cumulative P&L",
-      "value": "-$728",
+      "value": "-$1,667",
       "tone": "bad",
-      "sub": "57 trades, 1 BTC each"
+      "sub": "58 trades, 1 BTC each"
     },
     {
       "label": "Win Rate",
-      "value": "56%",
-      "sub": "32W / 25L"
+      "value": "55%",
+      "sub": "32W / 26L"
     },
     {
       "label": "Profit Factor",
-      "value": "0.98",
+      "value": "0.95",
       "sub": "gross win / gross loss"
     },
     {
@@ -24,21 +24,7 @@
       "sub": "rules written from its own trades"
     }
   ],
-  "positions": [
-    {
-      "symbol": "MBAPPE",
-      "direction": "Long",
-      "entry": "44,826",
-      "current": "44,387",
-      "size": "1 BTC",
-      "pnl": "-$439",
-      "pnlNum": -439,
-      "stop": "43,900",
-      "targets": "46,100 / 48,600 / 52,700",
-      "realized": "-",
-      "open": "100%"
-    }
-  ],
+  "positions": [],
   "plans": [
     {
       "symbol": "HAALAND",
@@ -87,6 +73,18 @@
     }
   ],
   "recentTrades": [
+    {
+      "date": "2026-12-18",
+      "entryDate": "2026-12-18",
+      "symbol": "MBAPPE",
+      "direction": "Long",
+      "entry": "44,826",
+      "exit": "43,887",
+      "pnl": "-$939",
+      "pnlNum": -939,
+      "rMultiple": "-1.01R",
+      "note": "Stopped out"
+    },
     {
       "date": "2026-12-16",
       "entryDate": "2026-12-16",
@@ -772,5 +770,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $44,387"
+  "priceNote": "Unrealised P&L marked at $43,884"
 }
