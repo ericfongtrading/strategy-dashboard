@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T06:02:02.120296+00:00",
+  "lastUpdated": "2026-12-18T09:18:01.709882+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -20,7 +20,7 @@
     },
     {
       "label": "Lessons Learned",
-      "value": "153",
+      "value": "154",
       "sub": "rules written from its own trades"
     }
   ],
@@ -29,10 +29,10 @@
       "symbol": "MBAPPE",
       "direction": "Long",
       "entry": "44,826",
-      "current": "44,858",
+      "current": "44,606",
       "size": "1 BTC",
-      "pnl": "+$32",
-      "pnlNum": 32,
+      "pnl": "-$220",
+      "pnlNum": -220,
       "stop": "43,900",
       "targets": "46,100 / 48,600 / 52,700",
       "realized": "-",
@@ -55,15 +55,6 @@
       "zone": "42,450 - 43,010",
       "stop": "42,150",
       "targets": "43,657 / 44,463 / 54,800",
-      "conviction": 3,
-      "status": "Waiting"
-    },
-    {
-      "symbol": "TREZEGUET",
-      "direction": "Short",
-      "zone": "46,000 - 46,400",
-      "stop": "46,850",
-      "targets": "44,950 / 44,550 / 44,100",
       "conviction": 3,
       "status": "Waiting"
     },
@@ -772,5 +763,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $44,858"
+  "priceNote": "Unrealised P&L marked at $44,606"
 }
