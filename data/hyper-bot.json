@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T09:18:01.709882+00:00",
+  "lastUpdated": "2026-12-18T12:54:01.315994+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -29,10 +29,10 @@
       "symbol": "MBAPPE",
       "direction": "Long",
       "entry": "44,826",
-      "current": "44,606",
+      "current": "44,387",
       "size": "1 BTC",
-      "pnl": "-$220",
-      "pnlNum": -220,
+      "pnl": "-$439",
+      "pnlNum": -439,
       "stop": "43,900",
       "targets": "46,100 / 48,600 / 52,700",
       "realized": "-",
@@ -55,6 +55,15 @@
       "zone": "42,450 - 43,010",
       "stop": "42,150",
       "targets": "43,657 / 44,463 / 54,800",
+      "conviction": 3,
+      "status": "Waiting"
+    },
+    {
+      "symbol": "ROMARIO",
+      "direction": "Long",
+      "zone": "43,850 - 44,500",
+      "stop": "43,600",
+      "targets": "46,100 / 48,600 / 50,600",
       "conviction": 3,
       "status": "Waiting"
     },
@@ -763,5 +772,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $44,606"
+  "priceNote": "Unrealised P&L marked at $44,387"
 }
