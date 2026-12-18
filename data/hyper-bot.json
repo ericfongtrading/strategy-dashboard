@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T01:34:01.985172+00:00",
+  "lastUpdated": "2026-12-18T02:26:02.329519+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -20,7 +20,7 @@
     },
     {
       "label": "Lessons Learned",
-      "value": "151",
+      "value": "153",
       "sub": "rules written from its own trades"
     }
   ],
@@ -47,9 +47,9 @@
     {
       "symbol": "MBAPPE",
       "direction": "Long",
-      "zone": "43,650 - 44,250",
-      "stop": "43,150",
-      "targets": "45,800 / 48,600 / 52,700",
+      "zone": "44,700 - 45,200",
+      "stop": "43,900",
+      "targets": "46,100 / 48,600 / 52,700",
       "conviction": 3,
       "status": "Waiting"
     },
@@ -767,5 +767,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $45,382"
+  "priceNote": "Unrealised P&L marked at $44,645"
 }
