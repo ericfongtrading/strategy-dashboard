@@ -1,7 +1,7 @@
 {
   "schema": "nq4.dashboard.1",
   "version": "nq4-cci05-v1",
-  "updated_utc": "2026-12-20T23:00:02.987489+00:00",
+  "updated_utc": "2026-12-20T23:01:02.114723+00:00",
   "legacy_entries_disabled": true,
   "allocation": [
     {
@@ -734,7 +734,7 @@
       "source_present": true,
       "errors": 9,
       "state": "DATA_ERROR",
-      "heartbeat_utc": "2026-12-20T23:00:00.574943+00:00",
+      "heartbeat_utc": "2026-12-20T23:01:01.161340+00:00",
       "data_final_utc": "2026-12-18T22:00:00+00:00",
       "halt_reasons": [],
       "pilot_hold": false,
@@ -1660,7 +1660,7 @@
       "source_present": true,
       "errors": 0,
       "state": "ACTIVE",
-      "heartbeat_utc": "2026-12-20T23:00:00.574943+00:00",
+      "heartbeat_utc": "2026-12-20T23:01:01.161340+00:00",
       "data_final_utc": "2026-12-18T22:00:00+00:00",
       "halt_reasons": [
         "NQ_FEED_STALE",
@@ -2549,7 +2549,7 @@
       "errors": 0,
       "journal_projection": "CURRENT",
       "state": "ACTIVE",
-      "heartbeat_utc": "2026-12-20T23:00:07.858410+00:00",
+      "heartbeat_utc": "2026-12-20T23:01:04.810939+00:00",
       "data_final_utc": null,
       "halt_reasons": [],
       "pilot_hold": false,
@@ -2579,7 +2579,7 @@
     "origin": "RECONSTRUCTED_FROM_RECORDED_SIGNAL",
     "records": 0,
     "unpaired_signals": 2,
-    "checked_utc": "2026-12-20T23:00:02.987489+00:00",
+    "checked_utc": "2026-12-20T23:01:02.114723+00:00",
     "fill_model": {
       "slippage_points_per_side": 1.045,
       "commission_usd_per_mnq_side": 0.61,
@@ -2652,9 +2652,9 @@
     "orders_possible": false,
     "healthy": false,
     "state": "DATA_WAIT",
-    "validator_state": "MISMATCH",
+    "validator_state": "WAITING_FOR_SAME_SNAPSHOT",
     "data_error": null,
-    "heartbeat_utc": "2026-12-20T23:00:07.876059+00:00",
+    "heartbeat_utc": "2026-12-20T23:01:01.422933+00:00",
     "last_bar_utc": "2026-12-18T21:59:00+00:00",
     "position": null,
     "summary": {
@@ -2751,8 +2751,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 56 missing, 0 seed-only",
         "read_hash": "6abaae3b4d1ad9bd4109e68d6bc4104e1cca2e380dd5c509005a521d1d19fb03",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-10-19",
@@ -2791,8 +2790,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 155 missing, 0 seed-only",
         "read_hash": "cdf952fb03cb100f935b5e3aa0b8ffd2e1ba9ff96ba085a4c79668c448c9989f",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-10-20",
@@ -2827,8 +2825,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 56 missing, 0 seed-only",
         "read_hash": "b2e2bb611c0db685605151b22fd27905d2ea86b359dfdce75724e1d34cae8e80",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-10-21",
@@ -2867,8 +2864,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 104 missing, 0 seed-only",
         "read_hash": "5a2b975a0b2d08b4de4809b839b5aaacf9580c27dfc2ffdea22fd6225b15b7b4",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-10-22",
@@ -2919,8 +2915,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 178 missing, 0 seed-only",
         "read_hash": "a48f0e13df153c32039acbfabb0ecc43520e7288062d2afcd60d23d5eacfe379",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-10-23",
@@ -2971,8 +2966,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 234 missing, 0 seed-only",
         "read_hash": "9fde702f4f7eeab2006a984e52b124dd995378b4a48bb448ab065225a6140d84",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-10-26",
@@ -3039,8 +3033,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 375 missing, 0 seed-only",
         "read_hash": "6aae062c11e9ca62a808d77f4b9761efa940d1b11b93263a05fb3c66548513bf",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-10-27",
@@ -3103,8 +3096,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 180 missing, 0 seed-only",
         "read_hash": "8e3bf4b20596913bdb96a47345b9fa40e779a9bd4838f062bcd9a87d639001a7",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-10-28",
@@ -3139,8 +3131,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 278 missing, 0 seed-only",
         "read_hash": "05aef10fbb5b844f34e703a9a49ae54aa0b4dc099d6f8a5942a4f6e14dc764a6",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-10-29",
@@ -3175,8 +3166,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 301 missing, 0 seed-only",
         "read_hash": "6b9be318d6ccf75c7b7a4e3670f4a14dd501248b8c8dc5b8c3ac84b0e040ce8e",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-10-30",
@@ -3215,8 +3205,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 227 missing, 0 seed-only",
         "read_hash": "f1ec9ca80834bbce52a0d48aa6fec4665c1f4022564652381ddc49120d22dfdb",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-11-02",
@@ -3259,8 +3248,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 32 missing, 0 seed-only",
         "read_hash": "f392c869976a9b2626880f01c945a0476d5c10e846223ef869ada0ef042ca466",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-11-03",
@@ -3295,8 +3283,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 29 missing, 0 seed-only",
         "read_hash": "7133ffd98f2df8c443b7fb8eb1546f65553d06ddbb927c42263a060244ada6d9",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-11-04",
@@ -3335,8 +3322,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 157 missing, 0 seed-only",
         "read_hash": "84356deb694ec4467f49c66f977de697717a0210bf2571fb81bdd204e2333b85",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-11-05",
@@ -3411,8 +3397,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 137 missing, 0 seed-only",
         "read_hash": "482ee26080575b9d0c5c0ac4432c6dd119350acbd738fadb9d9dd3f65696cf90",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-11-06",
@@ -3443,8 +3428,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 4 missing, 0 seed-only",
         "read_hash": "a3f25742b9cd78d865c198d209bf6520ae635b6dcd451bc292349e129cda3e0b",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-11-09",
@@ -3475,8 +3459,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 4 missing, 0 seed-only",
         "read_hash": "ba1472a310bb292a3a3bedcc09bfe671948ba4d844ca404b0956004300d5030f",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-11-10",
@@ -3515,8 +3498,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 9 missing, 0 seed-only",
         "read_hash": "a95ec9a8a99874dd1dcfc642a4acac82f5a9e3688b44f8901a359e57732c0fad",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-11-11",
@@ -3555,8 +3537,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 8 missing, 0 seed-only",
         "read_hash": "da13e702d72fc8cf1b436f2a2bcef1ce458766b0a1df27415afca660e33bf998",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-11-12",
@@ -3587,8 +3568,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 562 missing, 0 seed-only",
         "read_hash": "e8711091b8998311f25480b2e6cce9a5aa1ca9d7915406de228a5629fb53f7c3",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-11-13",
@@ -3631,8 +3611,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 52 missing, 0 seed-only",
         "read_hash": "1e7f7b8f8c27882acf535f541990a226f4d44dc92167d0e6e168bdac485d3e3a",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-11-16",
@@ -3663,8 +3642,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 3 missing, 0 seed-only",
         "read_hash": "0801a8eb9b62c536112e7648c45e083a9081b8e6d67529dd522bb57582affb96",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-11-17",
@@ -3695,8 +3673,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 234 missing, 0 seed-only",
         "read_hash": "e3bc6c9ea4c57f30553e0bfc54d24cd8deb2668e58cc1b6832189b4e929f27a9",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-11-18",
@@ -3731,8 +3708,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 5 missing, 0 seed-only",
         "read_hash": "5e3850de4c626c47c719cf0a97b2235dd459d7a5e68abe38905aac7f816f6685",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-11-19",
@@ -3763,8 +3739,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 2 missing, 0 seed-only",
         "read_hash": "a35e2d75aea717f88a36f927dc65e4ca4517e8bded0e37b0d1b9fe07a63d2dfa",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-11-20",
@@ -3799,8 +3774,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 19 missing, 0 seed-only",
         "read_hash": "fe65c227998e4f99ae3cb29f83b6796cad417b5748c1e9ade62478490bf216ad",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-11-23",
@@ -3831,8 +3805,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 3 missing, 0 seed-only",
         "read_hash": "4ea2495935bea252f41518f4a47cec60e5fb2b8fcf4e920753fc3a5e5d09d3f3",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-11-24",
@@ -3863,8 +3836,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 2 missing, 0 seed-only",
         "read_hash": "fe8753e8ac5f05c1e2e9bf61f64c31f9c06e937486f838624036eec5e8d3f048",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-11-25",
@@ -3895,8 +3867,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 2 missing, 0 seed-only",
         "read_hash": "79ffdd490bcd122032ded3655c9aa92f2facfd4ad3449bdc00c3a9578953f1fa",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-11-26",
@@ -3931,8 +3902,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 459 missing, 0 seed-only",
         "read_hash": "d41910084e70a25ac0a5daee013fcb15b92fa1f8b432b909692e5b053587b518",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-11-27",
@@ -3971,8 +3941,7 @@
         "take": false,
         "why": "holiday early close",
         "read_hash": "c375db6ee4d2ade4c8d3371cc62522b57774444e63da9c0a093d1cae187c6874",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-11-30",
@@ -4003,8 +3972,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 2 missing, 0 seed-only",
         "read_hash": "f6bf9c8d0177c13ba4f8ab4a5717b6745d0065ef8b5627f16a8105dd652867f9",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-12-01",
@@ -4035,8 +4003,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 3 missing, 0 seed-only",
         "read_hash": "6bddfb5328de95524258958038a6b964e43ebabc6eedf79b556192b55fc88ccd",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-12-02",
@@ -4067,8 +4034,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 3 missing, 0 seed-only",
         "read_hash": "2c8a0896759f41709a05cb8f9b30f26385d143989afa88b46340d3de4d2c258d",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-12-03",
@@ -4099,8 +4065,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 89 missing, 0 seed-only",
         "read_hash": "928662c919d5ac137bf1c6f3f0cd60368880fd9a8bf216aa1bcfca6b73d99869",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-12-04",
@@ -4135,8 +4100,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 3 missing, 0 seed-only",
         "read_hash": "b9181ed91791a78fe78fb5ba4f9b4fbc06254003e51044c05f8181be702b5450",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-12-07",
@@ -4167,8 +4131,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 2 missing, 0 seed-only",
         "read_hash": "8a12784707f904b3015435427ecde5d558d1a9d3be784a75c17f274bb823ba34",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-12-08",
@@ -4199,8 +4162,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 3 missing, 0 seed-only",
         "read_hash": "1d0bf92f4775f5668bde3deb3a66fe754735a9f787bf6912880c8f9fc0d359be",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-12-09",
@@ -4235,8 +4197,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 61 missing, 0 seed-only",
         "read_hash": "3ddb1556ad2c7e39db4e63836b1d5a23692d81624722e47db5022181492620cf",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-12-10",
@@ -4275,8 +4236,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 5 missing, 0 seed-only",
         "read_hash": "9cb7d7355b8c45d4e35d8e8c570fa0e5dbebe9e2ea7cb8948386fba0832425b7",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-12-11",
@@ -4315,8 +4275,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 25 missing, 0 seed-only",
         "read_hash": "b188ebf9c2c7b1a5fe20219f8ff1c187fd9705674237ad9ebe665fd63d3a37ec",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-12-14",
@@ -4339,8 +4298,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 0 missing, 0 seed-only",
         "read_hash": "7f423f48606fac4bd3857c7830e7c10fe4ead25968da965cd1fe2405d1bc5846",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-12-15",
@@ -4370,8 +4328,7 @@
         "regime_asof": "2026-12-14",
         "regime_provisional": false,
         "read_hash": "660486d2caeee12d81606c0b2f885a7c1f42ff12f91dc780cc497133cbc283fb",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-12-16",
@@ -4401,8 +4358,7 @@
         "regime_asof": "2026-12-15",
         "regime_provisional": false,
         "read_hash": "678e8be277acf8ac2411ed61c50af6a4c6d82d06be89e501f3e0c69ae12536ea",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-12-17",
@@ -4432,8 +4388,7 @@
         "regime_asof": "2026-12-16",
         "regime_provisional": false,
         "read_hash": "f23870617972e9f54b010d959e9f6fdfc6f7529933f3fbf6124363957230794b",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-12-18",
@@ -4463,8 +4418,7 @@
         "regime_asof": "2026-12-17",
         "regime_provisional": false,
         "read_hash": "9cb48c60630dbeadb2f943a4e56c4bccbe8fea62d2892726917efc12ae60995d",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       }
     ],
     "missing_expected_bars": 0,
@@ -4488,6 +4442,6 @@
       "trades": 0
     },
     "ready_for_live_review": false,
-    "validation_updated_utc": "2026-12-20T22:59:26.643884+00:00"
+    "validation_updated_utc": "2026-12-20T23:00:26.336736+00:00"
   }
 }
