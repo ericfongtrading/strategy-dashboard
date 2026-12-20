@@ -1,7 +1,7 @@
 {
   "schema": "nq4.dashboard.1",
   "version": "nq4-cci05-v1",
-  "updated_utc": "2026-12-20T12:37:02.031397+00:00",
+  "updated_utc": "2026-12-20T12:38:01.422339+00:00",
   "legacy_entries_disabled": true,
   "allocation": [
     {
@@ -2549,7 +2549,7 @@
       "errors": 0,
       "journal_projection": "CURRENT",
       "state": "ACTIVE",
-      "heartbeat_utc": "2026-12-20T12:37:04.639335+00:00",
+      "heartbeat_utc": "2026-12-20T12:38:04.275885+00:00",
       "data_final_utc": null,
       "halt_reasons": [],
       "pilot_hold": false,
@@ -2579,7 +2579,7 @@
     "origin": "RECONSTRUCTED_FROM_RECORDED_SIGNAL",
     "records": 0,
     "unpaired_signals": 2,
-    "checked_utc": "2026-12-20T12:37:02.031397+00:00",
+    "checked_utc": "2026-12-20T12:38:01.422339+00:00",
     "fill_model": {
       "slippage_points_per_side": 1.045,
       "commission_usd_per_mnq_side": 0.61,
@@ -2651,7 +2651,7 @@
     "state": "VALIDATION_MISMATCH",
     "validator_state": "MISMATCH",
     "data_error": null,
-    "heartbeat_utc": "2026-12-20T12:37:03.843927+00:00",
+    "heartbeat_utc": "2026-12-20T12:38:03.874856+00:00",
     "last_bar_utc": "2026-12-18T21:59:00+00:00",
     "position": null,
     "summary": {
@@ -4485,6 +4485,6 @@
       "trades": 0
     },
     "ready_for_live_review": false,
-    "validation_updated_utc": "2026-12-20T12:36:43.874044+00:00"
+    "validation_updated_utc": "2026-12-20T12:37:43.883115+00:00"
   }
 }
