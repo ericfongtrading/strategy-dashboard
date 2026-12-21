@@ -1,7 +1,7 @@
 {
   "schema": "nq4.dashboard.1",
   "version": "nq4-cci05-v1",
-  "updated_utc": "2026-12-21T02:35:01.981711+00:00",
+  "updated_utc": "2026-12-21T02:36:02.226794+00:00",
   "legacy_entries_disabled": true,
   "allocation": [
     {
@@ -734,7 +734,7 @@
       "source_present": true,
       "errors": 9,
       "state": "DATA_ERROR",
-      "heartbeat_utc": "2026-12-21T02:35:01.676132+00:00",
+      "heartbeat_utc": "2026-12-21T02:36:01.050817+00:00",
       "data_final_utc": "2026-12-21T02:35:00+00:00",
       "halt_reasons": [],
       "pilot_hold": false,
@@ -1660,7 +1660,7 @@
       "source_present": true,
       "errors": 0,
       "state": "ACTIVE",
-      "heartbeat_utc": "2026-12-21T02:35:01.676132+00:00",
+      "heartbeat_utc": "2026-12-21T02:36:01.050817+00:00",
       "data_final_utc": "2026-12-21T02:35:00+00:00",
       "halt_reasons": [],
       "pilot_hold": false,
@@ -2545,7 +2545,7 @@
       "errors": 0,
       "journal_projection": "CURRENT",
       "state": "ACTIVE",
-      "heartbeat_utc": "2026-12-21T02:35:04.560347+00:00",
+      "heartbeat_utc": "2026-12-21T02:36:05.136911+00:00",
       "data_final_utc": null,
       "halt_reasons": [],
       "pilot_hold": false,
@@ -2575,7 +2575,7 @@
     "origin": "RECONSTRUCTED_FROM_RECORDED_SIGNAL",
     "records": 0,
     "unpaired_signals": 2,
-    "checked_utc": "2026-12-21T02:35:01.981711+00:00",
+    "checked_utc": "2026-12-21T02:36:02.226794+00:00",
     "fill_model": {
       "slippage_points_per_side": 1.045,
       "commission_usd_per_mnq_side": 0.61,
@@ -2650,8 +2650,8 @@
     "state": "VALIDATION_WAITING_FOR_SAME_SNAPSHOT",
     "validator_state": "WAITING_FOR_SAME_SNAPSHOT",
     "data_error": null,
-    "heartbeat_utc": "2026-12-21T02:35:04.370819+00:00",
-    "last_bar_utc": "2026-12-21T02:33:00+00:00",
+    "heartbeat_utc": "2026-12-21T02:36:05.089813+00:00",
+    "last_bar_utc": "2026-12-21T02:34:00+00:00",
     "position": null,
     "summary": {
       "reads": 46,
@@ -4042,8 +4042,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 59 missing, 0 seed-only",
         "read_hash": "d0a9ed8d32bae6fd5a5e2c5e62b06ea65984d416ba108798266865860e943b3d",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-12-10",
@@ -4174,8 +4173,7 @@
         "regime_asof": "2026-12-14",
         "regime_provisional": false,
         "read_hash": "2e705aef67b7e5bad799d905fb36d97b9b0c88bdfe5badea9540e86fd06a1520",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-12-16",
@@ -4205,8 +4203,7 @@
         "regime_asof": "2026-12-15",
         "regime_provisional": false,
         "read_hash": "ace3767bbd83d08395ddbb748b943e49768d04741c2149ac2a63e25d8d448672",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-12-17",
@@ -4236,8 +4233,7 @@
         "regime_asof": "2026-12-16",
         "regime_provisional": false,
         "read_hash": "f522bc9aad4b26097547323f2f41676bc18acdaf49e1966288a71eab42968173",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-12-18",
@@ -4267,8 +4263,7 @@
         "regime_asof": "2026-12-17",
         "regime_provisional": false,
         "read_hash": "6e629df0e4deb022ff1cf7121edcaf1534cdfd853bbf1e00eb84e272183387c5",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       }
     ],
     "missing_expected_bars": 0,
@@ -4292,6 +4287,6 @@
       "trades": 0
     },
     "ready_for_live_review": false,
-    "validation_updated_utc": "2026-12-21T02:34:03.866879+00:00"
+    "validation_updated_utc": "2026-12-21T02:35:06.127610+00:00"
   }
 }
