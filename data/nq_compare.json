@@ -1,7 +1,7 @@
 {
   "schema": "nq4.dashboard.1",
   "version": "nq4-cci05-v1",
-  "updated_utc": "2026-12-21T03:00:03.395387+00:00",
+  "updated_utc": "2026-12-21T03:01:01.655965+00:00",
   "legacy_entries_disabled": true,
   "allocation": [
     {
@@ -734,7 +734,7 @@
       "source_present": true,
       "errors": 9,
       "state": "DATA_ERROR",
-      "heartbeat_utc": "2026-12-21T03:00:02.762031+00:00",
+      "heartbeat_utc": "2026-12-21T03:01:00.560828+00:00",
       "data_final_utc": "2026-12-21T03:00:00+00:00",
       "halt_reasons": [],
       "pilot_hold": false,
@@ -1660,7 +1660,7 @@
       "source_present": true,
       "errors": 0,
       "state": "ACTIVE",
-      "heartbeat_utc": "2026-12-21T03:00:02.762031+00:00",
+      "heartbeat_utc": "2026-12-21T03:01:00.560828+00:00",
       "data_final_utc": "2026-12-21T03:00:00+00:00",
       "halt_reasons": [],
       "pilot_hold": false,
@@ -2545,7 +2545,7 @@
       "errors": 0,
       "journal_projection": "CURRENT",
       "state": "ACTIVE",
-      "heartbeat_utc": "2026-12-21T03:00:10.254361+00:00",
+      "heartbeat_utc": "2026-12-21T03:01:04.577867+00:00",
       "data_final_utc": null,
       "halt_reasons": [],
       "pilot_hold": false,
@@ -2575,7 +2575,7 @@
     "origin": "RECONSTRUCTED_FROM_RECORDED_SIGNAL",
     "records": 0,
     "unpaired_signals": 2,
-    "checked_utc": "2026-12-21T03:00:03.395387+00:00",
+    "checked_utc": "2026-12-21T03:01:01.655965+00:00",
     "fill_model": {
       "slippage_points_per_side": 1.045,
       "commission_usd_per_mnq_side": 0.61,
@@ -2647,11 +2647,11 @@
     "mode": "PAPER_OBSERVE_ONLY",
     "orders_possible": false,
     "healthy": false,
-    "state": "VALIDATION_WAITING_FOR_SAME_SNAPSHOT",
-    "validator_state": "WAITING_FOR_SAME_SNAPSHOT",
+    "state": "VALIDATION_MISMATCH",
+    "validator_state": "MISMATCH",
     "data_error": null,
-    "heartbeat_utc": "2026-12-21T03:00:08.779352+00:00",
-    "last_bar_utc": "2026-12-21T02:58:00+00:00",
+    "heartbeat_utc": "2026-12-21T03:01:04.673814+00:00",
+    "last_bar_utc": "2026-12-21T02:59:00+00:00",
     "position": null,
     "summary": {
       "reads": 46,
@@ -4060,8 +4060,7 @@
         "take": false,
         "why": "Waiting for clean session bars: 0 missing, 0 seed-only",
         "read_hash": "77007c26b2df4ead177fb908b96b88706bf2f8fecccacbb022de0819a74a6cf1",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-12-11",
@@ -4153,8 +4152,7 @@
         "regime_asof": "2026-12-14",
         "regime_provisional": false,
         "read_hash": "abfa37c75657f4225c85ac580586eb0795f84b9ca4ce6df8a6d09797c64c68c4",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-12-16",
@@ -4184,8 +4182,7 @@
         "regime_asof": "2026-12-15",
         "regime_provisional": false,
         "read_hash": "813d60a3497589915e1fd3862c76f1204f93e543d21f6051bf60536eb37b4782",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-12-17",
@@ -4215,8 +4212,7 @@
         "regime_asof": "2026-12-16",
         "regime_provisional": false,
         "read_hash": "cdcf4743e64767cc12862a8e3c35c78d8de9bd9e69ce750fc82ace4e2ac2d528",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       },
       {
         "day": "2026-12-18",
@@ -4246,8 +4242,7 @@
         "regime_asof": "2026-12-17",
         "regime_provisional": false,
         "read_hash": "ca053ad0b93fccae02fff1b97dfd0b3071894a24d07263841ad2a8ab9d7da525",
-        "origin": "BACKFILLED_REPLAY",
-        "corrected_after_backfill": true
+        "origin": "BACKFILLED_REPLAY"
       }
     ],
     "missing_expected_bars": 0,
@@ -4271,6 +4266,6 @@
       "trades": 0
     },
     "ready_for_live_review": false,
-    "validation_updated_utc": "2026-12-21T02:59:32.228999+00:00"
+    "validation_updated_utc": "2026-12-21T03:00:32.579421+00:00"
   }
 }
