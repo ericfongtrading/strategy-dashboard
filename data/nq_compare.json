@@ -1,7 +1,7 @@
 {
   "schema": "nq4.dashboard.1",
   "version": "nq4-cci05-v1",
-  "updated_utc": "2026-12-21T01:25:01.978756+00:00",
+  "updated_utc": "2026-12-21T01:26:01.241121+00:00",
   "legacy_entries_disabled": true,
   "allocation": [
     {
@@ -734,8 +734,8 @@
       "source_present": true,
       "errors": 9,
       "state": "DATA_ERROR",
-      "heartbeat_utc": "2026-12-21T01:25:00.660654+00:00",
-      "data_final_utc": "2026-12-21T01:24:00+00:00",
+      "heartbeat_utc": "2026-12-21T01:25:59.989240+00:00",
+      "data_final_utc": "2026-12-21T01:25:00+00:00",
       "halt_reasons": [],
       "pilot_hold": false,
       "broker_connected": null,
@@ -1660,12 +1660,15 @@
       "source_present": true,
       "errors": 0,
       "state": "ACTIVE",
-      "heartbeat_utc": "2026-12-21T01:25:00.660654+00:00",
-      "data_final_utc": "2026-12-21T01:24:00+00:00",
-      "halt_reasons": [],
+      "heartbeat_utc": "2026-12-21T01:25:59.989240+00:00",
+      "data_final_utc": "2026-12-21T01:25:00+00:00",
+      "halt_reasons": [
+        "NQ_RECOVERY_NOT_VERIFIED",
+        "VENUE_RECOVERY_NOT_VERIFIED"
+      ],
       "pilot_hold": false,
       "broker_connected": true,
-      "armed": true,
+      "armed": false,
       "warmup_verified": true,
       "summary": {
         "closed": 22,
@@ -2545,12 +2548,12 @@
       "errors": 0,
       "journal_projection": "CURRENT",
       "state": "ACTIVE",
-      "heartbeat_utc": "2026-12-21T01:25:05.572143+00:00",
+      "heartbeat_utc": "2026-12-21T01:26:04.510690+00:00",
       "data_final_utc": null,
       "halt_reasons": [],
       "pilot_hold": false,
       "broker_connected": true,
-      "armed": true,
+      "armed": false,
       "warmup_verified": null,
       "summary": {
         "closed": 21,
@@ -2575,7 +2578,7 @@
     "origin": "RECONSTRUCTED_FROM_RECORDED_SIGNAL",
     "records": 0,
     "unpaired_signals": 2,
-    "checked_utc": "2026-12-21T01:25:01.978756+00:00",
+    "checked_utc": "2026-12-21T01:26:01.241121+00:00",
     "fill_model": {
       "slippage_points_per_side": 1.045,
       "commission_usd_per_mnq_side": 0.61,
@@ -2586,8 +2589,8 @@
   "paired_entries_enabled": null,
   "entry_policy": "INDEPENDENT_VENUES",
   "venue_entries_enabled": {
-    "IB": true,
-    "FTMO": true
+    "IB": false,
+    "FTMO": false
   },
   "matched_execution": {
     "schema": "nq.matched-execution.3",
@@ -2647,11 +2650,11 @@
     "mode": "PAPER_OBSERVE_ONLY",
     "orders_possible": false,
     "healthy": false,
-    "state": "VALIDATION_MISMATCH",
-    "validator_state": "MISMATCH",
+    "state": "VALIDATION_WAITING_FOR_SAME_SNAPSHOT",
+    "validator_state": "WAITING_FOR_SAME_SNAPSHOT",
     "data_error": null,
-    "heartbeat_utc": "2026-12-21T01:25:05.336368+00:00",
-    "last_bar_utc": "2026-12-21T01:23:00+00:00",
+    "heartbeat_utc": "2026-12-21T01:26:01.727322+00:00",
+    "last_bar_utc": "2026-12-21T01:24:00+00:00",
     "position": null,
     "summary": {
       "reads": 46,
@@ -4343,6 +4346,6 @@
       "trades": 0
     },
     "ready_for_live_review": false,
-    "validation_updated_utc": "2026-12-21T01:24:36.596947+00:00"
+    "validation_updated_utc": "2026-12-21T01:25:37.085758+00:00"
   }
 }
