@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T17:56:01.142497+00:00",
+  "lastUpdated": "2026-12-21T00:40:01.570957+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -47,9 +47,18 @@
     {
       "symbol": "ROMARIO",
       "direction": "Long",
-      "zone": "43,850 - 44,500",
-      "stop": "42,400",
+      "zone": "44,000 - 44,650",
+      "stop": "43,450",
       "targets": "46,100 / 48,600 / 50,600",
+      "conviction": 3,
+      "status": "Waiting"
+    },
+    {
+      "symbol": "CAVANI",
+      "direction": "Short",
+      "zone": "46,800 - 47,450",
+      "stop": "47,950",
+      "targets": "46,200 / 45,950 / 44,450",
       "conviction": 3,
       "status": "Waiting"
     },
@@ -779,5 +788,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $46,717"
+  "priceNote": "Unrealised P&L marked at $46,200"
 }
