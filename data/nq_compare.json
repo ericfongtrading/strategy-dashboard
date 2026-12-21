@@ -1,7 +1,7 @@
 {
   "schema": "nq4.dashboard.1",
   "version": "nq4-cci05-v1",
-  "updated_utc": "2026-12-21T01:04:01.357933+00:00",
+  "updated_utc": "2026-12-21T01:05:02.033374+00:00",
   "legacy_entries_disabled": true,
   "allocation": [
     {
@@ -734,7 +734,7 @@
       "source_present": true,
       "errors": 9,
       "state": "DATA_ERROR",
-      "heartbeat_utc": "2026-12-21T01:04:01.289053+00:00",
+      "heartbeat_utc": "2026-12-21T01:05:00.585008+00:00",
       "data_final_utc": "2026-12-21T01:04:00+00:00",
       "halt_reasons": [],
       "pilot_hold": false,
@@ -1660,7 +1660,7 @@
       "source_present": true,
       "errors": 0,
       "state": "ACTIVE",
-      "heartbeat_utc": "2026-12-21T01:04:01.289053+00:00",
+      "heartbeat_utc": "2026-12-21T01:05:00.585008+00:00",
       "data_final_utc": "2026-12-21T01:04:00+00:00",
       "halt_reasons": [],
       "pilot_hold": false,
@@ -2545,7 +2545,7 @@
       "errors": 0,
       "journal_projection": "CURRENT",
       "state": "ACTIVE",
-      "heartbeat_utc": "2026-12-21T01:04:03.839436+00:00",
+      "heartbeat_utc": "2026-12-21T01:05:05.069004+00:00",
       "data_final_utc": null,
       "halt_reasons": [],
       "pilot_hold": false,
@@ -2575,7 +2575,7 @@
     "origin": "RECONSTRUCTED_FROM_RECORDED_SIGNAL",
     "records": 0,
     "unpaired_signals": 2,
-    "checked_utc": "2026-12-21T01:04:01.357933+00:00",
+    "checked_utc": "2026-12-21T01:05:02.033374+00:00",
     "fill_model": {
       "slippage_points_per_side": 1.045,
       "commission_usd_per_mnq_side": 0.61,
@@ -2650,8 +2650,8 @@
     "state": "VALIDATION_WAITING_FOR_SAME_SNAPSHOT",
     "validator_state": "WAITING_FOR_SAME_SNAPSHOT",
     "data_error": null,
-    "heartbeat_utc": "2026-12-21T01:04:00.132615+00:00",
-    "last_bar_utc": "2026-12-21T01:02:00+00:00",
+    "heartbeat_utc": "2026-12-21T01:05:00.784206+00:00",
+    "last_bar_utc": "2026-12-21T01:03:00+00:00",
     "position": null,
     "summary": {
       "reads": 46,
@@ -4359,6 +4359,6 @@
       "trades": 0
     },
     "ready_for_live_review": false,
-    "validation_updated_utc": "2026-12-21T01:03:18.615578+00:00"
+    "validation_updated_utc": "2026-12-21T01:04:20.673812+00:00"
   }
 }
