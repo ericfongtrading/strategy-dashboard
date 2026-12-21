@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-18T08:40:03Z",
+  "lastUpdated": "2026-12-21T08:40:02Z",
   "basis": "Recent trades use the IB ledger. gross before commissions and fees.",
   "recentTrades": [
+    {
+      "date": "2026-12-21",
+      "direction": "Long",
+      "entry": "22,179",
+      "exit": "22,200",
+      "pnl": "+HK$840",
+      "pnlNum": 840,
+      "note": "Actual IB fill \u00b7 P1 \u00b7 4 MHI \u00b7 gross"
+    },
     {
       "date": "2026-12-18",
       "direction": "Short",
@@ -37,15 +46,6 @@
       "pnl": "+HK$1,920",
       "pnlNum": 1920,
       "note": "Actual IB fill \u00b7 NPB \u00b7 2 MHI \u00b7 gross"
-    },
-    {
-      "date": "2026-12-08",
-      "direction": "Long",
-      "entry": "22,572",
-      "exit": "22,527",
-      "pnl": "-HK$900",
-      "pnlNum": -900,
-      "note": "Actual IB fill \u00b7 R \u00b7 2 MHI \u00b7 gross"
     }
   ],
   "positions": [],
@@ -144,7 +144,7 @@
   ],
   "liveMonthly": {
     "basis": "gross before commissions and fees",
-    "lastClose": "2026-12-18",
+    "lastClose": "2026-12-21",
     "rows": [
       {
         "month": "2026-11",
@@ -152,7 +152,7 @@
       },
       {
         "month": "2026-12",
-        "returnPct": -0.1223
+        "returnPct": -0.0958
       }
     ]
   }
