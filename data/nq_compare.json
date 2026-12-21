@@ -1,7 +1,7 @@
 {
   "schema": "nq4.dashboard.1",
   "version": "nq4-cci05-v1",
-  "updated_utc": "2026-12-21T01:16:01.845131+00:00",
+  "updated_utc": "2026-12-21T01:17:01.570269+00:00",
   "legacy_entries_disabled": true,
   "allocation": [
     {
@@ -734,8 +734,8 @@
       "source_present": true,
       "errors": 9,
       "state": "DATA_ERROR",
-      "heartbeat_utc": "2026-12-21T01:16:01.050755+00:00",
-      "data_final_utc": "2026-12-21T01:15:00+00:00",
+      "heartbeat_utc": "2026-12-21T01:17:00.499323+00:00",
+      "data_final_utc": "2026-12-21T01:16:00+00:00",
       "halt_reasons": [],
       "pilot_hold": false,
       "broker_connected": null,
@@ -1660,8 +1660,8 @@
       "source_present": true,
       "errors": 0,
       "state": "ACTIVE",
-      "heartbeat_utc": "2026-12-21T01:16:01.050755+00:00",
-      "data_final_utc": "2026-12-21T01:15:00+00:00",
+      "heartbeat_utc": "2026-12-21T01:17:00.499323+00:00",
+      "data_final_utc": "2026-12-21T01:16:00+00:00",
       "halt_reasons": [],
       "pilot_hold": false,
       "broker_connected": true,
@@ -2545,7 +2545,7 @@
       "errors": 0,
       "journal_projection": "CURRENT",
       "state": "ACTIVE",
-      "heartbeat_utc": "2026-12-21T01:16:04.762124+00:00",
+      "heartbeat_utc": "2026-12-21T01:17:04.479678+00:00",
       "data_final_utc": null,
       "halt_reasons": [],
       "pilot_hold": false,
@@ -2575,7 +2575,7 @@
     "origin": "RECONSTRUCTED_FROM_RECORDED_SIGNAL",
     "records": 0,
     "unpaired_signals": 2,
-    "checked_utc": "2026-12-21T01:16:01.845131+00:00",
+    "checked_utc": "2026-12-21T01:17:01.570269+00:00",
     "fill_model": {
       "slippage_points_per_side": 1.045,
       "commission_usd_per_mnq_side": 0.61,
@@ -2650,8 +2650,8 @@
     "state": "VALIDATION_MISMATCH",
     "validator_state": "MISMATCH",
     "data_error": null,
-    "heartbeat_utc": "2026-12-21T01:16:01.827972+00:00",
-    "last_bar_utc": "2026-12-21T01:14:00+00:00",
+    "heartbeat_utc": "2026-12-21T01:17:03.238636+00:00",
+    "last_bar_utc": "2026-12-21T01:15:00+00:00",
     "position": null,
     "summary": {
       "reads": 46,
@@ -3861,27 +3861,23 @@
         "read_utc": "2026-11-30T15:31:00+00:00",
         "coverage": {
           "expected": 991,
-          "present": 990,
-          "missing": 1,
+          "present": 991,
+          "missing": 0,
           "seeded": 0,
           "contracts": [
             "NQ20261218",
             "NQ20270319"
           ],
           "ready": false,
-          "missing_ranges": [
-            [
-              29934016,
-              29934016
-            ]
-          ]
+          "missing_ranges": []
         },
         "data_ready": false,
         "qualifies": false,
         "take": false,
-        "why": "Waiting for clean session bars: 1 missing, 0 seed-only",
-        "read_hash": "5d3853b818810264235366aa357d4b558092a61b712f7dab5a7d5be46f5a779b",
-        "origin": "BACKFILLED_REPLAY"
+        "why": "Waiting for clean session bars: 0 missing, 0 seed-only",
+        "read_hash": "cfc2c00fdb71748b0761cee7e7be982d0d0f68576512970bd575dcb02c5eebff",
+        "origin": "BACKFILLED_REPLAY",
+        "corrected_after_backfill": true
       },
       {
         "day": "2026-12-01",
@@ -4229,15 +4225,16 @@
         "side": 0,
         "distance_pct": -0.38408963546116487,
         "vwap": 26392.370359101835,
-        "vol_ratio": 0.9581760068842895,
+        "vol_ratio": 0.9573186511457319,
         "busy": false,
         "regime": "ZONE_B",
         "why": "one-sided/0.5% condition not met",
         "data_ready": true,
         "regime_asof": "2026-12-14",
         "regime_provisional": false,
-        "read_hash": "69f4113c882370d7ce02197dc6afe7d46b61b9aa4b8556eb64922c803ca80f0a",
-        "origin": "BACKFILLED_REPLAY"
+        "read_hash": "7b4e3d22f55c96c5297c1965c3c04cf9961182c6a62ae4bb2ed724f4f2b30a86",
+        "origin": "BACKFILLED_REPLAY",
+        "corrected_after_backfill": true
       },
       {
         "day": "2026-12-16",
@@ -4259,15 +4256,16 @@
         "side": 0,
         "distance_pct": 0.17851244804844282,
         "vwap": 26241.65537857527,
-        "vol_ratio": 0.7991483860835684,
+        "vol_ratio": 0.798468434275766,
         "busy": false,
         "regime": "ZONE_B",
         "why": "one-sided/0.5% condition not met",
         "data_ready": true,
         "regime_asof": "2026-12-15",
         "regime_provisional": false,
-        "read_hash": "c1b33dfaac3e1bb0264d495f1029c7341c682caea370c87a1b49cb1983beb902",
-        "origin": "BACKFILLED_REPLAY"
+        "read_hash": "882cbb8a30c656c7f4c31fa9e4070c4c14a742fb3a5882aa11c97016c113b129",
+        "origin": "BACKFILLED_REPLAY",
+        "corrected_after_backfill": true
       },
       {
         "day": "2026-12-17",
@@ -4289,15 +4287,16 @@
         "side": 1,
         "distance_pct": 1.1417113137638093,
         "vwap": 27023.469985800548,
-        "vol_ratio": 0.7723962001840423,
+        "vol_ratio": 0.7700034379804694,
         "busy": false,
         "regime": "BOTH_BEAR",
         "why": "take",
         "data_ready": true,
         "regime_asof": "2026-12-16",
         "regime_provisional": false,
-        "read_hash": "bd552defadf841c29f4dd9bde3543748738a76951f076cf6e2f10c1de041eba1",
-        "origin": "BACKFILLED_REPLAY"
+        "read_hash": "ee6746789cfc3c741fd3cf54b58e88137e602c0bfd350f98b9c273725bac2927",
+        "origin": "BACKFILLED_REPLAY",
+        "corrected_after_backfill": true
       },
       {
         "day": "2026-12-18",
@@ -4319,15 +4318,16 @@
         "side": 1,
         "distance_pct": 0.6987308088382024,
         "vwap": 27572.840071548406,
-        "vol_ratio": 0.8358783708603799,
+        "vol_ratio": 0.8309148152467585,
         "busy": false,
         "regime": "ZONE_B",
         "why": "take",
         "data_ready": true,
         "regime_asof": "2026-12-17",
         "regime_provisional": false,
-        "read_hash": "6a60d992cda3514a857c600ac011bdf7311764e621bf1f541024a8bd8b4fae7b",
-        "origin": "BACKFILLED_REPLAY"
+        "read_hash": "ee2e5882f182a1d1891842ec09aab234be3bd82711fef07d8c1da6be35270c71",
+        "origin": "BACKFILLED_REPLAY",
+        "corrected_after_backfill": true
       }
     ],
     "missing_expected_bars": 0,
@@ -4351,6 +4351,6 @@
       "trades": 0
     },
     "ready_for_live_review": false,
-    "validation_updated_utc": "2026-12-21T01:15:31.741442+00:00"
+    "validation_updated_utc": "2026-12-21T01:16:33.114848+00:00"
   }
 }
