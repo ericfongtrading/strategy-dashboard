@@ -1,7 +1,20 @@
 {
-  "lastUpdated": "2026-12-21T22:40:03Z",
+  "lastUpdated": "2026-12-22T00:40:04Z",
   "basis": "Recent trades and open positions use recorded IB execution. Closed trade P&L is gross before commissions and fees. Timestamps are HKT.",
   "recentTrades": [
+    {
+      "date": "2026-12-22 07:26",
+      "entryDate": "2026-12-22 04:12",
+      "symbol": "P2",
+      "direction": "Short",
+      "entry": "3,630.1",
+      "exit": "3,644.7",
+      "pnl": "-$292",
+      "pnlNum": -292.0,
+      "rMultiple": "",
+      "note": "stop loss \u00b7 IB gross",
+      "source": "IB recorded fills"
+    },
     {
       "date": "2026-12-19 00:16",
       "entryDate": "2026-12-18 23:05",
@@ -118,40 +131,27 @@
       "rMultiple": "",
       "note": "stop loss \u00b7 IB gross",
       "source": "IB recorded fills"
-    },
-    {
-      "date": "2026-12-15 22:38",
-      "entryDate": "2026-12-15 22:00",
-      "symbol": "P2",
-      "direction": "Short",
-      "entry": "3,696.1",
-      "exit": "3,711.0",
-      "pnl": "-$298",
-      "pnlNum": -298.0,
-      "rMultiple": "",
-      "note": "stop loss \u00b7 IB gross",
-      "source": "IB recorded fills"
     }
   ],
   "positions": [
     {
       "symbol": "P2",
       "direction": "Short",
-      "entry": "3,630.1",
-      "current": "3,634.6",
+      "entry": "3,636.0",
+      "current": "3,634.5",
       "size": "2 MGC",
-      "pnl": "-$90",
-      "pnlNum": -90.0,
-      "open": "2026-12-22 04:12 HKT"
+      "pnl": "+$30",
+      "pnlNum": 30.0,
+      "open": "2026-12-22 08:34 HKT"
     },
     {
       "symbol": "P1",
       "direction": "Short",
       "entry": "3,644.8",
-      "current": "3,634.6",
+      "current": "3,634.5",
       "size": "2 MGC",
-      "pnl": "+$204",
-      "pnlNum": 204.0,
+      "pnl": "+$206",
+      "pnlNum": 206.0,
       "open": "2026-12-21 21:46 HKT"
     }
   ],
@@ -306,7 +306,7 @@
   "modelVersion": "gc.h4_daily5.20261101",
   "liveMonthly": {
     "basis": "gross before commissions and fees",
-    "lastClose": "2026-12-19",
+    "lastClose": "2026-12-22",
     "rows": [
       {
         "month": "2026-11",
@@ -314,7 +314,7 @@
       },
       {
         "month": "2026-12",
-        "returnPct": -1.7128
+        "returnPct": -1.9375
       }
     ]
   }
