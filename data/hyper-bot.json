@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T00:02:01.912056+00:00",
+  "lastUpdated": "2026-12-23T01:08:01.973506+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -26,15 +26,6 @@
   ],
   "positions": [],
   "plans": [
-    {
-      "symbol": "HAALAND",
-      "direction": "Long",
-      "zone": "40,850 - 41,300",
-      "stop": "40,100",
-      "targets": "42,950 / 44,050 / 46,900",
-      "conviction": 3,
-      "status": "Waiting"
-    },
     {
       "symbol": "IBRAHIMOVIC",
       "direction": "Long",
@@ -63,12 +54,21 @@
       "status": "Waiting"
     },
     {
+      "symbol": "HAALAND",
+      "direction": "Long",
+      "zone": "40,850 - 41,300",
+      "stop": "40,100",
+      "targets": "42,950 / 44,050 / 46,900",
+      "conviction": 0,
+      "status": "Waiting"
+    },
+    {
       "symbol": "BATISTUTA",
       "direction": "Short",
       "zone": "54,450 - 55,400",
       "stop": "56,050",
       "targets": "53,100 / 50,450 / 40,950",
-      "conviction": 3,
+      "conviction": 0,
       "status": "Waiting"
     }
   ],
@@ -770,5 +770,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $48,113"
+  "priceNote": "Unrealised P&L marked at $47,362"
 }
