@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T16:40:02Z",
+  "lastUpdated": "2026-12-23T02:40:04Z",
   "basis": "Recent trades and open positions use recorded IB execution. Closed trade P&L is gross before commissions and fees. Timestamps are HKT.",
   "recentTrades": [
     {
@@ -133,7 +133,18 @@
       "source": "IB recorded fills"
     }
   ],
-  "positions": [],
+  "positions": [
+    {
+      "symbol": "P1",
+      "direction": "Short",
+      "entry": "3,612.2",
+      "current": "3,625.5",
+      "size": "2 MGC",
+      "pnl": "-$266",
+      "pnlNum": -266.0,
+      "open": "2026-12-23 09:32 HKT"
+    }
+  ],
   "monthlyReturns": [
     {
       "year": 2019,
