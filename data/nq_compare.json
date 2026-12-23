@@ -1,7 +1,7 @@
 {
   "schema": "nq4.dashboard.1",
   "version": "nq4-cci05-v1",
-  "updated_utc": "2026-12-23T16:55:02.062486+00:00",
+  "updated_utc": "2026-12-23T16:56:02.189494+00:00",
   "legacy_entries_disabled": true,
   "allocation": [
     {
@@ -775,8 +775,8 @@
       "source_present": true,
       "errors": 9,
       "state": "DATA_ERROR",
-      "heartbeat_utc": "2026-12-23T16:55:00.758839+00:00",
-      "data_final_utc": "2026-12-23T16:54:00+00:00",
+      "heartbeat_utc": "2026-12-23T16:56:01.617844+00:00",
+      "data_final_utc": "2026-12-23T16:56:00+00:00",
       "halt_reasons": [],
       "pilot_hold": false,
       "broker_connected": null,
@@ -1701,8 +1701,8 @@
       "source_present": true,
       "errors": 0,
       "state": "ACTIVE",
-      "heartbeat_utc": "2026-12-23T16:55:00.758839+00:00",
-      "data_final_utc": "2026-12-23T16:54:00+00:00",
+      "heartbeat_utc": "2026-12-23T16:56:01.617844+00:00",
+      "data_final_utc": "2026-12-23T16:56:00+00:00",
       "halt_reasons": [],
       "pilot_hold": false,
       "broker_connected": true,
@@ -2586,7 +2586,7 @@
       "errors": 0,
       "journal_projection": "CURRENT",
       "state": "ACTIVE",
-      "heartbeat_utc": "2026-12-23T16:55:05.094510+00:00",
+      "heartbeat_utc": "2026-12-23T16:56:04.860066+00:00",
       "data_final_utc": null,
       "halt_reasons": [],
       "pilot_hold": false,
@@ -2616,7 +2616,7 @@
     "origin": "RECONSTRUCTED_FROM_RECORDED_SIGNAL",
     "records": 0,
     "unpaired_signals": 2,
-    "checked_utc": "2026-12-23T16:55:02.062486+00:00",
+    "checked_utc": "2026-12-23T16:56:02.189494+00:00",
     "fill_model": {
       "slippage_points_per_side": 1.045,
       "commission_usd_per_mnq_side": 0.61,
@@ -2691,8 +2691,8 @@
     "state": "VALIDATION_MISMATCH",
     "validator_state": "MISMATCH",
     "data_error": null,
-    "heartbeat_utc": "2026-12-23T16:55:01.917481+00:00",
-    "last_bar_utc": "2026-12-23T16:53:00+00:00",
+    "heartbeat_utc": "2026-12-23T16:56:03.661372+00:00",
+    "last_bar_utc": "2026-12-23T16:54:00+00:00",
     "position": null,
     "summary": {
       "reads": 49,
@@ -4381,6 +4381,6 @@
       "trades": 0
     },
     "ready_for_live_review": false,
-    "validation_updated_utc": "2026-12-23T16:54:31.266670+00:00"
+    "validation_updated_utc": "2026-12-23T16:55:31.710726+00:00"
   }
 }
