@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T01:12:01.393882+00:00",
+  "lastUpdated": "2026-12-23T03:18:02.231751+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -20,7 +20,7 @@
     },
     {
       "label": "Lessons Learned",
-      "value": "163",
+      "value": "165",
       "sub": "rules written from its own trades"
     }
   ],
@@ -47,7 +47,7 @@
     {
       "symbol": "SCHOLES",
       "direction": "Short",
-      "zone": "47,900 - 48,300",
+      "zone": "48,100 - 48,720",
       "stop": "49,900",
       "targets": "46,250 / 44,800 / 43,800",
       "conviction": 3,
@@ -752,5 +752,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $47,299"
+  "priceNote": "Unrealised P&L marked at $47,201"
 }
