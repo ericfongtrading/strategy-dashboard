@@ -1,7 +1,7 @@
 {
   "schema": "nq4.dashboard.1",
   "version": "nq4-cci05-v1",
-  "updated_utc": "2026-12-23T20:18:01.935905+00:00",
+  "updated_utc": "2026-12-23T20:19:02.015444+00:00",
   "legacy_entries_disabled": true,
   "allocation": [
     {
@@ -775,8 +775,8 @@
       "source_present": true,
       "errors": 9,
       "state": "DATA_ERROR",
-      "heartbeat_utc": "2026-12-23T20:18:01.866067+00:00",
-      "data_final_utc": "2026-12-23T20:18:00+00:00",
+      "heartbeat_utc": "2026-12-23T20:19:01.326924+00:00",
+      "data_final_utc": "2026-12-23T20:19:00+00:00",
       "halt_reasons": [],
       "pilot_hold": false,
       "broker_connected": null,
@@ -1701,8 +1701,8 @@
       "source_present": true,
       "errors": 0,
       "state": "ACTIVE",
-      "heartbeat_utc": "2026-12-23T20:18:01.866067+00:00",
-      "data_final_utc": "2026-12-23T20:18:00+00:00",
+      "heartbeat_utc": "2026-12-23T20:19:01.326924+00:00",
+      "data_final_utc": "2026-12-23T20:19:00+00:00",
       "halt_reasons": [],
       "pilot_hold": false,
       "broker_connected": true,
@@ -2586,7 +2586,7 @@
       "errors": 0,
       "journal_projection": "CURRENT",
       "state": "ACTIVE",
-      "heartbeat_utc": "2026-12-23T20:18:04.428946+00:00",
+      "heartbeat_utc": "2026-12-23T20:19:04.335505+00:00",
       "data_final_utc": null,
       "halt_reasons": [],
       "pilot_hold": false,
@@ -2616,7 +2616,7 @@
     "origin": "RECONSTRUCTED_FROM_RECORDED_SIGNAL",
     "records": 0,
     "unpaired_signals": 2,
-    "checked_utc": "2026-12-23T20:18:01.935905+00:00",
+    "checked_utc": "2026-12-23T20:19:02.015444+00:00",
     "fill_model": {
       "slippage_points_per_side": 1.045,
       "commission_usd_per_mnq_side": 0.61,
@@ -2688,11 +2688,11 @@
     "mode": "PAPER_OBSERVE_ONLY",
     "orders_possible": false,
     "healthy": false,
-    "state": "VALIDATION_MISMATCH",
-    "validator_state": "MISMATCH",
+    "state": "VALIDATION_WAITING_FOR_SAME_SNAPSHOT",
+    "validator_state": "WAITING_FOR_SAME_SNAPSHOT",
     "data_error": null,
-    "heartbeat_utc": "2026-12-23T20:18:02.676027+00:00",
-    "last_bar_utc": "2026-12-23T20:16:00+00:00",
+    "heartbeat_utc": "2026-12-23T20:19:03.509822+00:00",
+    "last_bar_utc": "2026-12-23T20:18:00+00:00",
     "position": null,
     "summary": {
       "reads": 49,
@@ -4381,6 +4381,6 @@
       "trades": 0
     },
     "ready_for_live_review": false,
-    "validation_updated_utc": "2026-12-23T20:18:03.232801+00:00"
+    "validation_updated_utc": "2026-12-23T20:19:03.207390+00:00"
   }
 }
