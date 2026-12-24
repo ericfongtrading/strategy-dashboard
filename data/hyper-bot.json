@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T11:26:02.157120+00:00",
+  "lastUpdated": "2026-12-24T23:28:01.124955+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -29,10 +29,10 @@
       "symbol": "SCHOLES",
       "direction": "Short",
       "entry": "47,700",
-      "current": "48,219",
+      "current": "49,062",
       "size": "1 BTC",
-      "pnl": "-$519",
-      "pnlNum": -519,
+      "pnl": "-$1,362",
+      "pnlNum": -1362,
       "stop": "49,900",
       "targets": "45,200 / 44,300",
       "realized": "-",
@@ -766,5 +766,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $48,219"
+  "priceNote": "Unrealised P&L marked at $49,062"
 }
