@@ -1,7 +1,7 @@
 {
   "schema": "nq4.dashboard.1",
   "version": "nq4-cci05-v1",
-  "updated_utc": "2026-12-24T06:36:02.037501+00:00",
+  "updated_utc": "2026-12-24T06:37:01.838001+00:00",
   "legacy_entries_disabled": true,
   "allocation": [
     {
@@ -775,7 +775,7 @@
       "source_present": true,
       "errors": 9,
       "state": "DATA_ERROR",
-      "heartbeat_utc": "2026-12-24T06:35:46.711751+00:00",
+      "heartbeat_utc": "2026-12-24T06:37:01.799759+00:00",
       "data_final_utc": "2026-12-24T06:35:00+00:00",
       "halt_reasons": [],
       "pilot_hold": false,
@@ -1700,14 +1700,18 @@
       ],
       "source_present": true,
       "errors": 0,
-      "state": "PAUSED",
-      "heartbeat_utc": "2026-12-24T06:35:47.009072+00:00",
-      "data_final_utc": null,
-      "halt_reasons": [],
+      "state": "ACTIVE",
+      "heartbeat_utc": "2026-12-24T06:37:01.799759+00:00",
+      "data_final_utc": "2026-12-24T06:35:00+00:00",
+      "halt_reasons": [
+        "NQ_FEED_STALE",
+        "NQ_RECOVERY_NOT_VERIFIED",
+        "VENUE_RECOVERY_NOT_VERIFIED"
+      ],
       "pilot_hold": false,
-      "broker_connected": false,
+      "broker_connected": true,
       "armed": false,
-      "warmup_verified": null,
+      "warmup_verified": true,
       "summary": {
         "closed": 22,
         "open": 0,
@@ -2616,7 +2620,7 @@
     "origin": "RECONSTRUCTED_FROM_RECORDED_SIGNAL",
     "records": 0,
     "unpaired_signals": 2,
-    "checked_utc": "2026-12-24T06:36:02.037501+00:00",
+    "checked_utc": "2026-12-24T06:37:01.838001+00:00",
     "fill_model": {
       "slippage_points_per_side": 1.045,
       "commission_usd_per_mnq_side": 0.61,
@@ -2625,8 +2629,11 @@
     "error_count": 9
   },
   "paired_entries_enabled": null,
-  "entry_policy": null,
-  "venue_entries_enabled": null,
+  "entry_policy": "INDEPENDENT_VENUES",
+  "venue_entries_enabled": {
+    "IB": false,
+    "FTMO": false
+  },
   "matched_execution": {
     "schema": "nq.matched-execution.3",
     "basis": "Same completed signals at equal planned stop risk",
@@ -2688,7 +2695,7 @@
     "state": "VALIDATION_MISMATCH",
     "validator_state": "MISMATCH",
     "data_error": null,
-    "heartbeat_utc": "2026-12-24T06:36:04.487339+00:00",
+    "heartbeat_utc": "2026-12-24T06:37:04.517823+00:00",
     "last_bar_utc": "2026-12-24T06:34:00+00:00",
     "position": null,
     "summary": {
