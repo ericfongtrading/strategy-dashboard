@@ -1,11 +1,11 @@
 {
- "lastUpdated": "2026-12-23T00:15:06.446067+00:00",
- "basis": "Live performance since 2022-06-10 \u2014 BTC-denominated, deposit-adjusted (unitized NAV), marked to daily account equity since 2026-08-28 (earlier months: settled cash flows). Cumulative +126.5% (CAGR +19.8%), max drawdown since 2024 -19.0%, currently -19.0% from the high, 36 of 55 months positive. Refreshed daily.",
+ "lastUpdated": "2026-12-24T00:15:05.960468+00:00",
+ "basis": "Live performance since 2022-06-10 \u2014 BTC-denominated, deposit-adjusted (unitized NAV), marked to daily account equity since 2026-08-28 (earlier months: settled cash flows). Cumulative +125.4% (CAGR +19.6%), max drawdown since 2024 -19.4%, currently -19.4% from the high, 36 of 55 months positive. Refreshed daily.",
  "performance": {
-  "cagrPct": 19.8,
-  "maxDrawdownPct": -19.0,
-  "sharpe": 0.83,
-  "cumulativePct": 126.5,
+  "cagrPct": 19.6,
+  "maxDrawdownPct": -19.4,
+  "sharpe": 0.82,
+  "cumulativePct": 125.4,
   "positiveMonths": 36,
   "months": 55,
   "sharpeBasis": "Monthly BTC-NAV returns, annualized, Rf = 0%"
@@ -101,179 +101,179 @@
     -2.8,
     1.5,
     -5.0,
-    -9.6
+    -10.0
    ],
-   "ytd": -1.6,
+   "ytd": -2.1,
    "isLive": true
   }
  ],
  "payoff": {
-  "asOf": "2026-12-23T00:15:06.879217+00:00",
-  "spot": 47848.59,
+  "asOf": "2026-12-24T00:15:06.466665+00:00",
+  "spot": 46961.99,
   "points": [
    {
-    "spot": 23924.29,
-    "pnlBtc": -1.399851
+    "spot": 23480.99,
+    "pnlBtc": -1.505593
    },
    {
-    "spot": 25120.51,
-    "pnlBtc": -1.133137
+    "spot": 24655.04,
+    "pnlBtc": -1.233843
    },
    {
-    "spot": 26316.72,
-    "pnlBtc": -0.890669
+    "spot": 25829.09,
+    "pnlBtc": -0.986798
    },
    {
-    "spot": 27512.94,
-    "pnlBtc": -0.669286
+    "spot": 27003.14,
+    "pnlBtc": -0.761235
    },
    {
-    "spot": 28709.15,
-    "pnlBtc": -0.466351
+    "spot": 28177.19,
+    "pnlBtc": -0.554469
    },
    {
-    "spot": 29905.37,
-    "pnlBtc": -0.279651
+    "spot": 29351.24,
+    "pnlBtc": -0.364244
    },
    {
-    "spot": 31101.58,
-    "pnlBtc": -0.213569
+    "spot": 30525.29,
+    "pnlBtc": -0.240278
    },
    {
-    "spot": 32297.8,
-    "pnlBtc": -0.161172
+    "spot": 31699.34,
+    "pnlBtc": -0.186891
    },
    {
-    "spot": 33494.01,
-    "pnlBtc": -0.112518
+    "spot": 32873.39,
+    "pnlBtc": -0.137318
    },
    {
-    "spot": 34690.23,
-    "pnlBtc": -0.067219
+    "spot": 34047.44,
+    "pnlBtc": -0.091164
    },
    {
-    "spot": 35886.44,
-    "pnlBtc": -0.02494
+    "spot": 35221.49,
+    "pnlBtc": -0.048087
    },
    {
-    "spot": 37082.66,
-    "pnlBtc": 0.014612
+    "spot": 36395.54,
+    "pnlBtc": -0.007789
    },
    {
-    "spot": 38278.87,
-    "pnlBtc": 0.051691
+    "spot": 37569.59,
+    "pnlBtc": 0.02999
    },
    {
-    "spot": 39475.09,
-    "pnlBtc": 0.086523
+    "spot": 38743.64,
+    "pnlBtc": 0.06548
    },
    {
-    "spot": 40671.3,
+    "spot": 39917.69,
+    "pnlBtc": 0.098882
+   },
+   {
+    "spot": 41091.74,
     "pnlBtc": 0.10115
    },
    {
-    "spot": 41867.52,
+    "spot": 42265.79,
     "pnlBtc": 0.10115
    },
    {
-    "spot": 43063.73,
+    "spot": 43439.84,
     "pnlBtc": 0.10115
    },
    {
-    "spot": 44259.95,
+    "spot": 44613.89,
     "pnlBtc": 0.10115
    },
    {
-    "spot": 45456.16,
+    "spot": 45787.94,
     "pnlBtc": 0.10115
    },
    {
-    "spot": 46652.38,
+    "spot": 46961.99,
     "pnlBtc": 0.10115
    },
    {
-    "spot": 47848.59,
+    "spot": 48136.04,
     "pnlBtc": 0.10115
    },
    {
-    "spot": 49044.8,
+    "spot": 49310.09,
     "pnlBtc": 0.10115
    },
    {
-    "spot": 50241.02,
-    "pnlBtc": 0.110745
+    "spot": 50484.14,
+    "pnlBtc": 0.12033
    },
    {
-    "spot": 51437.23,
-    "pnlBtc": 0.157033
+    "spot": 51658.19,
+    "pnlBtc": 0.165348
    },
    {
-    "spot": 52633.45,
-    "pnlBtc": 0.201218
+    "spot": 52832.24,
+    "pnlBtc": 0.208366
    },
    {
-    "spot": 53829.66,
-    "pnlBtc": 0.243438
+    "spot": 54006.29,
+    "pnlBtc": 0.249514
    },
    {
-    "spot": 55025.88,
-    "pnlBtc": 0.283823
+    "spot": 55180.34,
+    "pnlBtc": 0.28891
    },
    {
-    "spot": 56222.09,
-    "pnlBtc": 0.32249
+    "spot": 56354.39,
+    "pnlBtc": 0.326665
    },
    {
-    "spot": 57418.31,
-    "pnlBtc": 0.359545
+    "spot": 57528.44,
+    "pnlBtc": 0.362879
    },
    {
-    "spot": 58614.52,
-    "pnlBtc": 0.395088
+    "spot": 58702.49,
+    "pnlBtc": 0.397645
    },
    {
-    "spot": 59810.74,
-    "pnlBtc": 0.429209
+    "spot": 59876.54,
+    "pnlBtc": 0.431047
    },
    {
-    "spot": 61006.95,
-    "pnlBtc": 0.461993
+    "spot": 61050.59,
+    "pnlBtc": 0.463164
    },
    {
-    "spot": 62203.17,
-    "pnlBtc": 0.493515
+    "spot": 62224.64,
+    "pnlBtc": 0.49407
    },
    {
-    "spot": 63399.38,
-    "pnlBtc": 0.523848
+    "spot": 63398.69,
+    "pnlBtc": 0.52383
    },
    {
-    "spot": 64595.6,
-    "pnlBtc": 0.553057
+    "spot": 64572.74,
+    "pnlBtc": 0.552509
    },
    {
-    "spot": 65791.81,
-    "pnlBtc": 0.581204
+    "spot": 65746.79,
+    "pnlBtc": 0.580163
    },
    {
-    "spot": 66988.03,
-    "pnlBtc": 0.608346
+    "spot": 66920.84,
+    "pnlBtc": 0.606847
    },
    {
-    "spot": 68184.24,
-    "pnlBtc": 0.634535
+    "spot": 68094.89,
+    "pnlBtc": 0.632611
    },
    {
-    "spot": 69380.46,
-    "pnlBtc": 0.659822
+    "spot": 69268.94,
+    "pnlBtc": 0.657501
    },
    {
-    "spot": 70576.67,
-    "pnlBtc": 0.684251
-   },
-   {
-    "spot": 71772.88,
-    "pnlBtc": 0.707866
+    "spot": 70442.99,
+    "pnlBtc": 0.681562
    }
   ],
   "method": "Aggregate terminal P&L for current open BTC options at each position's own expiry. Excludes time value, implied-volatility changes, fees and future trades."
