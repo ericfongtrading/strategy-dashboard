@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T23:38:02.082025+00:00",
+  "lastUpdated": "2026-12-24T05:52:01.577941+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -24,7 +24,21 @@
       "sub": "rules written from its own trades"
     }
   ],
-  "positions": [],
+  "positions": [
+    {
+      "symbol": "SCHOLES",
+      "direction": "Short",
+      "entry": "47,700",
+      "current": "47,780",
+      "size": "1 BTC",
+      "pnl": "-$80",
+      "pnlNum": -80,
+      "stop": "49,900",
+      "targets": "45,200 / 44,300",
+      "realized": "-",
+      "open": "100%"
+    }
+  ],
   "plans": [
     {
       "symbol": "IBRAHIMOVIC",
@@ -43,15 +57,6 @@
       "targets": "46,100 / 48,600 / 50,600",
       "conviction": 3,
       "status": "Waiting"
-    },
-    {
-      "symbol": "SCHOLES",
-      "direction": "Short",
-      "zone": "47,500 - 47,700",
-      "stop": "49,900",
-      "targets": "45,200 / 44,300",
-      "conviction": 3,
-      "status": "Order resting"
     }
   ],
   "recentTrades": [
@@ -752,5 +757,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $47,007"
+  "priceNote": "Unrealised P&L marked at $47,780"
 }
