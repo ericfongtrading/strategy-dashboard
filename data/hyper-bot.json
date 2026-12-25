@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T12:02:01.987862+00:00",
+  "lastUpdated": "2026-12-25T12:06:02.100294+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -41,6 +41,24 @@
       "zone": "44,150 - 44,750",
       "stop": "43,200",
       "targets": "46,100 / 48,600 / 50,600",
+      "conviction": 3,
+      "status": "Waiting"
+    },
+    {
+      "symbol": "BAGGIO",
+      "direction": "Short",
+      "zone": "50,300 - 51,200",
+      "stop": "51,750",
+      "targets": "49,400 / 48,800 / 47,600",
+      "conviction": 3,
+      "status": "Waiting"
+    },
+    {
+      "symbol": "ZOLA",
+      "direction": "Short",
+      "zone": "54,350 - 55,150",
+      "stop": "55,900",
+      "targets": "52,900 / 51,200 / 49,700",
       "conviction": 3,
       "status": "Waiting"
     }
