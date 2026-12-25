@@ -1,21 +1,21 @@
 {
-  "lastUpdated": "2026-12-24T23:28:01.124955+00:00",
+  "lastUpdated": "2026-12-25T10:04:02.161434+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
       "label": "Cumulative P&L",
-      "value": "-$1,667",
+      "value": "-$4,224",
       "tone": "bad",
-      "sub": "58 trades, 1 BTC each"
+      "sub": "59 trades, 1 BTC each"
     },
     {
       "label": "Win Rate",
-      "value": "55%",
-      "sub": "32W / 26L"
+      "value": "54%",
+      "sub": "32W / 27L"
     },
     {
       "label": "Profit Factor",
-      "value": "0.95",
+      "value": "0.88",
       "sub": "gross win / gross loss"
     },
     {
@@ -24,21 +24,7 @@
       "sub": "rules written from its own trades"
     }
   ],
-  "positions": [
-    {
-      "symbol": "SCHOLES",
-      "direction": "Short",
-      "entry": "47,700",
-      "current": "49,062",
-      "size": "1 BTC",
-      "pnl": "-$1,362",
-      "pnlNum": -1362,
-      "stop": "49,900",
-      "targets": "45,200 / 44,300",
-      "realized": "-",
-      "open": "100%"
-    }
-  ],
+  "positions": [],
   "plans": [
     {
       "symbol": "IBRAHIMOVIC",
@@ -69,6 +55,18 @@
     }
   ],
   "recentTrades": [
+    {
+      "date": "2026-12-25",
+      "entryDate": "2026-12-24",
+      "symbol": "SCHOLES",
+      "direction": "Short",
+      "entry": "47,700",
+      "exit": "50,257",
+      "pnl": "-$2,557",
+      "pnlNum": -2557,
+      "rMultiple": "-1.16R",
+      "note": "Manual close"
+    },
     {
       "date": "2026-12-18",
       "entryDate": "2026-12-18",
@@ -766,5 +764,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $49,062"
+  "priceNote": "Unrealised P&L marked at $50,357"
 }
