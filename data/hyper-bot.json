@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T10:08:01.451336+00:00",
+  "lastUpdated": "2026-12-25T12:02:01.987862+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -41,15 +41,6 @@
       "zone": "44,150 - 44,750",
       "stop": "43,200",
       "targets": "46,100 / 48,600 / 50,600",
-      "conviction": 3,
-      "status": "Waiting"
-    },
-    {
-      "symbol": "CRISTIANO",
-      "direction": "Short",
-      "zone": "47,800 - 48,450",
-      "stop": "49,900",
-      "targets": "46,250 / 45,200 / 44,300",
       "conviction": 3,
       "status": "Waiting"
     }
@@ -764,5 +755,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $50,263"
+  "priceNote": "Unrealised P&L marked at $50,318"
 }
