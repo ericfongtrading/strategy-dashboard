@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Market health &mdash; description, not forecast</title>
+<style>
+:root{
+  color-scheme:light;
+  --surface:#ffffff; --plane:#f9f9f9;
+  --ink-1:#191919; --ink-2:#666666; --ink-3:#8a8a8a;
+  --grid:#e7e7e7; --axis:#c2c2c2; --ring:rgba(11,11,11,.10);
+  --series-1:#257de0; --series-2:#f47230;
+  --warning:#fbb315; --good:#0aac23; --critical:#dc3c3d;
+  --neutral:#efefef;
+}
+@media (prefers-color-scheme:dark){
+  :root:where(:not([data-theme="light"])){
+    color-scheme:dark;
+    --surface:#191919; --plane:#0b0b0b;
+    --ink-1:#efefef; --ink-2:#9c9c9c; --ink-3:#7a7a7a;
+    --grid:#303030; --axis:#474747; --ring:rgba(255,255,255,.10);
+    --series-1:#338ced; --series-2:#e76624;
+    --neutral:#383838;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --surface:#191919; --plane:#0b0b0b;
+  --ink-1:#efefef; --ink-2:#9c9c9c; --ink-3:#7a7a7a;
+  --grid:#303030; --axis:#474747; --ring:rgba(255,255,255,.10);
+  --series-1:#338ced; --series-2:#e76624;
+  --neutral:#383838;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--plane);color:var(--ink-1);
+  font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;
+  -webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:28px 20px 72px}
+h1{font-size:25px;line-height:1.25;margin:0 0 4px;letter-spacing:-.01em}
+.sub{color:var(--ink-2);font-size:13.5px;margin:0 0 20px}
+h2{font-size:16px;margin:0 0 3px;letter-spacing:-.005em}
+.note{color:var(--ink-2);font-size:12.5px;margin:0 0 16px;max-width:76ch}
+.card{background:var(--surface);border:1px solid var(--ring);border-radius:12px;
+  padding:20px 22px;margin:0 0 18px}
+.banner{background:var(--surface);border:1px solid var(--ring);
+  border-left:3px solid var(--warning);border-radius:10px;padding:13px 16px;
+  margin:0 0 22px;font-size:13.5px;color:var(--ink-1)}
+.banner b{font-weight:650}
+.banner.stale{border-left-color:var(--critical)}
+#age{color:var(--ink-3)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(152px,1fr));
+  grid-auto-rows:1fr;
+  gap:1px;background:var(--ring);border:1px solid var(--ring);
+  border-radius:10px;overflow:hidden}
+.tile{background:var(--surface);padding:14px 16px}
+.tile-k{font-size:11.5px;letter-spacing:.04em;text-transform:uppercase;
+  color:var(--ink-2);margin-bottom:5px}
+.tile-v{font-size:25px;line-height:1.1;letter-spacing:-.015em}
+.tile-sub{font-size:11.5px;color:var(--ink-2);margin-top:5px}
+.sep{margin:0 5px;color:var(--ink-3)}
+.pill{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:999px;
+  border:1px solid var(--ring);color:var(--ink-2);margin-left:7px;
+  vertical-align:2px}
+.pill.warn{border-color:var(--warning);color:var(--ink-1)}
+.pill.ok{border-color:var(--axis)}
+
+/* ---- ranked diverging bar ---- */
+.legend{display:flex;gap:18px;align-items:center;margin:0 0 14px;
+  font-size:12.5px;color:var(--ink-2);flex-wrap:wrap}
+.sw{display:inline-block;width:11px;height:11px;border-radius:3px;
+  margin-right:6px;vertical-align:-1px}
+.bars{margin-top:2px}
+.bar-row{display:grid;grid-template-columns:170px 1fr;gap:14px;
+  align-items:center;padding:4px 0;outline:none}
+.bar-row:focus-visible .bar-tip,.bar-track:hover .bar-tip{opacity:1;
+  transform:translate(-50%,0)}
+.bar-name{font-size:13px;text-align:right;color:var(--ink-1);
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar-kind{display:block;font-size:11px;color:var(--ink-2)}
+.bar-track{position:relative;height:26px}
+.bar-zero{position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;
+  background:var(--axis)}
+.bar-fill{position:absolute;top:7px;height:12px}
+.bar-fill.neg{border-radius:4px 0 0 4px}
+.bar-fill.pos{border-radius:0 4px 4px 0}
+.bar-val{position:absolute;top:5px;font-size:12.5px;
+  font-variant-numeric:tabular-nums;color:var(--ink-1);white-space:nowrap}
+.bar-tip{position:absolute;left:50%;bottom:28px;transform:translate(-50%,4px);
+  background:var(--ink-1);color:var(--surface);font-size:12px;line-height:1.5;
+  padding:8px 11px;border-radius:7px;white-space:nowrap;pointer-events:none;
+  opacity:0;transition:opacity .12s,transform .12s;z-index:5}
+.axis-lab{display:grid;grid-template-columns:170px 1fr;gap:14px;
+  margin-top:8px;font-size:11.5px;color:var(--ink-2)}
+.axis-in{display:flex;justify-content:space-between;
+  font-variant-numeric:tabular-nums}
+.spread{margin-top:18px;padding-top:16px;border-top:1px solid var(--grid);
+  display:flex;gap:28px;flex-wrap:wrap;align-items:baseline}
+.spread b{font-size:21px;font-weight:600;letter-spacing:-.01em}
+.spread span{color:var(--ink-2);font-size:12.5px}
+
+/* ---- tables ---- */
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{text-align:left;padding:6px 9px;border-bottom:1px solid var(--grid)}
+thead th{font-size:11.5px;letter-spacing:.03em;text-transform:uppercase;
+  color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--axis)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.muted{color:var(--ink-3)}
+tbody tr:last-child td,tbody tr:last-child th{border-bottom:none}
+tr.here{background:color-mix(in srgb,var(--series-1) 9%,transparent)}
+tr.here th{font-weight:650}
+.heat{border-bottom:2px solid var(--surface)}
+.scale{display:flex;align-items:center;gap:7px;font-size:11.5px;
+  color:var(--ink-2);margin:0 0 11px}
+.scale i{display:block;width:26px;height:10px;border-radius:2px}
+.mini{display:block;height:7px;background:var(--neutral);border-radius:4px;
+  overflow:hidden;min-width:70px}
+.mini span{display:block;height:100%;background:var(--series-1);
+  border-radius:4px}
+.tiles.two{grid-template-columns:1fr 1fr}
+.scroll{overflow-x:auto;margin:0 -4px;padding:0 4px}
+details{margin-top:14px}
+summary{font-size:12.5px;color:var(--ink-2);cursor:pointer;
+  padding:5px 0;user-select:none}
+summary:hover{color:var(--ink-1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:720px){
+  .grid2{grid-template-columns:1fr}
+  .bar-row,.axis-lab{grid-template-columns:116px 1fr;gap:9px}
+  .bar-name{font-size:12px}
+}
+footer{color:var(--ink-2);font-size:12px;margin-top:34px;
+  padding-top:18px;border-top:1px solid var(--grid);max-width:84ch}
+footer b{color:var(--ink-1);font-weight:600}
+footer ul{margin:8px 0 0;padding-left:18px}
+footer li{margin:4px 0}
+</style></head><body><div class="wrap">
+
+<h1>Market health</h1>
+<p class="sub">2026-12-26 10:14 UTC &middot; prices through 2026-12-24 &middot; daily data, Yahoo
+  <span id="age"></span></p>
+<div class="banner stale" id="stale" hidden><b>These figures are out of date.</b>
+  <span id="stalemsg"></span> Every number below is a snapshot taken when the
+  page was generated, not a live quote.</div>
+
+<div class="banner"><b>This board describes. It does not forecast.</b>
+Every predictive claim we tested on this data has failed a control: semiconductors,
+gold, bitcoin and homebuilders all score inside their own vol-matched random walks
+on lead-time tests, and utilities &mdash; a control with no theory behind it
+&mdash; &ldquo;lead&rdquo; the market by more than semis do. No breadth reading
+separates rebounds that hold from rebounds that fail. Read these panels as
+measurements of what <i>is</i>, with historical ranges for scale.</div>
+
+<div class="card">
+  <h2>Where the S&amp;P is</h2>
+  <p class="note">Position inside the 21st decline of 10% or more from an
+  all-time high since 1963.</p>
+  <div class="tiles">
+    <div class="tile"><div class="tile-k">S&amp;P 500</div>
+      <div class="tile-v">7431</div>
+      <div class="tile-sub">2026-12-24</div></div>
+    <div class="tile"><div class="tile-k">Off the high</div>
+      <div class="tile-v">-5.0%</div>
+      <div class="tile-sub">peak 2026-10-06</div></div>
+    <div class="tile"><div class="tile-k">Decline low</div>
+      <div class="tile-v">-11.8%</div>
+      <div class="tile-sub">2026-12-15 &middot; -7.2% from here</div></div>
+    <div class="tile"><div class="tile-k">To a new high</div>
+      <div class="tile-v">+5.2%</div>
+      <div class="tile-sub">crossed &minus;10% on 2026-11-20</div></div>
+    <div class="tile"><div class="tile-k">Rebound</div>
+      <div class="tile-v">+7.8%</div>
+      <div class="tile-sub">#2 off the low &middot; 7 sessions</div></div>
+  </div>
+</div>
+
+<div class="card">
+  <h2>Divergence &mdash; risk assets against defensives</h2>
+  <p class="note">Move since the S&amp;P&rsquo;s own all-time high on 2026-10-06,
+  so every asset is measured over one common window. Distance from each
+  asset&rsquo;s <i>own</i> peak is in the tooltip and the table &mdash; those
+  peaks are different vintages (long treasuries last peaked in 2020), so they
+  do not compare directly.</p>
+  <div class="legend">
+    <span><span class="sw" style="background:var(--series-1)"></span>risk assets</span>
+    <span><span class="sw" style="background:var(--series-2)"></span>defensives</span>
+    <span><span class="sw" style="background:var(--ink-3)"></span>benchmark</span>
+  </div>
+  <div class="bars" role="list"><div class="bar-row" tabindex="0" role="listitem" aria-label="Bitcoin, risk, -42.9% since the S&amp;P all-time high, -60.9% below its own all-time high of 2025-10-06"><div class="bar-name">Bitcoin<span class="bar-kind">risk</span></div><div class="bar-track"><div class="bar-zero" aria-hidden="true"></div><div class="bar-fill neg" style="left:7.0800%;width:42.9200%;background:var(--series-1)"></div><div class="bar-val" style="left:calc(7.0800% + 8px);color:#ffffff">-42.9%</div><div class="bar-tip" aria-hidden="true">Bitcoin &middot; BTC-USD<br>since S&amp;P ATH <b>-42.9%</b><br>off own ATH -60.9% (peak 2025-10-06)<br>last 48833.49</div></div></div><div class="bar-row" tabindex="0" role="listitem" aria-label="Semis ETF, risk, -28.9% since the S&amp;P all-time high, -32.8% below its own all-time high of 2026-06-22"><div class="bar-name">Semis ETF<span class="bar-kind">risk</span></div><div class="bar-track"><div class="bar-zero" aria-hidden="true"></div><div class="bar-fill neg" style="left:21.1200%;width:28.8800%;background:var(--series-1)"></div><div class="bar-val" style="left:calc(21.1200% + 8px);color:#ffffff">-28.9%</div><div class="bar-tip" aria-hidden="true">Semis ETF &middot; SMH<br>since S&amp;P ATH <b>-28.9%</b><br>off own ATH -32.8% (peak 2026-06-22)<br>last 448.65</div></div></div><div class="bar-row" tabindex="0" role="listitem" aria-label="Semiconductors, risk, -26.3% since the S&amp;P all-time high, -33.4% below its own all-time high of 2026-06-22"><div class="bar-name">Semiconductors<span class="bar-kind">risk</span></div><div class="bar-track"><div class="bar-zero" aria-hidden="true"></div><div class="bar-fill neg" style="left:23.7100%;width:26.2900%;background:var(--series-1)"></div><div class="bar-val" style="left:calc(23.7100% + 8px);color:#ffffff">-26.3%</div><div class="bar-tip" aria-hidden="true">Semiconductors &middot; ^SOX<br>since S&amp;P ATH <b>-26.3%</b><br>off own ATH -33.4% (peak 2026-06-22)<br>last 9743.25</div></div></div><div class="bar-row" tabindex="0" role="listitem" aria-label="Gold, defensive, -12.9% since the S&amp;P all-time high, -31.4% below its own all-time high of 2026-01-29"><div class="bar-name">Gold<span class="bar-kind">defensive</span></div><div class="bar-track"><div class="bar-zero" aria-hidden="true"></div><div class="bar-fill neg" style="left:37.0900%;width:12.9100%;background:var(--series-2)"></div><div class="bar-val" style="right:calc(62.9100% + 8px)">-12.9%</div><div class="bar-tip" aria-hidden="true">Gold &middot; GC=F<br>since S&amp;P ATH <b>-12.9%</b><br>off own ATH -31.4% (peak 2026-01-29)<br>last 3646.70</div></div></div><div class="bar-row" tabindex="0" role="listitem" aria-label="Nasdaq 100, risk, -10.2% since the S&amp;P all-time high, -10.2% below its own all-time high of 2026-10-06"><div class="bar-name">Nasdaq 100<span class="bar-kind">risk</span></div><div class="bar-track"><div class="bar-zero" aria-hidden="true"></div><div class="bar-fill neg" style="left:39.7800%;width:10.2200%;background:var(--series-1)"></div><div class="bar-val" style="right:calc(60.2200% + 8px)">-10.2%</div><div class="bar-tip" aria-hidden="true">Nasdaq 100 &middot; QQQ<br>since S&amp;P ATH <b>-10.2%</b><br>off own ATH -10.2% (peak 2026-10-06)<br>last 680.84</div></div></div><div class="bar-row" tabindex="0" role="listitem" aria-label="S&amp;P 500, benchmark, -5.0% since the S&amp;P all-time high, -5.0% below its own all-time high of 2026-10-06"><div class="bar-name">S&amp;P 500<span class="bar-kind">benchmark</span></div><div class="bar-track"><div class="bar-zero" aria-hidden="true"></div><div class="bar-fill neg" style="left:45.0400%;width:4.9600%;background:var(--ink-3)"></div><div class="bar-val" style="right:calc(54.9600% + 8px)">-5.0%</div><div class="bar-tip" aria-hidden="true">S&amp;P 500 &middot; ^GSPC<br>since S&amp;P ATH <b>-5.0%</b><br>off own ATH -5.0% (peak 2026-10-06)<br>last 7430.93</div></div></div><div class="bar-row" tabindex="0" role="listitem" aria-label="Homebuilders, risk, -2.5% since the S&amp;P all-time high, -32.5% below its own all-time high of 2024-10-18"><div class="bar-name">Homebuilders<span class="bar-kind">risk</span></div><div class="bar-track"><div class="bar-zero" aria-hidden="true"></div><div class="bar-fill neg" style="left:47.4900%;width:2.5100%;background:var(--series-1)"></div><div class="bar-val" style="right:calc(52.5100% + 8px)">-2.5%</div><div class="bar-tip" aria-hidden="true">Homebuilders &middot; ITB<br>since S&amp;P ATH <b>-2.5%</b><br>off own ATH -32.5% (peak 2024-10-18)<br>last 84.54</div></div></div><div class="bar-row" tabindex="0" role="listitem" aria-label="Long Treasuries, defensive, +4.4% since the S&amp;P all-time high, -42.8% below its own all-time high of 2020-08-04"><div class="bar-name">Long Treasuries<span class="bar-kind">defensive</span></div><div class="bar-track"><div class="bar-zero" aria-hidden="true"></div><div class="bar-fill pos" style="left:50.0000%;width:4.3600%;background:var(--series-2)"></div><div class="bar-val" style="left:calc(54.3600% + 8px)">+4.4%</div><div class="bar-tip" aria-hidden="true">Long Treasuries &middot; TLT<br>since S&amp;P ATH <b>+4.4%</b><br>off own ATH -42.8% (peak 2020-08-04)<br>last 79.67</div></div></div><div class="bar-row" tabindex="0" role="listitem" aria-label="Utilities, defensive, +7.0% since the S&amp;P all-time high, -5.8% below its own all-time high of 2026-02-27"><div class="bar-name">Utilities<span class="bar-kind">defensive</span></div><div class="bar-track"><div class="bar-zero" aria-hidden="true"></div><div class="bar-fill pos" style="left:50.0000%;width:7.0200%;background:var(--series-2)"></div><div class="bar-val" style="left:calc(57.0200% + 8px)">+7.0%</div><div class="bar-tip" aria-hidden="true">Utilities &middot; XLU<br>since S&amp;P ATH <b>+7.0%</b><br>off own ATH -5.8% (peak 2026-02-27)<br>last 43.69</div></div></div><div class="bar-row" tabindex="0" role="listitem" aria-label="Staples, defensive, +9.9% since the S&amp;P all-time high, -3.0% below its own all-time high of 2026-11-27"><div class="bar-name">Staples<span class="bar-kind">defensive</span></div><div class="bar-track"><div class="bar-zero" aria-hidden="true"></div><div class="bar-fill pos" style="left:50.0000%;width:9.9100%;background:var(--series-2)"></div><div class="bar-val" style="left:calc(59.9100% + 8px)">+9.9%</div><div class="bar-tip" aria-hidden="true">Staples &middot; XLP<br>since S&amp;P ATH <b>+9.9%</b><br>off own ATH -3.0% (peak 2026-11-27)<br>last 89.01</div></div></div></div>
+  <div class="axis-lab"><div></div><div class="axis-in">
+    <span>&minus;50%</span><span>0</span><span>+50%</span>
+  </div></div>
+  <div class="spread">
+    <div><b>+32.0pp</b><br><span>spread, defensive median
+      +5.7% vs risk median -26.3%</span></div>
+    <div><span>Gold sits on the risk side of this chart despite being a
+      defensive asset &mdash; it is -12.9% since the S&amp;P peak.</span></div>
+  </div>
+  <details><summary>Table view</summary>
+    <div class="scroll"><table><thead><tr><th>Asset</th><th>Symbol</th>
+      <th>Kind</th><th class="n">Since S&amp;P ATH</th>
+      <th class="n">Off own ATH</th><th>Own ATH</th></tr></thead>
+      <tbody><tr><td>Bitcoin</td><td>BTC-USD</td><td>risk</td><td class='n'>-42.9%</td><td class='n'>-60.9%</td><td>2025-10-06</td></tr><tr><td>Semis ETF</td><td>SMH</td><td>risk</td><td class='n'>-28.9%</td><td class='n'>-32.8%</td><td>2026-06-22</td></tr><tr><td>Semiconductors</td><td>^SOX</td><td>risk</td><td class='n'>-26.3%</td><td class='n'>-33.4%</td><td>2026-06-22</td></tr><tr><td>Gold</td><td>GC=F</td><td>defensive</td><td class='n'>-12.9%</td><td class='n'>-31.4%</td><td>2026-01-29</td></tr><tr><td>Nasdaq 100</td><td>QQQ</td><td>risk</td><td class='n'>-10.2%</td><td class='n'>-10.2%</td><td>2026-10-06</td></tr><tr><td>S&amp;P 500</td><td>^GSPC</td><td>benchmark</td><td class='n'>-5.0%</td><td class='n'>-5.0%</td><td>2026-10-06</td></tr><tr><td>Homebuilders</td><td>ITB</td><td>risk</td><td class='n'>-2.5%</td><td class='n'>-32.5%</td><td>2024-10-18</td></tr><tr><td>Long Treasuries</td><td>TLT</td><td>defensive</td><td class='n'>+4.4%</td><td class='n'>-42.8%</td><td>2020-08-04</td></tr><tr><td>Utilities</td><td>XLU</td><td>defensive</td><td class='n'>+7.0%</td><td class='n'>-5.8%</td><td>2026-02-27</td></tr><tr><td>Staples</td><td>XLP</td><td>defensive</td><td class='n'>+9.9%</td><td class='n'>-3.0%</td><td>2026-11-27</td></tr></tbody></table></div>
+  </details>
+</div>
+
+<div class="grid2">
+<div class="card">
+  <h2>Breadth<span class="pill">reading only</span></h2>
+  <p class="note">497 current S&amp;P members as of 2026-12-24. Percentiles are
+  against 19 historical rebounds off a low 8&ndash;17% below the high,
+  measured at the same point (day +7), from a survivorship-free panel.
+  <b>None of these gauges discriminates</b> &mdash; all scored p&gt;0.15
+  between rebounds that held and rebounds that failed.</p>
+  <div class="tiles two"><div class='tile'><div class='tile-k'>Above 50-day</div><div class='tile-v'>52.3%</div><div class='tile-sub'>74th percentile<span class='sep'>&middot;</span>cohort median 43.3%</div></div><div class='tile'><div class='tile-k'>Above 200-day</div><div class='tile-v'>58.0%</div><div class='tile-sub'>79th percentile<span class='sep'>&middot;</span>cohort median 42.2%</div></div><div class='tile'><div class='tile-k'>52-week highs</div><div class='tile-v'>3.8%</div></div><div class='tile'><div class='tile-k'>52-week lows</div><div class='tile-v'>0.0%</div><div class='tile-sub'>16th percentile<span class='sep'>&middot;</span>cohort median 1.6%</div></div></div>
+  <p class="note" style="margin:14px 0 0">Since the 2026-12-15 low: above 50-day
+  +25.8pp, above 200-day +14.3pp.</p>
+</div>
+
+<div class="card">
+  <h2>Defensive sleeve<span class="pill ok">not armed</span></h2>
+  <p class="note">Live state of the vol-managed book. The sleeve arms when the
+  book&rsquo;s own drawdown reaches &minus;10% and disarms on a close above its
+  200-day mean. It has been armed on 22% of all days since 1980.</p>
+  <div class="tiles">
+    <div class="tile"><div class="tile-k">Equity weight</div>
+      <div class="tile-v">34.2%</div>
+      <div class="tile-sub">vol target 45.7% &times; cap 75.0%</div></div>
+    <div class="tile"><div class="tile-k">Realised vol</div>
+      <div class="tile-v">26.5%</div>
+      <div class="tile-sub">40-day, annualised &middot; target 12%</div></div>
+    <div class="tile"><div class="tile-k">Book drawdown</div>
+      <div class="tile-v">-6.65%</div>
+      <div class="tile-sub">arms at &minus;10%</div></div>
+  </div>
+  <p class="note" style="margin:14px 0 0">As of 2026-12-18 &mdash; the fund price
+  series runs a few sessions behind the index panels above.</p>
+</div>
+</div>
+
+<div class="card">
+  <h2>How far each asset fell in past S&amp;P declines<span class="pill">context, not forecast</span></h2>
+  <p class="note">Worst drawdown over the S&amp;P&rsquo;s own peak-to-trough
+  window, every decline of 10% or more since 1994. Shading scales within the table.
+  Semiconductors have fallen 1.3&ndash;1.7&times; the index in every one of
+  these, which is a reliable beta &mdash; and is also the whole reason they
+  appear to &ldquo;lead.&rdquo;</p>
+  <div class="scale"><span>shallower</span><i style='background:color-mix(in srgb,var(--series-1) 6%,transparent)'></i><i style='background:color-mix(in srgb,var(--series-1) 15%,transparent)'></i><i style='background:color-mix(in srgb,var(--series-1) 24%,transparent)'></i><i style='background:color-mix(in srgb,var(--series-1) 33%,transparent)'></i><i style='background:color-mix(in srgb,var(--series-1) 42%,transparent)'></i><span>deeper</span>
+    <span style="margin-left:6px">&middot; darkest = &minus;83%</span></div>
+  <div class="scroll"><table><thead><tr><th>S&amp;P peak</th>
+    <th class="n">S&amp;P</th><th class='n'>Semiconductors</th><th class='n'>Semis ETF</th><th class='n'>Nasdaq 100</th><th class='n'>Bitcoin</th><th class='n'>Homebuilders</th><th class='n'>Utilities</th><th class='n'>Staples</th><th class='n'>Long Treasuries</th><th class='n'>Gold</th></tr></thead><tbody><tr><th scope='row'>1997-10-07</th><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 11%,transparent)'>-10.8%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 17%,transparent)'>-25.0%</td><td class='n muted'>&mdash;</td><td class='n muted'>&mdash;</td><td class='n muted'>&mdash;</td><td class='n muted'>&mdash;</td><td class='n muted'>&mdash;</td><td class='n muted'>&mdash;</td><td class='n muted'>&mdash;</td><td class='n muted'>&mdash;</td></tr><tr><th scope='row'>1998-07-17</th><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 14%,transparent)'>-19.3%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 18%,transparent)'>-27.4%</td><td class='n muted'>&mdash;</td><td class='n muted'>&mdash;</td><td class='n muted'>&mdash;</td><td class='n muted'>&mdash;</td><td class='n muted'>&mdash;</td><td class='n muted'>&mdash;</td><td class='n muted'>&mdash;</td><td class='n muted'>&mdash;</td></tr><tr><th scope='row'>1999-07-16</th><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 11%,transparent)'>-12.1%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 11%,transparent)'>-11.4%</td><td class='n muted'>&mdash;</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 11%,transparent)'>-11.8%</td><td class='n muted'>&mdash;</td><td class='n muted'>&mdash;</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 9%,transparent)'>-8.1%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 12%,transparent)'>-13.8%</td><td class='n muted'>&mdash;</td><td class='n muted'>&mdash;</td></tr><tr><th scope='row'>2000-03-24</th><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 27%,transparent)'>-49.1%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 42%,transparent)'>-83.4%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 41%,transparent)'>-82.1%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 42%,transparent)'>-82.9%</td><td class='n muted'>&mdash;</td><td class='n muted'>&mdash;</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 21%,transparent)'>-35.8%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 8%,transparent)'>-5.7%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 6%,transparent)'>0.0%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 9%,transparent)'>-6.9%</td></tr><tr><th scope='row'>2007-10-09</th><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 31%,transparent)'>-56.8%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 34%,transparent)'>-65.5%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 33%,transparent)'>-61.7%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 28%,transparent)'>-52.0%</td><td class='n muted'>&mdash;</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 36%,transparent)'>-69.6%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 24%,transparent)'>-42.5%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 18%,transparent)'>-28.5%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 6%,transparent)'>-0.5%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 8%,transparent)'>-4.4%</td></tr><tr><th scope='row'>2015-05-21</th><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 12%,transparent)'>-14.2%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 16%,transparent)'>-22.2%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 15%,transparent)'>-20.9%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 11%,transparent)'>-12.2%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 11%,transparent)'>-10.6%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 14%,transparent)'>-19.4%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 9%,transparent)'>-7.4%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 9%,transparent)'>-7.0%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 8%,transparent)'>-4.0%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 12%,transparent)'>-12.8%</td></tr><tr><th scope='row'>2018-01-26</th><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 10%,transparent)'>-10.2%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 11%,transparent)'>-11.8%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 11%,transparent)'>-11.7%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 10%,transparent)'>-10.2%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 22%,transparent)'>-37.7%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 11%,transparent)'>-12.3%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 9%,transparent)'>-6.8%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 10%,transparent)'>-8.7%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 8%,transparent)'>-3.8%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 7%,transparent)'>-3.0%</td></tr><tr><th scope='row'>2018-09-20</th><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 15%,transparent)'>-19.8%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 16%,transparent)'>-22.9%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 16%,transparent)'>-23.3%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 15%,transparent)'>-22.0%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 28%,transparent)'>-50.4%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 16%,transparent)'>-23.1%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 7%,transparent)'>-2.8%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 11%,transparent)'>-10.5%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 8%,transparent)'>-4.0%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 7%,transparent)'>-2.0%</td></tr><tr><th scope='row'>2020-02-19</th><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 21%,transparent)'>-33.9%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 21%,transparent)'>-35.0%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 21%,transparent)'>-33.6%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 18%,transparent)'>-28.6%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 27%,transparent)'>-48.4%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 28%,transparent)'>-51.6%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 21%,transparent)'>-35.4%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 16%,transparent)'>-24.2%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 6%,transparent)'>-0.7%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 9%,transparent)'>-8.1%</td></tr><tr><th scope='row'>2022-01-03</th><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 17%,transparent)'>-25.4%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 26%,transparent)'>-45.4%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 25%,transparent)'>-44.4%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 21%,transparent)'>-34.3%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 32%,transparent)'>-60.1%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 23%,transparent)'>-38.9%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 11%,transparent)'>-11.3%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 11%,transparent)'>-12.1%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 19%,transparent)'>-30.0%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 10%,transparent)'>-9.3%</td></tr><tr><th scope='row'>2025-02-19</th><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 14%,transparent)'>-18.9%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 20%,transparent)'>-32.9%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 19%,transparent)'>-30.1%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 16%,transparent)'>-22.8%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 15%,transparent)'>-21.1%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 12%,transparent)'>-14.3%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 10%,transparent)'>-8.3%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 9%,transparent)'>-5.9%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 6%,transparent)'>0.0%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 7%,transparent)'>-3.0%</td></tr><tr><th scope='row'>2026-10-06 <span class='muted'>(open)</span></th><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 11%,transparent)'>-11.8%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 22%,transparent)'>-36.4%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 22%,transparent)'>-36.7%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 15%,transparent)'>-19.9%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 27%,transparent)'>-49.7%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 8%,transparent)'>-4.1%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 6%,transparent)'>-0.2%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 6%,transparent)'>-0.1%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 6%,transparent)'>-0.2%</td><td class='n heat' style='background:color-mix(in srgb,var(--series-1) 13%,transparent)'>-16.0%</td></tr></tbody></table></div>
+</div>
+
+<div class="card">
+  <h2>Rebound base rates<span class="pill">historical, not a probability for now</span></h2>
+  <p class="note">Of all rebounds inside a 10%+ decline since 1963, how many were
+  never undercut &mdash; counted by <i>ordinal</i>, because every episode
+  contains exactly one rebound that holds, so a pooled rate would measure
+  episode length instead of probability. The current rebound is unresolved and
+  is excluded from its own base rate. Your row is highlighted.</p>
+  <div class="grid2">
+    <div><table><thead><tr><th>Rebound of +5%</th><th class="n">Held</th>
+      <th class="n">Rate</th><th></th></tr></thead>
+      <tbody><tr><th scope='row'>1st</th><td class='n'>7/21</td><td class='n'>33%</td><td><span class='mini'><span style='width:33.3%'></span></span></td></tr><tr class='here'><th scope='row'>2nd</th><td class='n'>6/13</td><td class='n'>46%</td><td><span class='mini'><span style='width:46.2%'></span></span></td></tr><tr><th scope='row'>3rd</th><td class='n'>2/7</td><td class='n'>29%</td><td><span class='mini'><span style='width:28.6%'></span></span></td></tr><tr><th scope='row'>4th bounce</th><td class='n'>5/22</td><td class='n'>23%</td><td><span class='mini'><span style='width:22.7%'></span></span></td></tr></tbody></table></div>
+    <div><table><thead><tr><th>Rebound of +7%</th><th class="n">Held</th>
+      <th class="n">Rate</th><th></th></tr></thead>
+      <tbody><tr><th scope='row'>1st</th><td class='n'>10/21</td><td class='n'>48%</td><td><span class='mini'><span style='width:47.6%'></span></span></td></tr><tr class='here'><th scope='row'>2nd</th><td class='n'>5/10</td><td class='n'>50%</td><td><span class='mini'><span style='width:50.0%'></span></span></td></tr><tr><th scope='row'>3rd</th><td class='n'>1/5</td><td class='n'>20%</td><td><span class='mini'><span style='width:20.0%'></span></span></td></tr><tr><th scope='row'>4th bounce</th><td class='n'>4/14</td><td class='n'>29%</td><td><span class='mini'><span style='width:28.6%'></span></span></td></tr></tbody></table></div>
+  </div>
+</div>
+
+<footer>
+<b>What has been tested and failed.</b>
+<ul>
+<li><b>Lead times.</b> Semiconductors, gold, bitcoin and homebuilders were each
+tested for topping before the S&amp;P. None beats a random series of its own
+volatility at any horizon; the best cell in the whole battery was the 74th
+percentile, and the semi index sat at 52nd&ndash;66th. Utilities, included as a
+control, &ldquo;lead&rdquo; by 8.2 months against semis&rsquo; 6.8.</li>
+<li><b>Gold specifically.</b> Over 1968&ndash;2026 the median gap from a gold
+peak to the next S&amp;P peak is 71.7 months, and seven of gold&rsquo;s nine
+peaks came when the index was <i>already</i> down more than 10% &mdash; it
+follows equity stress rather than leading it.</li>
+<li><b>Breadth at a rebound.</b> Nine gauges, four horizons, nineteen episodes:
+three cells below p=0.05 where chance predicts about two, none holding at the
+neighbouring horizon. A nearest-neighbour classifier scored 53% against a 68%
+base rate.</li>
+</ul>
+<p style="margin-top:12px"><b>What survives.</b> Description: where price sits in
+its drawdown, how broad the participation is, which assets are carrying the
+decline, and how far each has fallen in comparable episodes before. Those are
+measurements. The step from a measurement to a forecast is the one the data
+does not support.</p>
+<p style="margin-top:10px">Breadth history from a survivorship-free panel of
+every US common stock above $5 (1962&ndash;2026, delisted names included); the
+live reading uses current index members and is therefore survivorship-biased
+&mdash; measured splice error is +1.9pp on the 50-day count and &minus;0.1pp on
+the 200-day. Sleeve figures come from the fund-price series, which is the one
+the strategy spec is written against.</p>
+</footer>
+</div>
+<script>
+// Self-dating. A published snapshot must say how old it is; nobody should have
+// to guess whether the figures on a live URL are current.
+(function () {
+  var d = new Date("2026-12-24T21:00:00Z");
+  var days = Math.floor((Date.now() - d.getTime()) / 86400000);
+  if (!isFinite(days) || days < 0) return;
+  var a = document.getElementById("age");
+  a.textContent = days === 0 ? " · today"
+    : " · " + days + (days === 1 ? " day old" : " days old");
+  if (days > 10) {
+    document.getElementById("stalemsg").textContent =
+      "The last price on this page is from 2026-12-24, " + days + " days ago.";
+    document.getElementById("stale").hidden = false;
+  }
+})();
+</script>
+</body></html>
