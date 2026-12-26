@@ -461,6 +461,32 @@ export const strategies: Strategy[] = [
       { date: '2026-08-19', entryDate: '2026-08-10', direction: 'Short', entry: '65,209', exit: '65,216', pnl: '$+899', pnlNum: 898.55 },
     ],
   },
+  {
+    id: 'market-health',
+    name: 'Market Health Monitor',
+    asset: 'US Equities / Cross-asset',
+    category: 'research',
+    edge: 'Measurement',
+    status: 'active',
+    statusLabel: 'Monitor',
+    cardSummary: 'A live read of where the US market sits: position in the drawdown, how broad the participation is, and how far risk assets have fallen against defensives. Built alongside the tests of whether any of it predicts anything, and it reports those too, including the ones that failed.',
+    description: 'A six-panel board that measures the current state of the US market and places it against history. It shows where the S&P sits inside its drawdown and which rebound off the low this is; breadth, as the share of stocks above their 50- and 200-day averages with new highs and lows; the spread between risk assets and defensives measured over one common window, so assets with peaks of different vintages stay comparable; how far each asset fell in every S&P decline of 10% or more since 1994; and the historical rate at which rebounds of this ordinal held. The breadth history behind it is survivorship-free, built from every US common stock above $5 back to 1962 with delisted names included, rather than from current index members. What makes the board worth keeping is the part most dashboards leave out. Each panel was tested for predictive content before it was drawn, and the tests are on the page next to the readings. Semiconductors, gold, bitcoin and homebuilders were each checked for topping ahead of the index and none beats a random series of its own volatility at any horizon, while utilities, included only as a control, lead by more than semiconductors do. Gold turns out to follow equity stress rather than lead it: seven of its nine peaks since 1968 came when the index was already more than 10% down. No breadth reading separates rebounds that hold from rebounds that fail. So the board describes, and says so plainly; nothing on it is captioned as a signal, a cycle phase or a lead time.',
+    dataSource: 'Daily Yahoo data; breadth from a survivorship-free US equity panel, 1962-2026. Regenerated on demand, and the page states its own age.',
+    highlights: [
+      'Six panels, all measurement: drawdown position, breadth, risk-versus-defensive divergence, historical drawdown magnitudes, and rebound base rates.',
+      'Breadth history is survivorship-free, from every US common stock above $5 since 1962 with delisted names included, not from the index as it looks today.',
+      'Every lead-time claim was tested against volatility-matched random walks and failed, including the ones that first looked strongest.',
+      'Rebound rates are counted by ordinal, because every episode contains exactly one rebound that holds, so a pooled rate would measure episode length instead of probability.',
+      'The page states what it cannot do, dates itself, and warns when the figures it is showing have gone stale.',
+    ],
+    extraMetrics: [
+      { label: 'Panels', value: '6' },
+      { label: 'Breadth history', value: '1962-2026' },
+      { label: 'Predictive claims that survived', value: 'None' },
+    ],
+    proofUrl: pdf('/market-health.html'),
+    proofLabel: 'Open the live board',
+  },
 ];
 
 
