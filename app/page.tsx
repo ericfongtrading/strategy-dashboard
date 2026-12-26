@@ -247,7 +247,9 @@ function SectionHeader({ title, count }: { title: string; count: number }) {
   return (
     <div className="flex items-baseline gap-3 mb-5">
       <h2 className="text-xl font-bold text-white">{title}</h2>
-      <span className="text-sm text-muted">{count} strategies</span>
+      <span className="text-sm text-muted">
+        {count} {count === 1 ? 'strategy' : 'strategies'}
+      </span>
     </div>
   );
 }
