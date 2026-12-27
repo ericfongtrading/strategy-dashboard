@@ -135,6 +135,19 @@ footer ul{margin:8px 0 0;padding-left:18px}
 footer li{margin:4px 0}
 </style>
 <style>
+/* The state is the first thing the page must answer, so it gets its own
+   block rather than a chip in a heading. Never colour-alone: the state is
+   spelled out in words and the reason is given underneath. */
+.state{border-radius:10px;padding:16px 18px;margin:0 0 18px;
+  border:1px solid var(--ring)}
+.state-k{font-size:11px;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--ink-2);margin:0 0 2px}
+.state-v{font-size:30px;font-weight:650;line-height:1.1;color:var(--ink-1)}
+.state-w{font-size:13px;color:var(--ink-2);margin-top:6px;max-width:68ch}
+.state.normal{background:color-mix(in srgb,var(--good) 10%,var(--surface))}
+.state.normal .state-v{color:var(--good)}
+.state.defensive{background:color-mix(in srgb,var(--warning) 14%,var(--surface))}
+.state.defensive .state-v{color:var(--warning)}
 .bar-row{display:grid;grid-template-columns:200px 1fr 86px;gap:12px;align-items:center;
   margin:0 0 9px}
 .bar-track{position:relative;height:22px}
@@ -153,8 +166,23 @@ footer li{margin:4px 0}
 <p class="note" style="margin:0 0 10px"><a href="research.html">Backtest record</a>
 &middot; <a href="market-health.html">Market health</a></p>
 <h1>Strategy tracker</h1>
-<p class="sub">Not armed &middot; prices through the 2026-12-24 close
+<p class="sub">prices through the 2026-12-24 close
 <span id="age">&middot; refreshed 0 min old</span></p>
+
+<div class="state normal">
+  <div class="state-k">Current state</div>
+  <div class="state-v">NORMAL SIZING</div>
+  <div class="state-w">the book is -5.83% below its own running high; the sleeve arms at -10%</div>
+</div>
+
+<h2>Where every dollar is</h2>
+<p class="note">Shares of <b>portfolio A</b>, which is itself 80% of the
+account. These four lines are the whole book and sum to 100%.</p>
+<table><thead><tr><th>Holding</th><th>What it is</th>
+<th class="n">Share of portfolio A</th></tr></thead>
+<tbody><tr><td><b>SPY</b></td><td>US equity (total return)</td><td class='n'>33.92%</td></tr><tr><td><b>TLT</b></td><td>20+yr Treasuries</td><td class='n'>3.94%</td></tr><tr><td><b>UUP</b></td><td>US dollar index</td><td class='n'>6.06%</td></tr><tr><td><b>T-BILLS</b></td><td>13-week (3-month) US Treasury bills</td><td class='n'>56.08%</td></tr><tr style='font-weight:600'><td>Total</td><td></td><td class='n'>100.00%</td></tr></tbody></table>
+<p class="note">T-bill leg: <b>13-week (3-month) US Treasury bill</b> (^IRX, Yahoo daily), currently yielding <b>4.33%</b> a
+year. rolled continuously; the backtest credits cash at this rate every day. Tested: at ZERO the CAGR falls 0.71pp and the maxDD worsens 1.0pp, so the drawdown claim does not rest on it (R178).</p>
 
 <div class="banner"><b>State changes only on a close.</b> Every rule in this
 strategy reads the daily close &mdash; the 40-day realised vol, the 200-day mean,
@@ -162,11 +190,10 @@ the &minus;10% arm, the stand-down and portfolio B's exits. Nothing intraday can
 change a position. What moves live on this page is the <b>mark</b> on positions
 already set and the <b>distance</b> to each trigger.</div>
 
-<h2>Portfolio A &mdash; current positions <span class='pill'>NOT ARMED</span></h2>
-<p class="note">Shares of portfolio A, which is itself 80% of the account.
-The sleeve weight <b>multiplies</b> the vol-target weight, it does not allocate:
-equity = vol target &times; sleeve. A permanent 10% defensive slice is held every
-day (R175); armed, it becomes 45%.</p>
+<h2>How those weights are built</h2>
+<p class="note">The sleeve weight <b>multiplies</b> the vol-target weight, it
+does not allocate: equity = vol target &times; sleeve. A permanent 10%
+defensive slice is held every day (R175); armed, it becomes 45%.</p>
 <div class="tiles"><div class='tile'><div class='tile-lab'>Equity (SPY)</div><div class='tile-val'>33.92%</div><div class='tile-sub'>vol target 45.2% &times; sleeve 75%</div></div><div class='tile'><div class='tile-lab'>Defensive slice</div><div class='tile-val'>10.00%</div><div class='tile-sub'>TLT 3.94% + UUP 6.06% of the book</div></div><div class='tile'><div class='tile-lab'>T-bills</div><div class='tile-val'>56.08%</div><div class='tile-sub'>earning 4.33%/yr</div></div><div class='tile'><div class='tile-lab'>Book off its high</div><div class='tile-val'>-5.83%</div><div class='tile-sub'>arms at &minus;10%: a further -4.42%</div></div></div>
 
 <h2>How far to each trigger</h2>
