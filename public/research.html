@@ -202,6 +202,61 @@ The equity leg did not move. Before and after, same window and convention:</p>
 <th class="n">max DD</th><th class="n">Sharpe</th></tr></thead>
 <tbody><tr><td>A 80% + B 75%</td><td class='n'>7.32%</td><td class='n'>-8.86%</td><td class='n'>0.76</td></tr><tr><td>Portfolio A alone</td><td class='n'>6.86%</td><td class='n'>-14.08%</td><td class='n'>0.57</td></tr></tbody></table>
 
+<h2>What is actually doing the work?</h2>
+<p class="note">One ingredient added at a time, each with a
+<b>matched-exposure static control</b> &mdash; the same <i>average</i> equity
+weight held constant, cash at the bill. The gap between a row and its static
+twin is the part that comes from holding less equity <b>at the right time</b>
+rather than just holding less of it.</p>
+<table><thead><tr><th>Book</th><th class="n">CAGR</th><th class="n">max DD</th>
+<th class="n">Sharpe</th><th class="n">static twin's DD</th>
+<th class="n">avg equity</th></tr></thead><tbody><tr><td>SPY buy &amp; hold</td><td class='n'>10.25%</td><td class='n'>-55.19%</td><td class='n'>0.48</td><td class='n' style='color:var(--ink-2)'>-55.19%</td><td class='n' style='color:var(--ink-2)'>100.0%</td></tr><tr><td>+ vol target (fully deployed)</td><td class='n'>8.36%</td><td class='n'>-27.46%</td><td class='n'>0.54</td><td class='n' style='color:var(--ink-2)'>-45.04%</td><td class='n' style='color:var(--ink-2)'>77.4%</td></tr><tr><td>+ 0.75 base scale</td><td class='n'>6.97%</td><td class='n'>-19.98%</td><td class='n'>0.54</td><td class='n' style='color:var(--ink-2)'>-35.09%</td><td class='n' style='color:var(--ink-2)'>58.1%</td></tr><tr><td>+ the &minus;10% sleeve</td><td class='n'>6.69%</td><td class='n'>-14.39%</td><td class='n'>0.55</td><td class='n' style='color:var(--ink-2)'>-33.16%</td><td class='n' style='color:var(--ink-2)'>54.6%</td></tr><tr style='font-weight:600'><td>+ TLT/UUP slice (live book)</td><td class='n'>7.14%</td><td class='n'>-13.58%</td><td class='n'>0.60</td><td class='n' style='color:var(--ink-2)'>-33.16%</td><td class='n' style='color:var(--ink-2)'>54.6%</td></tr></tbody></table>
+<p class="note"><b>The answer, in two numbers.</b> Of the 41.6pp of drawdown
+removed (&minus;55.19% &rarr; &minus;13.58%), about <b>22pp is simply holding
+less equity</b> &mdash; a static 54.6% book also gets to &minus;33.16% &mdash;
+and about <b>19.6pp is the timing</b>. Within the timing half, the
+<b>volatility target does roughly two-thirds of it</b> and the &minus;10%
+sleeve about one-sixth. Note the static control's Sharpe is <b>0.48 at every
+exposure</b>: diluting with cash cannot improve it. The strategy reaches 0.60.
+<b>So yes &mdash; it is mostly the volatility sizing, and the &minus;10% rule
+is a secondary refinement.</b></p>
+
+<h2>Is the drawdown one lucky episode?</h2>
+<p class="note">A maximum drawdown is a single event, so one number can hide
+everything. Here is every major decline separately.</p>
+<table><thead><tr><th>Book</th><th class='n'>2000&ndash;02</th><th class='n'>2007&ndash;09</th><th class='n'>2020</th><th class='n'>2022</th><th class='n'>2026 so far</th></tr></thead>
+<tbody><tr><td>SPY buy &amp; hold</td><td class='n'>-47.52%</td><td class='n'>-55.19%</td><td class='n'>-33.72%</td><td class='n'>-24.50%</td><td class='n'>-11.62%</td></tr><tr><td>+ vol target (full)</td><td class='n'>-27.46%</td><td class='n'>-24.57%</td><td class='n'>-17.09%</td><td class='n'>-16.50%</td><td class='n'>-9.58%</td></tr><tr><td>+ 0.75 base scale</td><td class='n'>-19.98%</td><td class='n'>-18.23%</td><td class='n'>-13.02%</td><td class='n'>-12.34%</td><td class='n'>-7.11%</td></tr><tr><td>+ the &minus;10% sleeve</td><td class='n'>-13.21%</td><td class='n'>-14.39%</td><td class='n'>-11.29%</td><td class='n'>-9.96%</td><td class='n'>-7.11%</td></tr><tr style='font-weight:600'><td>live book</td><td class='n'>-8.13%</td><td class='n'>-13.58%</td><td class='n'>-10.82%</td><td class='n'>-9.70%</td><td class='n'>-6.85%</td></tr></tbody></table>
+<p class="note">And the five worst episodes of the live book, which land
+between &minus;9.6% and &minus;13.6% across five unrelated crises &mdash;
+<b>not one lucky escape</b>:</p>
+<table><thead><tr><th class="n">Depth</th><th>From</th><th>Trough</th>
+<th>Recovered</th></tr></thead><tbody><tr><td class='n'>-13.58%</td><td>2007-07-20</td><td>2009-07-09</td><td>2010-04-14</td></tr><tr><td class='n'>-10.82%</td><td>2020-02-20</td><td>2020-03-18</td><td>2021-02-12</td></tr><tr><td class='n'>-10.43%</td><td>2021-12-28</td><td>2023-03-28</td><td>2023-12-12</td></tr><tr><td class='n'>-10.01%</td><td>2025-02-20</td><td>2025-04-21</td><td>2025-10-06</td></tr><tr><td class='n'>-9.62%</td><td>2011-05-02</td><td>2011-08-08</td><td>2012-03-13</td></tr></tbody></table>
+<p class="note">Portfolio A alone is the &minus;13.58% book. The
+&minus;8.72% headline is portfolio A <i>plus</i> the short sleeve (B), whose
+gains land inside the equity declines.</p>
+
+<h2>The cash leg, specified</h2>
+<p class="note">Cash sits in <b>13-week (3-month) US Treasury bills</b>, rolled
+continuously, credited daily at the <code>^IRX</code> rate. Mean 2.32% a year
+since 1996 (range &minus;0.10% to 6.22%); 4.33% today. The live book holds
+27.6% in bills on average, so each 1pp of yield is worth about 0.28pp of CAGR.
+Sensitivity:</p>
+<table><thead><tr><th>Cash assumption</th><th class="n">CAGR</th>
+<th class="n">max DD</th><th class="n">Sharpe</th></tr></thead>
+<tbody><tr style='font-weight:600'><td>as measured (^IRX, 13-week bill)</td><td class='n'>7.14%</td><td class='n'>-13.58%</td><td class='n'>0.60</td></tr><tr><td>cash earns NOTHING</td><td class='n'>6.43%</td><td class='n'>-14.58%</td><td class='n'>0.52</td></tr><tr><td>1pp below the bill</td><td class='n'>6.84%</td><td class='n'>-14.27%</td><td class='n'>0.57</td></tr><tr><td>1pp above the bill</td><td class='n'>7.43%</td><td class='n'>-12.87%</td><td class='n'>0.64</td></tr></tbody></table>
+<p class="note">Even if cash earned <b>nothing at all</b>, the drawdown moves
+only from &minus;13.58% to &minus;14.58%. <b>The drawdown claim does not rest
+on the bill assumption</b>; about 0.7pp of the return does.</p>
+
+<h2>Compounding</h2>
+<p class="note">The headline rate is a <b>CAGR &mdash; compound</b>, net of
+10bps costs. $100,000 in portfolio A at 7.14%:</p>
+<table><thead><tr><th class="n">Years</th><th class="n">Compound</th>
+<th class="n">Simple (wrong)</th></tr></thead><tbody><tr><td class='n'>5</td><td class='n'>$141,175</td><td class='n' style='color:var(--ink-2)'>$135,700</td></tr><tr><td class='n'>10</td><td class='n'>$199,304</td><td class='n' style='color:var(--ink-2)'>$171,400</td></tr><tr><td class='n'>15</td><td class='n'>$281,368</td><td class='n' style='color:var(--ink-2)'>$207,100</td></tr><tr><td class='n'>20</td><td class='n'>$397,222</td><td class='n' style='color:var(--ink-2)'>$242,800</td></tr><tr><td class='n'>30</td><td class='n'>$791,679</td><td class='n' style='color:var(--ink-2)'>$314,200</td></tr></tbody></table>
+<p class="note">It <b>doubles in about 10.1 years</b>, not 7.2. A 7.2-year
+double needs 10.1% a year &mdash; which is roughly buy-and-hold's rate, not
+this book's. The combined A+B book at 7.47% doubles in 9.6 years.</p>
+
 <h2>How it was tested</h2>
 <h3>A true walk-forward is not an era split</h3><p class='note'>Era splits, leave-one-out and subperiods all reuse information from the whole sample. Re-fitting the parameters yearly and trading only forward LOSES to the untuned default, and random parameters beat yearly re-fitting (R75). <b>So the parameters are documentation, not findings.</b> What survives is the structure: hold 20-50pp less equity after a drawdown, in some reasonable defensive asset. Nothing finer is supported.</p><h3>Always run the trivial control</h3><p class='note'>Random parameters, equal-weight-everything, matched exposure, random labels at the same sizes. When random beats the incumbent, the incumbent is the outlier - that is how the dollar-volume bug was found. 299 of 300 random parameter draws beat buy-and-hold on Sharpe, which is what makes the structure credible and the specific numbers not.</p><h3>Frontier or peak</h3><p class='note'>A monotone sweep is a frontier - a dial you choose a point on. A peak is a fitted parameter. The vol target's sweep is monotone and Sharpe is flat across a 5x range, so it is a pure risk dial. The permanent slice's sweep PEAKS, which is why it was adopted at the largest robust value rather than the best one.</p><h3>A maxDD is one episode</h3><p class='note'>At every vol target the 1986-2026 maximum drawdown IS the 2000-2006 drawdown. Levels do not travel between samples; ratios do. Quote the ratio.</p><h3>Benchmark against what you would otherwise buy</h3><p class='note'>Not against zero, and not against an unlevered version of itself. Credit the cash at the T-bill rate and match the average exposure, or the comparison flatters whichever book holds more cash.</p>
 
