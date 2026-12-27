@@ -151,10 +151,13 @@ currently live</p>
 
 <div class="banner"><b>The claim, stated so it can be falsified.</b> Holding
 20&ndash;50 percentage points less equity after a drawdown, with the spare capital
-in T-bills and a small defensive slice, roughly <b>quarters the maximum drawdown</b>
-of a buy-and-hold S&amp;P position and costs about <b>2.7 percentage points of
-annual return</b>. It does <i>not</i> beat buy-and-hold on return, and nothing
-in this record claims it predicts anything.</div>
+in T-bills and a small defensive slice, cuts the maximum drawdown of a
+buy-and-hold S&amp;P position from &minus;55% to <b>roughly &minus;10% to
+&minus;14%</b>, and costs about <b>3 percentage points of annual return</b>.
+It does <i>not</i> beat buy-and-hold on return, and nothing in this record
+claims it predicts anything. <b>The &minus;8.72% in the table below depends on
+a single 2007 short trade</b> &mdash; read the leave-one-out section before
+quoting it.</div>
 
 <h2>The rules</h2>
 <p class="note">Four rules, applied to the daily close. There is no stock
@@ -186,12 +189,12 @@ take-profit, a stop, an armed break-even exit and an 84-session time stop.</p>
 by volatility. Calmar is CAGR over maximum drawdown.</p>
 <table><thead><tr><th>Book</th><th>What it is</th><th class="n">CAGR</th>
 <th class="n">max DD</th><th class="n">Sharpe</th><th class="n">Calmar</th></tr></thead>
-<tbody><tr style='font-weight:600'><td>A 80% + B 75%</td><td>the book actually run</td><td class='n'>7.47%</td><td class='n'>-8.72%</td><td class='n'>0.79</td><td class='n'>0.86</td></tr><tr style='font-weight:600'><td>Portfolio A alone</td><td>no short sleeve</td><td class='n'>7.11%</td><td class='n'>-13.58%</td><td class='n'>0.60</td><td class='n'>0.52</td></tr><tr><td>S&amp;P 500 total return</td><td>buy and hold</td><td class='n'>10.16%</td><td class='n'>-55.19%</td><td class='n'>0.48</td><td class='n'>0.18</td></tr><tr><td>Static 44% SPY / 56% bills</td><td>matched average exposure</td><td class='n'>6.17%</td><td class='n'>-26.91%</td><td class='n'>0.48</td><td class='n'>0.23</td></tr></tbody></table>
+<tbody><tr style='font-weight:600'><td>A 80% + B 75%</td><td>the book actually run</td><td class='n'>7.47%</td><td class='n'>-8.72%</td><td class='n'>0.79</td><td class='n'>0.86</td></tr><tr style='font-weight:600'><td>A 80%, no shorts</td><td>B removed entirely</td><td class='n'>6.20%</td><td class='n'>-10.44%</td><td class='n'>0.60</td><td class='n'>0.59</td></tr><tr style='font-weight:600'><td>Portfolio A alone</td><td>100% invested, no B</td><td class='n'>7.11%</td><td class='n'>-13.58%</td><td class='n'>0.60</td><td class='n'>0.52</td></tr><tr><td>S&amp;P 500 total return</td><td>buy and hold</td><td class='n'>10.16%</td><td class='n'>-55.19%</td><td class='n'>0.48</td><td class='n'>0.18</td></tr><tr><td>Static 44% SPY / 56% bills</td><td>matched average exposure</td><td class='n'>6.17%</td><td class='n'>-26.91%</td><td class='n'>0.48</td><td class='n'>0.23</td></tr></tbody></table>
 
 <h2>Maximum drawdown</h2>
 <p class="note">The one axis on which this strategy wins, and the reason it
 exists. Axis 0 to &minus;60%.</p>
-<div class='bar-row' title='S&amp;P 500 total return: CAGR 10.16%, maxDD -55.19%, Sharpe 0.48'><div class='bar-name'>S&amp;P 500 total return<span class='bar-kind'>benchmark</span></div><div class='bar-track'><div class='bar-fill' style='left:0;width:91.983%;background:var(--series-1)'></div></div><div class='bar-val'>-55.19%</div></div><div class='bar-row' title='Static 44% SPY / 56% bills: CAGR 6.17%, maxDD -26.91%, Sharpe 0.48'><div class='bar-name'>Static 44% SPY / 56% bills<span class='bar-kind'>benchmark</span></div><div class='bar-track'><div class='bar-fill' style='left:0;width:44.850%;background:var(--series-1)'></div></div><div class='bar-val'>-26.91%</div></div><div class='bar-row' title='Portfolio A alone: CAGR 7.11%, maxDD -13.58%, Sharpe 0.60'><div class='bar-name'>Portfolio A alone<span class='bar-kind'>this strategy</span></div><div class='bar-track'><div class='bar-fill' style='left:0;width:22.633%;background:var(--series-2)'></div></div><div class='bar-val'>-13.58%</div></div><div class='bar-row' title='A 80% + B 75%: CAGR 7.47%, maxDD -8.72%, Sharpe 0.79'><div class='bar-name'>A 80% + B 75%<span class='bar-kind'>this strategy</span></div><div class='bar-track'><div class='bar-fill' style='left:0;width:14.533%;background:var(--series-2)'></div></div><div class='bar-val'>-8.72%</div></div>
+<div class='bar-row' title='S&amp;P 500 total return: CAGR 10.16%, maxDD -55.19%, Sharpe 0.48'><div class='bar-name'>S&amp;P 500 total return<span class='bar-kind'>benchmark</span></div><div class='bar-track'><div class='bar-fill' style='left:0;width:91.983%;background:var(--series-1)'></div></div><div class='bar-val'>-55.19%</div></div><div class='bar-row' title='Static 44% SPY / 56% bills: CAGR 6.17%, maxDD -26.91%, Sharpe 0.48'><div class='bar-name'>Static 44% SPY / 56% bills<span class='bar-kind'>benchmark</span></div><div class='bar-track'><div class='bar-fill' style='left:0;width:44.850%;background:var(--series-1)'></div></div><div class='bar-val'>-26.91%</div></div><div class='bar-row' title='Portfolio A alone: CAGR 7.11%, maxDD -13.58%, Sharpe 0.60'><div class='bar-name'>Portfolio A alone<span class='bar-kind'>this strategy</span></div><div class='bar-track'><div class='bar-fill' style='left:0;width:22.633%;background:var(--series-2)'></div></div><div class='bar-val'>-13.58%</div></div><div class='bar-row' title='A 80%, no shorts: CAGR 6.20%, maxDD -10.44%, Sharpe 0.60'><div class='bar-name'>A 80%, no shorts<span class='bar-kind'>this strategy</span></div><div class='bar-track'><div class='bar-fill' style='left:0;width:17.400%;background:var(--series-2)'></div></div><div class='bar-val'>-10.44%</div></div><div class='bar-row' title='A 80% + B 75%: CAGR 7.47%, maxDD -8.72%, Sharpe 0.79'><div class='bar-name'>A 80% + B 75%<span class='bar-kind'>this strategy</span></div><div class='bar-track'><div class='bar-fill' style='left:0;width:14.533%;background:var(--series-2)'></div></div><div class='bar-val'>-8.72%</div></div>
 <p class="note">Read the return column alongside it: the S&amp;P earns 2.7pp a
 year more. This is a trade, not a free lunch.</p>
 
@@ -234,6 +237,37 @@ between &minus;9.6% and &minus;13.6% across five unrelated crises &mdash;
 <p class="note">Portfolio A alone is the &minus;13.58% book. The
 &minus;8.72% headline is portfolio A <i>plus</i> the short sleeve (B), whose
 gains land inside the equity declines.</p>
+
+<h2>How much of this is portfolio B? &mdash; and it is one trade</h2>
+<p class="note">The combined book is A at <b>80%</b> with <b>20% in bills</b>,
+plus the short overlay. So part of its lower drawdown is simply dilution, not
+the shorts. Separating them, 1996 start:</p>
+<table><thead><tr><th>Book</th><th class="n">CAGR</th><th class="n">max DD</th>
+<th class="n">Sharpe</th></tr></thead><tbody>
+<tr><td>Portfolio A alone, 100% invested</td><td class="n">7.11%</td>
+<td class="n">&minus;13.58%</td><td class="n">0.60</td></tr>
+<tr><td>A at 80%, 20% in bills, <b>no shorts</b></td><td class="n">6.20%</td>
+<td class="n">&minus;10.44%</td><td class="n">0.60</td></tr>
+<tr style="font-weight:600"><td>A at 80% + B shorts (live)</td>
+<td class="n">7.47%</td><td class="n">&minus;8.72%</td><td class="n">0.79</td></tr>
+</tbody></table>
+<p class="note">Of the 4.86pp gap, <b>3.14pp (65%) is dilution</b> and
+<b>1.72pp (35%) is the shorts</b>. The shorts do add <b>+1.28pp of return</b>
+despite the cash drag, and lift Sharpe from 0.60 to 0.79.</p>
+
+<p class="note">But B has taken only <b>9 fills since 1996</b>, so the right
+test is leave-one-out <b>on the trades</b>. Drop each fill and rebuild:</p>
+<table><thead><tr><th>Drop this fill</th><th class="n">Exit</th>
+<th class="n">Gross</th><th class="n">CAGR</th><th class="n">max DD</th>
+<th class="n">DD change</th></tr></thead><tbody><tr><td>1999-05-26</td><td class='n'>TIME</td><td class='n'>+0.95%</td><td class='n'>7.44%</td><td class='n'>-8.72%</td><td class='n'>+0.00</td></tr><tr><td>2000-01-31</td><td class='n'>TIME</td><td class='n'>-3.12%</td><td class='n'>7.55%</td><td class='n'>-8.72%</td><td class='n'>+0.00</td></tr><tr style='font-weight:600;background:color-mix(in srgb,var(--warning) 14%,transparent)'><td>2007-11-09</td><td class='n'>TP</td><td class='n'>+9.64%</td><td class='n'>7.22%</td><td class='n'>-10.44%</td><td class='n'>-1.72</td></tr><tr><td>2015-06-16</td><td class='n'>TP</td><td class='n'>+10.10%</td><td class='n'>7.21%</td><td class='n'>-8.72%</td><td class='n'>+0.00</td></tr><tr><td>2015-12-15</td><td class='n'>TP</td><td class='n'>+9.93%</td><td class='n'>7.22%</td><td class='n'>-8.72%</td><td class='n'>+0.00</td></tr><tr><td>2023-08-17</td><td class='n'>BE</td><td class='n'>+1.59%</td><td class='n'>7.46%</td><td class='n'>-8.72%</td><td class='n'>+0.00</td></tr><tr><td>2024-12-23</td><td class='n'>TP</td><td class='n'>+14.31%</td><td class='n'>7.10%</td><td class='n'>-8.72%</td><td class='n'>+0.00</td></tr><tr><td>2025-11-24</td><td class='n'>TIME</td><td class='n'>+4.11%</td><td class='n'>7.36%</td><td class='n'>-8.72%</td><td class='n'>+0.00</td></tr><tr><td>2026-09-11</td><td class='n'>TIME</td><td class='n'>+2.10%</td><td class='n'>7.41%</td><td class='n'>-8.72%</td><td class='n'>+0.00</td></tr></tbody></table>
+<div class="banner"><b>The &minus;8.72% drawdown is a single-trade claim.</b>
+Removing the <b>2007-11-09</b> GFC short alone takes the drawdown to
+&minus;10.44% &mdash; exactly the no-shorts figure. Every other fill leaves it
+unchanged to two decimals. The <i>return</i> and <i>Sharpe</i> contributions
+are spread across about five trades, but the headline drawdown is not.
+<b>Budget for &minus;10.44% or worse, not &minus;8.72%</b>, and treat
+portfolio A's &minus;13.58% as the figure that actually has 8,500 days of
+evidence behind it.</div>
 
 <h2>The cash leg, specified</h2>
 <p class="note">Cash sits in <b>13-week (3-month) US Treasury bills</b>, rolled
