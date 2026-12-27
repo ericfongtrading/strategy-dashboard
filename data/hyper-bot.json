@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T12:14:01.187562+00:00",
+  "lastUpdated": "2026-12-27T21:28:02.077626+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -45,6 +45,15 @@
       "status": "Waiting"
     },
     {
+      "symbol": "DROGBA",
+      "direction": "Long",
+      "zone": "48,650 - 49,150",
+      "stop": "47,950",
+      "targets": "50,350 / 51,000 / 52,700",
+      "conviction": 3,
+      "status": "Waiting"
+    },
+    {
       "symbol": "BAGGIO",
       "direction": "Short",
       "zone": "50,300 - 51,200",
@@ -56,9 +65,9 @@
     {
       "symbol": "ZOLA",
       "direction": "Short",
-      "zone": "54,350 - 55,150",
-      "stop": "55,900",
-      "targets": "52,900 / 51,200 / 49,700",
+      "zone": "51,480 - 52,800",
+      "stop": "53,000",
+      "targets": "50,450 / 48,800 / 41,000",
       "conviction": 3,
       "status": "Waiting"
     }
@@ -773,5 +782,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $49,898"
+  "priceNote": "Unrealised P&L marked at $49,564"
 }
