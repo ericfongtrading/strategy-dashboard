@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The defensive sleeve &mdash; full backtest record</title>
+<style>
+:root{
+  color-scheme:light;
+  --surface:#ffffff; --plane:#f9f9f9;
+  --ink-1:#191919; --ink-2:#666666; --ink-3:#8a8a8a;
+  --grid:#e7e7e7; --axis:#c2c2c2; --ring:rgba(11,11,11,.10);
+  --series-1:#257de0; --series-2:#f47230;
+  --warning:#fbb315; --good:#0aac23; --critical:#dc3c3d;
+  --neutral:#efefef;
+}
+@media (prefers-color-scheme:dark){
+  :root:where(:not([data-theme="light"])){
+    color-scheme:dark;
+    --surface:#191919; --plane:#0b0b0b;
+    --ink-1:#efefef; --ink-2:#9c9c9c; --ink-3:#7a7a7a;
+    --grid:#303030; --axis:#474747; --ring:rgba(255,255,255,.10);
+    --series-1:#338ced; --series-2:#e76624;
+    --neutral:#383838;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --surface:#191919; --plane:#0b0b0b;
+  --ink-1:#efefef; --ink-2:#9c9c9c; --ink-3:#7a7a7a;
+  --grid:#303030; --axis:#474747; --ring:rgba(255,255,255,.10);
+  --series-1:#338ced; --series-2:#e76624;
+  --neutral:#383838;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--plane);color:var(--ink-1);
+  font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;
+  -webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:28px 20px 72px}
+h1{font-size:25px;line-height:1.25;margin:0 0 4px;letter-spacing:-.01em}
+.sub{color:var(--ink-2);font-size:13.5px;margin:0 0 20px}
+h2{font-size:16px;margin:0 0 3px;letter-spacing:-.005em}
+.note{color:var(--ink-2);font-size:12.5px;margin:0 0 16px;max-width:76ch}
+.card{background:var(--surface);border:1px solid var(--ring);border-radius:12px;
+  padding:20px 22px;margin:0 0 18px}
+.banner{background:var(--surface);border:1px solid var(--ring);
+  border-left:3px solid var(--warning);border-radius:10px;padding:13px 16px;
+  margin:0 0 22px;font-size:13.5px;color:var(--ink-1)}
+.banner b{font-weight:650}
+.banner.stale{border-left-color:var(--critical)}
+#age{color:var(--ink-3)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(152px,1fr));
+  grid-auto-rows:1fr;
+  gap:1px;background:var(--ring);border:1px solid var(--ring);
+  border-radius:10px;overflow:hidden}
+.tile{background:var(--surface);padding:14px 16px}
+.tile-k{font-size:11.5px;letter-spacing:.04em;text-transform:uppercase;
+  color:var(--ink-2);margin-bottom:5px}
+.tile-v{font-size:25px;line-height:1.1;letter-spacing:-.015em}
+.tile-sub{font-size:11.5px;color:var(--ink-2);margin-top:5px}
+.sep{margin:0 5px;color:var(--ink-3)}
+.pill{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:999px;
+  border:1px solid var(--ring);color:var(--ink-2);margin-left:7px;
+  vertical-align:2px}
+.pill.warn{border-color:var(--warning);color:var(--ink-1)}
+.pill.ok{border-color:var(--axis)}
+
+/* ---- ranked diverging bar ---- */
+.legend{display:flex;gap:18px;align-items:center;margin:0 0 14px;
+  font-size:12.5px;color:var(--ink-2);flex-wrap:wrap}
+.sw{display:inline-block;width:11px;height:11px;border-radius:3px;
+  margin-right:6px;vertical-align:-1px}
+.bars{margin-top:2px}
+.bar-row{display:grid;grid-template-columns:170px 1fr;gap:14px;
+  align-items:center;padding:4px 0;outline:none}
+.bar-row:focus-visible .bar-tip,.bar-track:hover .bar-tip{opacity:1;
+  transform:translate(-50%,0)}
+.bar-name{font-size:13px;text-align:right;color:var(--ink-1);
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar-kind{display:block;font-size:11px;color:var(--ink-2)}
+.bar-track{position:relative;height:26px}
+.bar-zero{position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;
+  background:var(--axis)}
+.bar-fill{position:absolute;top:7px;height:12px}
+.bar-fill.neg{border-radius:4px 0 0 4px}
+.bar-fill.pos{border-radius:0 4px 4px 0}
+.bar-val{position:absolute;top:5px;font-size:12.5px;
+  font-variant-numeric:tabular-nums;color:var(--ink-1);white-space:nowrap}
+.bar-tip{position:absolute;left:50%;bottom:28px;transform:translate(-50%,4px);
+  background:var(--ink-1);color:var(--surface);font-size:12px;line-height:1.5;
+  padding:8px 11px;border-radius:7px;white-space:nowrap;pointer-events:none;
+  opacity:0;transition:opacity .12s,transform .12s;z-index:5}
+.axis-lab{display:grid;grid-template-columns:170px 1fr;gap:14px;
+  margin-top:8px;font-size:11.5px;color:var(--ink-2)}
+.axis-in{display:flex;justify-content:space-between;
+  font-variant-numeric:tabular-nums}
+.spread{margin-top:18px;padding-top:16px;border-top:1px solid var(--grid);
+  display:flex;gap:28px;flex-wrap:wrap;align-items:baseline}
+.spread b{font-size:21px;font-weight:600;letter-spacing:-.01em}
+.spread span{color:var(--ink-2);font-size:12.5px}
+
+/* ---- tables ---- */
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{text-align:left;padding:6px 9px;border-bottom:1px solid var(--grid)}
+thead th{font-size:11.5px;letter-spacing:.03em;text-transform:uppercase;
+  color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--axis)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.muted{color:var(--ink-3)}
+tbody tr:last-child td,tbody tr:last-child th{border-bottom:none}
+tr.here{background:color-mix(in srgb,var(--series-1) 9%,transparent)}
+tr.here th{font-weight:650}
+.heat{border-bottom:2px solid var(--surface)}
+.scale{display:flex;align-items:center;gap:7px;font-size:11.5px;
+  color:var(--ink-2);margin:0 0 11px}
+.scale i{display:block;width:26px;height:10px;border-radius:2px}
+.mini{display:block;height:7px;background:var(--neutral);border-radius:4px;
+  overflow:hidden;min-width:70px}
+.mini span{display:block;height:100%;background:var(--series-1);
+  border-radius:4px}
+.tiles.two{grid-template-columns:1fr 1fr}
+.scroll{overflow-x:auto;margin:0 -4px;padding:0 4px}
+details{margin-top:14px}
+summary{font-size:12.5px;color:var(--ink-2);cursor:pointer;
+  padding:5px 0;user-select:none}
+summary:hover{color:var(--ink-1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:720px){
+  .grid2{grid-template-columns:1fr}
+  .bar-row,.axis-lab{grid-template-columns:116px 1fr;gap:9px}
+  .bar-name{font-size:12px}
+}
+footer{color:var(--ink-2);font-size:12px;margin-top:34px;
+  padding-top:18px;border-top:1px solid var(--grid);max-width:84ch}
+footer b{color:var(--ink-1);font-weight:600}
+footer ul{margin:8px 0 0;padding-left:18px}
+footer li{margin:4px 0}
+</style>
+<style>
+.bar-row{display:grid;grid-template-columns:230px 1fr 76px;gap:12px;align-items:center;margin:0 0 9px}
+.bar-track{position:relative;height:22px}
+.bar-fill{position:absolute;top:3px;height:16px;border-radius:4px}
+.bar-val{position:static;font-variant-numeric:tabular-nums;font-size:13px;
+  text-align:right;color:var(--ink-1);white-space:nowrap}
+h3{font-size:15px;margin:18px 0 4px}
+td,th{vertical-align:top}
+@media(max-width:820px){.bar-row{grid-template-columns:150px 1fr 66px}}
+</style>
+</head><body><div class="wrap">
+
+<h1>The defensive sleeve</h1>
+<p class="sub">Full backtest record &middot; 1996&ndash;2026 &middot; the configuration
+currently live</p>
+
+<div class="banner"><b>The claim, stated so it can be falsified.</b> Holding
+20&ndash;50 percentage points less equity after a drawdown, with the spare capital
+in T-bills and a small defensive slice, roughly <b>quarters the maximum drawdown</b>
+of a buy-and-hold S&amp;P position and costs about <b>2.7 percentage points of
+annual return</b>. It does <i>not</i> beat buy-and-hold on return, and nothing
+in this record claims it predicts anything.</div>
+
+<h2>The rules</h2>
+<p class="note">Four rules, applied to the daily close. There is no stock
+selection and no forecast anywhere in them.</p>
+<table><tbody>
+<tr><td><b>1. Core</b></td><td>Hold plain SPY (total return). No name selection
+&mdash; R111 measured selection as worth zero against a random pick from the same
+liquidity pool.</td></tr>
+<tr><td><b>2. Vol target</b></td><td>Scale equity to a 12% annual volatility
+target using 40-day realised vol, capped at 100%, with an asymmetric ratchet:
+the weight falls freely, and only rises again while the book is above its own
+200-day mean.</td></tr>
+<tr><td><b>3. The sleeve</b></td><td>When the <b>vol-targeted book's own</b>
+curve falls 10% below its running high, multiply equity by 0.40 instead of 0.75.
+Stand down on a close above that curve's 200-day mean. <b>This reads the book,
+not an index</b> &mdash; a distinction that was wrong in the written spec for
+months (R174).</td></tr>
+<tr><td><b>4. The slice</b></td><td>Hold 10% in TLT and UUP every day, inverse-volatility
+weighted on 500 days, rebalanced monthly; armed, the slice becomes 45%. The rest
+is T-bills, credited at the 13-week rate.</td></tr>
+</tbody></table>
+<p class="note">A second, independent book (&ldquo;portfolio B&rdquo;) takes at
+most one short at a time off a breadth gate, 75% of the account per trade, with a
+take-profit, a stop, an armed break-even exit and an 84-session time stop.</p>
+
+<h2>Results</h2>
+<p class="note">1996&ndash;2026. Costs of 10bps charged on every weight change.
+<b>Sharpe is excess over the 13-week T-bill, daily</b> &mdash; not return divided
+by volatility. Calmar is CAGR over maximum drawdown.</p>
+<table><thead><tr><th>Book</th><th>What it is</th><th class="n">CAGR</th>
+<th class="n">max DD</th><th class="n">Sharpe</th><th class="n">Calmar</th></tr></thead>
+<tbody><tr style='font-weight:600'><td>A 80% + B 75%</td><td>the book actually run</td><td class='n'>7.47%</td><td class='n'>-8.72%</td><td class='n'>0.79</td><td class='n'>0.86</td></tr><tr style='font-weight:600'><td>Portfolio A alone</td><td>no short sleeve</td><td class='n'>7.11%</td><td class='n'>-13.58%</td><td class='n'>0.60</td><td class='n'>0.52</td></tr><tr><td>S&amp;P 500 total return</td><td>buy and hold</td><td class='n'>10.16%</td><td class='n'>-55.19%</td><td class='n'>0.48</td><td class='n'>0.18</td></tr><tr><td>Static 44% SPY / 56% bills</td><td>matched average exposure</td><td class='n'>6.17%</td><td class='n'>-26.91%</td><td class='n'>0.48</td><td class='n'>0.23</td></tr></tbody></table>
+
+<h2>Maximum drawdown</h2>
+<p class="note">The one axis on which this strategy wins, and the reason it
+exists. Axis 0 to &minus;60%.</p>
+<div class='bar-row' title='S&amp;P 500 total return: CAGR 10.16%, maxDD -55.19%, Sharpe 0.48'><div class='bar-name'>S&amp;P 500 total return<span class='bar-kind'>benchmark</span></div><div class='bar-track'><div class='bar-fill' style='left:0;width:91.983%;background:var(--series-1)'></div></div><div class='bar-val'>-55.19%</div></div><div class='bar-row' title='Static 44% SPY / 56% bills: CAGR 6.17%, maxDD -26.91%, Sharpe 0.48'><div class='bar-name'>Static 44% SPY / 56% bills<span class='bar-kind'>benchmark</span></div><div class='bar-track'><div class='bar-fill' style='left:0;width:44.850%;background:var(--series-1)'></div></div><div class='bar-val'>-26.91%</div></div><div class='bar-row' title='Portfolio A alone: CAGR 7.11%, maxDD -13.58%, Sharpe 0.60'><div class='bar-name'>Portfolio A alone<span class='bar-kind'>this strategy</span></div><div class='bar-track'><div class='bar-fill' style='left:0;width:22.633%;background:var(--series-2)'></div></div><div class='bar-val'>-13.58%</div></div><div class='bar-row' title='A 80% + B 75%: CAGR 7.47%, maxDD -8.72%, Sharpe 0.79'><div class='bar-name'>A 80% + B 75%<span class='bar-kind'>this strategy</span></div><div class='bar-track'><div class='bar-fill' style='left:0;width:14.533%;background:var(--series-2)'></div></div><div class='bar-val'>-8.72%</div></div>
+<p class="note">Read the return column alongside it: the S&amp;P earns 2.7pp a
+year more. This is a trade, not a free lunch.</p>
+
+<h2>What the last change did</h2>
+<p class="note">R175 added the permanent 10% slice, moving money out of T-bills.
+The equity leg did not move. Before and after, same window and convention:</p>
+<table><thead><tr><th>Book (pre-R175)</th><th class="n">CAGR</th>
+<th class="n">max DD</th><th class="n">Sharpe</th></tr></thead>
+<tbody><tr><td>A 80% + B 75%</td><td class='n'>7.32%</td><td class='n'>-8.86%</td><td class='n'>0.76</td></tr><tr><td>Portfolio A alone</td><td class='n'>6.86%</td><td class='n'>-14.08%</td><td class='n'>0.57</td></tr></tbody></table>
+
+<h2>How it was tested</h2>
+<h3>A true walk-forward is not an era split</h3><p class='note'>Era splits, leave-one-out and subperiods all reuse information from the whole sample. Re-fitting the parameters yearly and trading only forward LOSES to the untuned default, and random parameters beat yearly re-fitting (R75). <b>So the parameters are documentation, not findings.</b> What survives is the structure: hold 20-50pp less equity after a drawdown, in some reasonable defensive asset. Nothing finer is supported.</p><h3>Always run the trivial control</h3><p class='note'>Random parameters, equal-weight-everything, matched exposure, random labels at the same sizes. When random beats the incumbent, the incumbent is the outlier - that is how the dollar-volume bug was found. 299 of 300 random parameter draws beat buy-and-hold on Sharpe, which is what makes the structure credible and the specific numbers not.</p><h3>Frontier or peak</h3><p class='note'>A monotone sweep is a frontier - a dial you choose a point on. A peak is a fitted parameter. The vol target's sweep is monotone and Sharpe is flat across a 5x range, so it is a pure risk dial. The permanent slice's sweep PEAKS, which is why it was adopted at the largest robust value rather than the best one.</p><h3>A maxDD is one episode</h3><p class='note'>At every vol target the 1986-2026 maximum drawdown IS the 2000-2006 drawdown. Levels do not travel between samples; ratios do. Quote the ratio.</p><h3>Benchmark against what you would otherwise buy</h3><p class='note'>Not against zero, and not against an unlevered version of itself. Credit the cash at the T-bill rate and match the average exposure, or the comparison flatters whichever book holds more cash.</p>
+
+<h2>What failed</h2>
+<p class="note">This is the most useful part of the record. Every item below was
+built, measured against a control, and abandoned. <b>Everything that survived in
+this project is risk management or diversification; everything that died was
+prediction.</b></p>
+<table><thead><tr><th>Idea</th><th class="n">Round</th><th>Why it died</th></tr></thead>
+<tbody><tr><td>Stock selection by dollar volume</td><td class='n'>R111</td><td>the ranking variable mixed a raw close with a split-adjusted volume, inflating every name just before a split. A random 30 from the same pool beat it; equal-weighting all 200 beat it too.</td></tr><tr><td>Concentrated momentum / &#x27;the cliff at rank 20&#x27;</td><td class='n'>R111</td><td>an artifact of the same bug. N is a flat dial from 20 to 200.</td></tr><tr><td>Credit and quality screens</td><td class='n'>R108/R109</td><td>four constructions, all worse than the base and at or below random, sleeved and raw. The leverage fields were also inverted in R108.</td></tr><tr><td>Cluster caps on correlated names</td><td class='n'>R110</td><td>against random labels at the same sizes the percentile wanders. maxDD unchanged.</td></tr><tr><td>Top-calling: RSI divergence, monthly oscillators, breadth, VIX/CDS, housing</td><td class='n'>R36-R67</td><td>tops get marked, but forward returns after the mark stay positive, so every hedge built on them loses money.</td></tr><tr><td>The YouTube regime gate</td><td class='n'>R48-R67</td><td>closed. One survivor: the DELAY works, the indicator does not.</td></tr><tr><td>Sector rotation leads: semis, gold, bitcoin, homebuilders</td><td class='n'>R165-R172</td><td>against vol-matched random walks and a matched non-event population, none leads. 'X leads Y' was mostly a statement about X's volatility.</td></tr><tr><td>Ladders, ratchets, trigger ensembles on the sleeve</td><td class='n'>R85-R93</td><td>all null. The recovery exit alone does the work; 79% of spells buy back higher.</td></tr><tr><td>A permanent 25% defensive slice</td><td class='n'>R175</td><td>wins in sample only by collecting a bond carry that has been negative since 2022. Needs +1.6pp/yr to break even; post-2007 delivered +1.44pp. 10% adopted instead, because 10% wins at every carry assumption including zero.</td></tr><tr><td>Leverage above 1.0</td><td class='n'>R113/R150</td><td>the exposure cap never binds, and leverage multiplies the EXCESS return, not the return: 2x gives 10.84%/-19.5%, not 14%/-17%.</td></tr></tbody></table>
+
+<h2>Caveats and what is not established</h2>
+<h3>The drawdown is the only edge left</h3><p class='note'>On return, nothing beats buy-and-hold: the S&P's 10.16% is well above this book's 7.47%. The overlay on plain SPY plus T-bill cash beats its matched-exposure static alternative, so the timing is real - but a static 40/60 ties it on Sharpe. <b>What you are buying is a -8.7% drawdown instead of -55%, at the cost of about 2.7pp a year.</b></p><h3>Every pre-R148 Sharpe in the older files is RAW</h3><p class='note'>They divide return by volatility with no risk-free subtraction, which pays a book for holding cash. The R113 headline 'Sharpe 1.03 vs 0.69' is WITHDRAWN; the correct pair is 0.53 vs 0.46. Do not apply a blanket subtraction to fix old numbers - the penalty is rf/vol and differs per book and window.</p><h3>The drawdown budget is wider than the backtest</h3><p class='note'>Plan for -21% to -26%, not the -8.7% measured here. A backtested maximum is the worst thing that happened to happen, not a bound.</p><h3>What is NOT established</h3><p class='note'>That the defensive slice's forward carry is positive. The entire case for holding it rather than bills is that it out-earns T-bills, and that excess was -5.69pp in 2022 and -0.60pp across 2023-2026. This is not a backtest question and no additional history will answer it.</p><h3>Provenance</h3><p class='note'>These figures come from canon.py on survivorship-free fund data (VFINX, VUSTX) and SPY, with a self-check that must reproduce fixed reference values before any build is trusted. A separate stock-selection book was measured as worth ZERO versus a random pick from the same liquidity pool (R111) and is NOT part of the strategy described here, which holds plain SPY.</p>
+
+<div class="banner"><b>How to break this.</b> If the defensive slice's excess
+over T-bills stays negative for another year or two, the slice should go back to
+zero. If the vol-target ratchet is ever re-fitted on recent data it will almost
+certainly improve in sample and degrade out of it. And if a drawdown exceeds
+&minus;26%, the structure did not fail &mdash; the budget was always wider than
+the backtest.</div>
+
+<p class="note">Live positions and distance to each trigger:
+<a href="tracker.html">the tracker</a>. Market context:
+<a href="market-health.html">the market-health board</a>.</p>
+</div></body></html>
