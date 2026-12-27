@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Strategy tracker &mdash; current positions</title>
+<meta http-equiv="refresh" content="300">
+<style>
+:root{
+  color-scheme:light;
+  --surface:#ffffff; --plane:#f9f9f9;
+  --ink-1:#191919; --ink-2:#666666; --ink-3:#8a8a8a;
+  --grid:#e7e7e7; --axis:#c2c2c2; --ring:rgba(11,11,11,.10);
+  --series-1:#257de0; --series-2:#f47230;
+  --warning:#fbb315; --good:#0aac23; --critical:#dc3c3d;
+  --neutral:#efefef;
+}
+@media (prefers-color-scheme:dark){
+  :root:where(:not([data-theme="light"])){
+    color-scheme:dark;
+    --surface:#191919; --plane:#0b0b0b;
+    --ink-1:#efefef; --ink-2:#9c9c9c; --ink-3:#7a7a7a;
+    --grid:#303030; --axis:#474747; --ring:rgba(255,255,255,.10);
+    --series-1:#338ced; --series-2:#e76624;
+    --neutral:#383838;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --surface:#191919; --plane:#0b0b0b;
+  --ink-1:#efefef; --ink-2:#9c9c9c; --ink-3:#7a7a7a;
+  --grid:#303030; --axis:#474747; --ring:rgba(255,255,255,.10);
+  --series-1:#338ced; --series-2:#e76624;
+  --neutral:#383838;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--plane);color:var(--ink-1);
+  font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;
+  -webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:28px 20px 72px}
+h1{font-size:25px;line-height:1.25;margin:0 0 4px;letter-spacing:-.01em}
+.sub{color:var(--ink-2);font-size:13.5px;margin:0 0 20px}
+h2{font-size:16px;margin:0 0 3px;letter-spacing:-.005em}
+.note{color:var(--ink-2);font-size:12.5px;margin:0 0 16px;max-width:76ch}
+.card{background:var(--surface);border:1px solid var(--ring);border-radius:12px;
+  padding:20px 22px;margin:0 0 18px}
+.banner{background:var(--surface);border:1px solid var(--ring);
+  border-left:3px solid var(--warning);border-radius:10px;padding:13px 16px;
+  margin:0 0 22px;font-size:13.5px;color:var(--ink-1)}
+.banner b{font-weight:650}
+.banner.stale{border-left-color:var(--critical)}
+#age{color:var(--ink-3)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(152px,1fr));
+  grid-auto-rows:1fr;
+  gap:1px;background:var(--ring);border:1px solid var(--ring);
+  border-radius:10px;overflow:hidden}
+.tile{background:var(--surface);padding:14px 16px}
+.tile-k{font-size:11.5px;letter-spacing:.04em;text-transform:uppercase;
+  color:var(--ink-2);margin-bottom:5px}
+.tile-v{font-size:25px;line-height:1.1;letter-spacing:-.015em}
+.tile-sub{font-size:11.5px;color:var(--ink-2);margin-top:5px}
+.sep{margin:0 5px;color:var(--ink-3)}
+.pill{display:inline-block;font-size:11.5px;padding:2px 9px;border-radius:999px;
+  border:1px solid var(--ring);color:var(--ink-2);margin-left:7px;
+  vertical-align:2px}
+.pill.warn{border-color:var(--warning);color:var(--ink-1)}
+.pill.ok{border-color:var(--axis)}
+
+/* ---- ranked diverging bar ---- */
+.legend{display:flex;gap:18px;align-items:center;margin:0 0 14px;
+  font-size:12.5px;color:var(--ink-2);flex-wrap:wrap}
+.sw{display:inline-block;width:11px;height:11px;border-radius:3px;
+  margin-right:6px;vertical-align:-1px}
+.bars{margin-top:2px}
+.bar-row{display:grid;grid-template-columns:170px 1fr;gap:14px;
+  align-items:center;padding:4px 0;outline:none}
+.bar-row:focus-visible .bar-tip,.bar-track:hover .bar-tip{opacity:1;
+  transform:translate(-50%,0)}
+.bar-name{font-size:13px;text-align:right;color:var(--ink-1);
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar-kind{display:block;font-size:11px;color:var(--ink-2)}
+.bar-track{position:relative;height:26px}
+.bar-zero{position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;
+  background:var(--axis)}
+.bar-fill{position:absolute;top:7px;height:12px}
+.bar-fill.neg{border-radius:4px 0 0 4px}
+.bar-fill.pos{border-radius:0 4px 4px 0}
+.bar-val{position:absolute;top:5px;font-size:12.5px;
+  font-variant-numeric:tabular-nums;color:var(--ink-1);white-space:nowrap}
+.bar-tip{position:absolute;left:50%;bottom:28px;transform:translate(-50%,4px);
+  background:var(--ink-1);color:var(--surface);font-size:12px;line-height:1.5;
+  padding:8px 11px;border-radius:7px;white-space:nowrap;pointer-events:none;
+  opacity:0;transition:opacity .12s,transform .12s;z-index:5}
+.axis-lab{display:grid;grid-template-columns:170px 1fr;gap:14px;
+  margin-top:8px;font-size:11.5px;color:var(--ink-2)}
+.axis-in{display:flex;justify-content:space-between;
+  font-variant-numeric:tabular-nums}
+.spread{margin-top:18px;padding-top:16px;border-top:1px solid var(--grid);
+  display:flex;gap:28px;flex-wrap:wrap;align-items:baseline}
+.spread b{font-size:21px;font-weight:600;letter-spacing:-.01em}
+.spread span{color:var(--ink-2);font-size:12.5px}
+
+/* ---- tables ---- */
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{text-align:left;padding:6px 9px;border-bottom:1px solid var(--grid)}
+thead th{font-size:11.5px;letter-spacing:.03em;text-transform:uppercase;
+  color:var(--ink-2);font-weight:600;border-bottom:1px solid var(--axis)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.muted{color:var(--ink-3)}
+tbody tr:last-child td,tbody tr:last-child th{border-bottom:none}
+tr.here{background:color-mix(in srgb,var(--series-1) 9%,transparent)}
+tr.here th{font-weight:650}
+.heat{border-bottom:2px solid var(--surface)}
+.scale{display:flex;align-items:center;gap:7px;font-size:11.5px;
+  color:var(--ink-2);margin:0 0 11px}
+.scale i{display:block;width:26px;height:10px;border-radius:2px}
+.mini{display:block;height:7px;background:var(--neutral);border-radius:4px;
+  overflow:hidden;min-width:70px}
+.mini span{display:block;height:100%;background:var(--series-1);
+  border-radius:4px}
+.tiles.two{grid-template-columns:1fr 1fr}
+.scroll{overflow-x:auto;margin:0 -4px;padding:0 4px}
+details{margin-top:14px}
+summary{font-size:12.5px;color:var(--ink-2);cursor:pointer;
+  padding:5px 0;user-select:none}
+summary:hover{color:var(--ink-1)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:720px){
+  .grid2{grid-template-columns:1fr}
+  .bar-row,.axis-lab{grid-template-columns:116px 1fr;gap:9px}
+  .bar-name{font-size:12px}
+}
+footer{color:var(--ink-2);font-size:12px;margin-top:34px;
+  padding-top:18px;border-top:1px solid var(--grid);max-width:84ch}
+footer b{color:var(--ink-1);font-weight:600}
+footer ul{margin:8px 0 0;padding-left:18px}
+footer li{margin:4px 0}
+</style>
+<style>
+.bar-row{display:grid;grid-template-columns:190px 1fr 92px;gap:12px;align-items:center;
+  margin:0 0 9px}
+.bar-track{position:relative;height:22px}
+.bar-zero{position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--axis)}
+.bar-fill{position:absolute;top:3px;height:16px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:820px){.grid2{grid-template-columns:1fr}.bar-row{grid-template-columns:130px 1fr 78px}}
+</style>
+</head><body><div class="wrap">
+
+<h1>Strategy tracker</h1>
+<p class="sub">Not armed &middot; prices through the 2026-12-24 close
+<span id="age">&middot; refreshed 3 min old</span></p>
+
+<div class="banner"><b>State changes only on a close.</b> Every rule in this
+strategy reads the daily close &mdash; the 40-day realised vol, the 200-day mean,
+the &minus;10% arm, the stand-down and portfolio B's exits. Nothing intraday can
+change a position. What moves live on this page is the <b>mark</b> on positions
+already set and the <b>distance</b> to each trigger.</div>
+
+<h2>Portfolio A &mdash; current positions <span class='pill'>NOT ARMED</span></h2>
+<p class="note">Shares of portfolio A, which is itself 80% of the account.
+The sleeve weight <b>multiplies</b> the vol-target weight, it does not allocate:
+equity = vol target &times; sleeve. A permanent 10% defensive slice is held every
+day (R175); armed, it becomes 45%.</p>
+<div class="tiles"><div class='tile'><div class='tile-lab'>Equity (SPY)</div><div class='tile-val'>33.92%</div><div class='tile-sub'>vol target 45.2% &times; sleeve 75%</div></div><div class='tile'><div class='tile-lab'>Defensive slice</div><div class='tile-val'>10.00%</div><div class='tile-sub'>TLT 3.94% + UUP 6.06% of the book</div></div><div class='tile'><div class='tile-lab'>T-bills</div><div class='tile-val'>56.08%</div><div class='tile-sub'>earning 4.33%/yr</div></div><div class='tile'><div class='tile-lab'>Book off its high</div><div class='tile-val'>-5.83%</div><div class='tile-sub'>arms at &minus;10% &middot; high 17.08</div></div></div>
+
+<h2>How far to each trigger</h2>
+<p class="note">Distance from the live price to each level that would change a
+position, as a move in SPY. Bars right of the line are <i>above</i> here, left
+are <i>below</i>. Axis &plusmn;15%.</p>
+<div class='bar-row' title='a CLOSE at or above 744.72 closes the short at +2% gross'><div class='bar-name'>B: break-even exit<span class='bar-kind'>above here</span></div><div class='bar-track'><div class='bar-zero'></div><div class='bar-fill' style='left:50%%;border-radius:0 4px 4px 0;width:2.022%;background:var(--cat-1)'></div></div><div class='bar-val'>+0.61%</div></div><div class='bar-row' title='a close at or below 683.93 closes it at +10% gross'><div class='bar-name'>B: take profit<span class='bar-kind'>below here</span></div><div class='bar-track'><div class='bar-zero'></div><div class='bar-fill' style='right:50%%;border-radius:4px 0 0 4px;width:25.354%;background:var(--cat-1)'></div></div><div class='bar-val'>-7.61%</div></div><div class='bar-row' title='the BOOK must fall -4.42% to reach -10% off its own high; this is the first-order SPY move that would do it at today&#x27;s 45.2% equity weight'><div class='bar-name'>Sleeve: arms (cut to 40%)<span class='bar-kind'>below here</span></div><div class='bar-track'><div class='bar-zero'></div><div class='bar-fill' style='right:50%%;border-radius:4px 0 0 4px;width:32.611%;background:var(--cat-2)'></div></div><div class='bar-val'>-9.78%</div></div><div class='bar-row' title='a close at or above 851.11 closes it at -12% gross'><div class='bar-name'>B: stop loss<span class='bar-kind'>above here</span></div><div class='bar-track'><div class='bar-zero'></div><div class='bar-fill' style='left:50%%;border-radius:0 4px 4px 0;width:49.930%;background:var(--cat-1)'></div></div><div class='bar-val'>+14.98%</div></div>
+<details><summary>Table view</summary>
+<table><thead><tr><th>Trigger</th><th class="n">Move needed</th>
+<th class="n">SPY level</th><th>What happens</th></tr></thead>
+<tbody><tr><td>B: break-even exit</td><td class='n'>+0.61%</td><td class='n'>744.72</td><td>a CLOSE at or above 744.72 closes the short at +2% gross</td></tr><tr><td>B: take profit</td><td class='n'>-7.61%</td><td class='n'>683.93</td><td>a close at or below 683.93 closes it at +10% gross</td></tr><tr><td>Sleeve: arms (cut to 40%)</td><td class='n'>-9.78%</td><td class='n'>667.81</td><td>the BOOK must fall -4.42% to reach -10% off its own high; this is the first-order SPY move that would do it at today&#x27;s 45.2% equity weight</td></tr><tr><td>B: stop loss</td><td class='n'>+14.98%</td><td class='n'>851.11</td><td>a close at or above 851.11 closes it at -12% gross</td></tr></tbody></table></details>
+
+
+  <h2>Portfolio B &mdash; the short sleeve</h2>
+  <p class="note">B is a separate book: one short at a time, 75% of the account per
+  trade, entered off the breadth gate. It is <b>not</b> part of portfolio A's
+  equity/slice/bills split above.</p>
+  <div class="tiles">
+    <div class='tile'><div class='tile-lab'>Open short</div>
+      <div class='tile-val'>SPY</div>
+      <div class='tile-sub'>entered 2026-09-11 at 759.92 &middot; 73 of 84 sessions</div></div>
+    <div class='tile'><div class='tile-lab'>Marked now</div>
+      <div class='tile-val'>+2.10%</div>
+      <div class='tile-sub'>gross +2.59%, less +0.49% accrued carry</div></div>
+    <div class='tile'><div class='tile-lab'>Best it reached</div>
+      <div class='tile-val'>+9.68%</div>
+      <div class='tile-sub'>at 686.33 on 2026-12-15</div></div>
+    <div class='tile'><div class='tile-lab'>Time stop</div>
+      <div class='tile-val'>11 sessions</div>
+      <div class='tile-sub'>the 84-session limit, whatever the price</div></div>
+  </div>
+  <p class="note">The break-even exit is <b>armed</b> (the price traded below 721.92), so a close at or above <b>744.72</b> closes the trade at +2% gross.</p>
+
+<h2>Live quotes</h2>
+<p class="note">Source: FutuOpenD on the research box (a logged-in session, not a
+delayed public feed). US market state: <b>AFTER_HOURS_END</b>.</p>
+<table><thead><tr><th>Symbol</th><th class="n">Last</th>
+<th class="n">vs prev close</th><th>Exchange time</th></tr></thead>
+<tbody><tr><td>SPY</td><td class='n'>740.23</td><td class='n'>+0.79%</td><td>2026-12-24 16:59:55.281</td></tr><tr><td>TLT</td><td class='n'>79.67</td><td class='n'>-0.28%</td><td>2026-12-24 16:51:45.296</td></tr><tr><td>UUP</td><td class='n'>29.68</td><td class='n'>-0.24%</td><td>2026-12-24 16:30:05.527</td></tr></tbody></table>
+<p class="note">Portfolio A marked on today's moves: equity contributes +0.00%,
+the slice -0.03% &rarr; <b>-0.03%</b> on the day. Bills do not move.</p>
+
+<div class="banner"><b>What this page is not.</b> It describes a position that
+already exists. It is not a forecast, and a distance shown here is not a claim
+that the level will be reached. The strategy's own record &mdash; including every
+claim that failed a control &mdash; is in the research write-up.</div>
+
+<p class="note">Built from <code>ab.pkl</code>, the canonical build written by
+<code>canon.py</code>. This page never recomputes the strategy: a live state
+derived from a reimplementation eventually disagrees with the book, which is
+exactly the defect R174 found. Both of the generator's self-checks
+&mdash; the armed state re-derived from the book's own rule on all 8,535 days, and
+the weights summing to 1 &mdash; must pass or nothing is published.</p>
+</div></body></html>
