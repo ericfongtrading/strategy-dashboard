@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T08:12:02.296829+00:00",
+  "lastUpdated": "2026-12-28T11:48:01.653493+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -45,20 +45,20 @@
       "status": "Waiting"
     },
     {
+      "symbol": "AGUERO",
+      "direction": "Long",
+      "zone": "46,050 - 46,700",
+      "stop": "45,350",
+      "targets": "47,450 / 48,500 / 50,350",
+      "conviction": 3,
+      "status": "Waiting"
+    },
+    {
       "symbol": "BAGGIO",
       "direction": "Short",
       "zone": "50,300 - 51,200",
       "stop": "51,750",
       "targets": "49,400 / 48,800 / 47,600",
-      "conviction": 3,
-      "status": "Waiting"
-    },
-    {
-      "symbol": "ZOLA",
-      "direction": "Short",
-      "zone": "51,480 - 52,800",
-      "stop": "53,000",
-      "targets": "50,450 / 48,800 / 41,000",
       "conviction": 3,
       "status": "Waiting"
     }
@@ -773,5 +773,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $47,999"
+  "priceNote": "Unrealised P&L marked at $48,205"
 }
