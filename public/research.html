@@ -342,6 +342,111 @@ charging the net instead of the gross is the lower bound:</p>
 drawdown is unchanged at every rate because the episode that sets it is a
 <i>winning</i> short. The fragility is the trade count, not the carry.</p>
 
+<h2>Short, or just hold less?</h2>
+<p class="note">A short overlay is only worth its complexity if it beats the
+simplest alternative: holding less of portfolio A. There is also a middle
+route &mdash; use B's signal as a <i>brake</i>, standing aside from equities
+while it is open, without ever selling short. All three were matched to the
+same drawdown so the comparison is like-for-like:</p>
+<table><thead><tr><th>Route</th><th class="n">A's weight</th>
+<th class="n">CAGR</th><th class="n">max DD</th><th class="n">Sharpe</th>
+</tr></thead><tbody>
+<tr><td>A alone, allocation dialled down</td><td class="n">68.7%</td>
+<td class="n">5.67%</td><td class="n">&minus;8.72%</td><td class="n">0.60</td></tr>
+<tr><td>A at 80%, cut to 40% while the signal is open</td><td class="n">80%</td>
+<td class="n">6.66%</td><td class="n">&minus;8.72%</td><td class="n">0.69</td></tr>
+<tr><td>A at 80%, cut to <b>zero</b> while the signal is open</td>
+<td class="n">80%</td><td class="n">7.11%</td><td class="n">&minus;8.72%</td>
+<td class="n">0.77</td></tr>
+<tr style="font-weight:600"><td>A at 80% + short 75% of equity (live)</td>
+<td class="n">80%</td><td class="n">7.47%</td><td class="n">&minus;8.72%</td>
+<td class="n">0.79</td></tr>
+</tbody></table>
+<p class="note">The allocation dial on its own is <b>a pure dial</b>: Sharpe is
+0.60 at every setting from 40% to 100%, so it buys drawdown and sells return at
+a constant rate and adds nothing. Shrinking A to 68.7% does reach
+&minus;8.72%, but it costs 1.80pp of return to get there.</p>
+
+<div class="banner"><b>Most of the short's value is being out, not being
+short.</b> Of the +1.80pp the short adds over the plain allocation dial at a
+matched drawdown, <b>+1.44pp comes from simply standing aside</b> while the
+signal is open. The short itself adds the last <b>+0.36pp</b> and +0.02 of
+Sharpe. So if shorting is ever unavailable &mdash; no margin agreement, no
+borrow, a restricted account &mdash; cutting A to zero for those roughly 84
+sessions keeps about <b>80% of the benefit</b>. That is the fallback, and it is
+a good one.</div>
+
+<p class="note">Given that we do short, how big? The notional was swept at A's
+live 80% weight:</p>
+<table><thead><tr><th>Short notional</th><th class="n">CAGR</th>
+<th class="n">max DD</th><th class="n">Sharpe</th>
+<th class="n">Peak net short</th><th class="n">Reg T</th></tr></thead><tbody>
+<tr><td>25% of equity</td><td class="n">6.63%</td><td class="n">&minus;8.72%</td>
+<td class="n">0.69</td><td class="n">8.1%</td><td class="n">ok</td></tr>
+<tr><td>50% of equity</td><td class="n">7.06%</td><td class="n">&minus;8.72%</td>
+<td class="n">0.76</td><td class="n">33.1%</td><td class="n">ok</td></tr>
+<tr style="font-weight:600"><td>75% of equity (live)</td><td class="n">7.47%</td>
+<td class="n">&minus;8.72%</td><td class="n">0.79</td><td class="n">58.1%</td>
+<td class="n">ok</td></tr>
+<tr style="background:color-mix(in srgb,var(--warning) 12%,transparent)">
+<td>100% of equity</td><td class="n">7.88%</td><td class="n">&minus;9.84%</td>
+<td class="n">0.79</td><td class="n">83.1%</td><td class="n">breaks it</td></tr>
+<tr style="background:color-mix(in srgb,var(--warning) 12%,transparent)">
+<td>125% of equity</td><td class="n">8.28%</td><td class="n">&minus;13.30%</td>
+<td class="n">0.77</td><td class="n">108.1%</td><td class="n">breaks it</td></tr>
+</tbody></table>
+<p class="note"><b>75% is the largest size that both holds the drawdown at
+&minus;8.72% and stays inside Reg T.</b> Above it the short starts
+<i>creating</i> drawdown instead of absorbing it, and the netted position
+breaches the 66.7% margin ceiling. Sharpe is flat at 0.79 from 75% to 100% and
+falls thereafter, so 75% sits at the top of a plateau rather than on a fitted
+peak &mdash; and it is the largest robust setting, not the best-scoring one.</p>
+
+<p class="note">One asymmetry is worth stating plainly. <b>The return edge is
+not a single trade, but the drawdown claim still is.</b> Dropping each of B's
+nine fills in turn and re-matching the drawdown, the short's return edge over
+the dial survives every removal &mdash; worst case <b>+1.01pp</b> (dropping the
+2007-11-09 GFC short), median +1.74pp, and eight of the nine leave it above
++1.4pp. Eight of nine fills were profitable, with four separate winners each
+contributing 0.25&ndash;0.37pp. The <i>drawdown</i> is the fragile half: it
+still reverts to &minus;10.44% without that one 2007 trade.</p>
+
+<p class="note">If the drawdown budget is tightened below about &minus;8%, the
+short stops helping. At a &minus;7% budget the overlay returns 4.52% against
+5.14% for the dial, because reaching that level forces A down far enough that
+the short's own losing tail becomes the dominant risk. <b>The short pays over a
+&minus;8% to &minus;15% drawdown budget and not below it.</b></p>
+
+<h2>Which instrument for the short?</h2>
+<p class="note">Four ways to express it were tested. The notional column is
+what you must hold to get a 75%-of-equity short exposure, and &ldquo;fundable&rdquo;
+asks whether the bills alone can carry it without selling portfolio A:</p>
+<table><thead><tr><th>Instrument</th><th class="n">Notional needed</th>
+<th class="n">Fundable from bills</th><th class="n">Vs the direct short</th>
+</tr></thead><tbody>
+<tr style="font-weight:600"><td>SPY sold short (live)</td><td class="n">75%</td>
+<td class="n">needs margin; nets to 58%, inside Reg T</td><td class="n">&mdash;</td></tr>
+<tr><td>SDS, &minus;2x</td><td class="n">37.5%</td>
+<td class="n">no &mdash; fails on 234 of 625 days</td><td class="n">+0.21pp</td></tr>
+<tr><td>SH, &minus;1x</td><td class="n">75%</td>
+<td class="n">never &mdash; 625 of 625 days</td><td class="n">not viable</td></tr>
+<tr><td>SPXU, &minus;3x</td><td class="n">25%</td>
+<td class="n">yes &mdash; every day</td><td class="n">2009-start window only</td></tr>
+</tbody></table>
+<div class="banner"><b>Decision: keep the direct SPY short.</b> SDS was tested
+over the full 1996&ndash;2026 history with costs charged both ways, and the
+entire switch is worth <b>+0.21pp of CAGR and +0.01 of Sharpe at an identical
+drawdown</b> &mdash; and it does not fix the single-trade drawdown problem
+either. Its fitted all-in cost is <b>5.00% a year against a stated 0.91%
+expense ratio</b>, so it is the dearer instrument; what looks like outperformance
+in a rate-regime split is mostly collateral yield, which the direct short earns
+anyway through the bills. SPXU has the best edge per unit of notional and is the
+only leg fundable from bills every day, but its record starts in 2009 and so
+excludes the one episode the drawdown claim rests on. <b>The honest reason to
+switch would be operational, not statistical:</b> an ETF needs no margin
+agreement and no borrow. Until that becomes the binding constraint, the direct
+short stays.</div>
+
 <h2>The cash leg, specified</h2>
 <p class="note">Cash sits in <b>13-week (3-month) US Treasury bills</b>, rolled
 continuously, credited daily at the <code>^IRX</code> rate. Mean 2.32% a year
