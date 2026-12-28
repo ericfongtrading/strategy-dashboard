@@ -167,7 +167,7 @@ footer li{margin:4px 0}
 &middot; <a href="market-health.html">Market health</a></p>
 <h1>Strategy tracker</h1>
 <p class="sub">prices through the 2026-12-24 close
-<span id="age">&middot; refreshed 0 min old</span></p>
+<span id="age">&middot; refreshed 17.7 h old</span></p>
 
 <div class="state normal">
   <div class="state-k">Current state</div>
@@ -226,6 +226,29 @@ are <i>below</i>. Axis &plusmn;15%.</p>
       <div class='tile-sub'>the 84-session limit, whatever the price</div></div>
   </div>
   <p class="note">The break-even exit is <b>armed</b> (the price traded below 721.92), so a close at or above <b>744.72</b> closes the trade at +2% gross.</p>
+
+<h2>Why a short, and which one</h2>
+<p class="note"><b>Why not simply hold less equity?</b> Matched to the same
+&minus;8.72% drawdown, dialling portfolio A down to 68.7% returns 5.67% a
+year against 7.47% for A-at-80%-plus-the-short. The allocation dial alone is a
+pure dial &mdash; Sharpe is 0.60 at every setting &mdash; so it buys drawdown
+and sells return at a constant rate.</p>
+<p class="note"><b>But most of that gap is standing aside, not shorting.</b>
+Of the +1.80pp the short adds, <b>+1.44pp</b> comes from simply cutting equity
+to zero while the signal is open; the short itself adds the last +0.36pp. If
+shorting is ever unavailable &mdash; no margin, no borrow, a restricted account
+&mdash; <b>cut A to zero for the ~84 sessions instead</b> and keep about 80% of
+the benefit.</p>
+<p class="note"><b>Size: 75% of equity.</b> The largest notional that both
+holds the drawdown at &minus;8.72% and stays inside Reg T once the long and
+short legs net (peak net short 58.1% against a 66.7% ceiling). Above it the
+short starts creating drawdown rather than absorbing it.</p>
+<p class="note"><b>Instrument: a direct SPY short, not an inverse ETF.</b>
+Switching to SDS was tested over the full 1996&ndash;2026 history and is worth
++0.21pp of return at an identical drawdown, while costing a fitted 5.00% a year
+against its stated 0.91% expense ratio. The case for an ETF is operational
+&mdash; no margin agreement, no borrow &mdash; not statistical.
+<a href="research.html">The full comparison is on the research page</a>.</p>
 
 <h2>Live quotes</h2>
 <p class="note">Source: FutuOpenD on the research box (a logged-in session, not a
