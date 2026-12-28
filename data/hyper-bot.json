@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T11:48:01.653493+00:00",
+  "lastUpdated": "2026-12-28T21:18:01.326538+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -50,6 +50,15 @@
       "zone": "46,050 - 46,700",
       "stop": "45,350",
       "targets": "47,450 / 48,500 / 50,350",
+      "conviction": 3,
+      "status": "Waiting"
+    },
+    {
+      "symbol": "RONALDO",
+      "direction": "Short",
+      "zone": "48,300 - 48,960",
+      "stop": "49,450",
+      "targets": "47,650 / 46,950 / 46,550",
       "conviction": 3,
       "status": "Waiting"
     },
@@ -773,5 +782,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $48,205"
+  "priceNote": "Unrealised P&L marked at $48,762"
 }
