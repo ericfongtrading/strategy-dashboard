@@ -1,7 +1,59 @@
 {
-  "lastUpdated": "2026-12-28T00:40:05Z",
+  "lastUpdated": "2026-12-28T02:40:04Z",
   "basis": "Recent trades and open positions use recorded IB execution. Closed trade P&L is gross before commissions and fees. Timestamps are HKT.",
   "recentTrades": [
+    {
+      "date": "2026-12-28 10:29",
+      "entryDate": "2026-12-28 09:48",
+      "symbol": "P2",
+      "direction": "Short",
+      "entry": "3,626.5",
+      "exit": "3,622.5",
+      "pnl": "+$80",
+      "pnlNum": 80.0,
+      "rMultiple": "",
+      "note": "rule d opp cluster \u00b7 IB gross",
+      "source": "IB recorded fills"
+    },
+    {
+      "date": "2026-12-28 10:29",
+      "entryDate": "2026-12-28 09:34",
+      "symbol": "P1",
+      "direction": "Short",
+      "entry": "3,634.1",
+      "exit": "3,622.7",
+      "pnl": "+$227",
+      "pnlNum": 227.0,
+      "rMultiple": "",
+      "note": "ob rejection \u00b7 IB gross",
+      "source": "IB recorded fills"
+    },
+    {
+      "date": "2026-12-28 09:05",
+      "entryDate": "2026-12-28 07:34",
+      "symbol": "P1",
+      "direction": "Short",
+      "entry": "3,640.3",
+      "exit": "3,655.3",
+      "pnl": "-$300",
+      "pnlNum": -300.0,
+      "rMultiple": "",
+      "note": "stop loss \u00b7 IB gross",
+      "source": "IB recorded fills"
+    },
+    {
+      "date": "2026-12-28 08:59",
+      "entryDate": "2026-12-28 08:01",
+      "symbol": "P2",
+      "direction": "Short",
+      "entry": "3,632.1",
+      "exit": "3,647.4",
+      "pnl": "-$306",
+      "pnlNum": -306.0,
+      "rMultiple": "",
+      "note": "stop loss \u00b7 IB gross",
+      "source": "IB recorded fills"
+    },
     {
       "date": "2026-12-25 02:00",
       "entryDate": "2026-12-24 23:51",
@@ -79,82 +131,9 @@
       "rMultiple": "",
       "note": "ema profit protect \u00b7 IB gross",
       "source": "IB recorded fills"
-    },
-    {
-      "date": "2026-12-23 15:43",
-      "entryDate": "2026-12-23 12:24",
-      "symbol": "P2",
-      "direction": "Short",
-      "entry": "3,604.9",
-      "exit": "3,619.4",
-      "pnl": "-$290",
-      "pnlNum": -290.0,
-      "rMultiple": "",
-      "note": "stop loss \u00b7 IB gross",
-      "source": "IB recorded fills"
-    },
-    {
-      "date": "2026-12-23 13:01",
-      "entryDate": "2026-12-23 13:00",
-      "symbol": "P3",
-      "direction": "Short",
-      "entry": "3,597.8",
-      "exit": "3,598.7",
-      "pnl": "-$18",
-      "pnlNum": -18.0,
-      "rMultiple": "",
-      "note": "scratch 3rd \u00b7 IB gross",
-      "source": "IB recorded fills"
-    },
-    {
-      "date": "2026-12-22 22:44",
-      "entryDate": "2026-12-22 20:30",
-      "symbol": "P2",
-      "direction": "Short",
-      "entry": "3,603.4",
-      "exit": "3,619.4",
-      "pnl": "-$320",
-      "pnlNum": -320.0,
-      "rMultiple": "",
-      "note": "stop loss \u00b7 IB gross",
-      "source": "IB recorded fills"
-    },
-    {
-      "date": "2026-12-22 21:06",
-      "entryDate": "2026-12-22 14:41",
-      "symbol": "P1",
-      "direction": "Short",
-      "entry": "3,612.6",
-      "exit": "3,592.0",
-      "pnl": "+$412",
-      "pnlNum": 412.0,
-      "rMultiple": "",
-      "note": "rule b outer vwap \u00b7 IB gross",
-      "source": "IB recorded fills"
     }
   ],
-  "positions": [
-    {
-      "symbol": "P2",
-      "direction": "Short",
-      "entry": "3,632.1",
-      "current": "3,631.6",
-      "size": "2 MGC",
-      "pnl": "+$10",
-      "pnlNum": 10.0,
-      "open": "2026-12-28 08:01 HKT"
-    },
-    {
-      "symbol": "P1",
-      "direction": "Short",
-      "entry": "3,640.3",
-      "current": "3,631.6",
-      "size": "2 MGC",
-      "pnl": "+$174",
-      "pnlNum": 174.0,
-      "open": "2026-12-28 07:34 HKT"
-    }
-  ],
+  "positions": [],
   "monthlyReturns": [
     {
       "year": 2019,
@@ -306,7 +285,7 @@
   "modelVersion": "gc.h4_daily5.20261101",
   "liveMonthly": {
     "basis": "gross before commissions and fees",
-    "lastClose": "2026-12-25",
+    "lastClose": "2026-12-28",
     "rows": [
       {
         "month": "2026-11",
@@ -314,7 +293,7 @@
       },
       {
         "month": "2026-12",
-        "returnPct": -1.8898
+        "returnPct": -2.1199
       }
     ]
   }
