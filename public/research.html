@@ -151,13 +151,15 @@ currently live</p>
 
 <div class="banner"><b>The claim, stated so it can be falsified.</b> Holding
 20&ndash;50 percentage points less equity after a drawdown, with the spare capital
-in T-bills and a small defensive slice, cuts the maximum drawdown of a
-buy-and-hold S&amp;P position from &minus;55% to <b>roughly &minus;10% to
-&minus;14%</b>, and costs about <b>3 percentage points of annual return</b>.
-It does <i>not</i> beat buy-and-hold on return, and nothing in this record
-claims it predicts anything. <b>The &minus;8.72% in the table below depends on
-a single 2007 short trade</b> &mdash; read the leave-one-out section before
-quoting it.</div>
+in T-bills and a small defensive slice, plus a short overlay that only fires
+after a confirmed top, turns a buy-and-hold S&amp;P position of
+<b>+10.25% a year at &minus;55%</b> into <b>+7.5% a year at &minus;8.7%</b>
+&mdash; quoted as <b>7% return, &minus;8% drawdown</b>. It does <i>not</i> beat
+buy-and-hold on return, and nothing in this record claims it predicts anything.
+<b>One caveat that does not go away:</b> the &minus;8.72% depends on a single
+2007 short trade; portfolio A on its own, with no shorts at all, is
+&minus;13.58%. Both figures are below, with the leave-one-out test that
+separates them.</div>
 
 <h2>The rules</h2>
 <p class="note">Four rules, applied to the daily close. There is no stock
@@ -268,6 +270,77 @@ are spread across about five trades, but the headline drawdown is not.
 <b>Budget for &minus;10.44% or worse, not &minus;8.72%</b>, and treat
 portfolio A's &minus;13.58% as the figure that actually has 8,500 days of
 evidence behind it.</div>
+
+<h2>Can you hold T-bills and a short at the same time?</h2>
+<p class="note">B holds a position on <b>616 sessions</b> &mdash; 7.9% of the
+history. The balance sheet was rebuilt day by day for every one of them
+(assets minus liabilities reconcile to equity to 1.8e&minus;15). Three things
+fall out, and the first one changes what the book actually holds.</p>
+
+<p class="note"><b>1. You cannot be long and short SPY in one account &mdash;
+the broker nets.</b> The strategy writes down &ldquo;A long 17&ndash;60%, B
+short 75%&rdquo;, but what you would hold is a single net position:</p>
+<table><thead><tr><th>Quantity</th><th class="n">Range while a short is open</th>
+</tr></thead><tbody>
+<tr><td>SPY held long by A</td><td class="n">16.9% to 60.0% of equity</td></tr>
+<tr><td>B's written short notional</td><td class="n">~75% of equity</td></tr>
+<tr style="font-weight:600"><td>Net position actually held</td>
+<td class="n">short 14.4% to 57.5% of equity</td></tr>
+<tr><td>Days net <i>long</i> while B is open</td><td class="n">none &mdash; 0 of 616</td></tr>
+</tbody></table>
+<p class="note">So the real short notional is <b>never 75%</b>. It is the net,
+and the combined book is <b>net short equity on every day B holds a
+position</b>, averaging &minus;31% and reaching &minus;57.5%. That is 7.9% of
+all days since 1996 spent net short &mdash; worth knowing before calling this a
+long-biased book.</p>
+
+<p class="note"><b>2. The margin works, but only in one account.</b> Reg T
+requires equity of at least 150% of short market value, i.e. short MV at or
+below 66.7% of equity:</p>
+<table><thead><tr><th>How A and B are held</th><th class="n">Peak short MV</th>
+<th class="n">Reg T ceiling</th><th class="n">Days over</th></tr></thead><tbody>
+<tr style="font-weight:600"><td>Netted &mdash; one account</td>
+<td class="n">57.5%</td><td class="n">66.7%</td><td class="n">0 of 616</td></tr>
+<tr style="background:color-mix(in srgb,var(--warning) 12%,transparent)">
+<td>Gross &mdash; two separate accounts</td>
+<td class="n">78.2%</td><td class="n">66.7%</td><td class="n">616 of 616</td></tr>
+</tbody></table>
+<p class="note">Netted, the worst headroom over the whole history is
+<b>+31.3 percentage points of equity</b>, and maintenance margin (30% of short
+MV) passes with the peak at 57.5% against a 76.9% ceiling. Run as two accounts
+it breaks the requirement on <i>every single day</i> a short is open.
+<b>A and B must sit in the same account.</b></p>
+
+<p class="note"><b>3. The bills are not consumed.</b> A short's requirement is
+met out of equity, and US T-bills are marginable collateral &mdash; the book is
+never forced to sell any. The minimum cash-and-bills balance while a short is
+open is <b>32.0% of equity</b>, and the cash needed beyond equity is negative
+throughout, so the bill yield accrues for the whole life of the short. That is
+what makes the two legs additive rather than competing.</p>
+
+<p class="note">Financing was then swept, because the 1.00%/yr charge in the
+backtest is an assumption. Netting means only the net is really borrowed, so
+charging the net instead of the gross is the lower bound:</p>
+<table><thead><tr><th>Financing on the short</th><th class="n">CAGR</th>
+<th class="n">max DD</th><th class="n">Sharpe</th></tr></thead><tbody>
+<tr><td>Net short only (lower bound)</td><td class="n">7.51%</td>
+<td class="n">&minus;8.72%</td><td class="n">0.79</td></tr>
+<tr><td>0.00% a year</td><td class="n">7.53%</td><td class="n">&minus;8.72%</td>
+<td class="n">0.79</td></tr>
+<tr style="font-weight:600"><td>1.00% a year (live assumption)</td>
+<td class="n">7.47%</td><td class="n">&minus;8.72%</td><td class="n">0.79</td></tr>
+<tr><td>3.00% a year</td><td class="n">7.35%</td><td class="n">&minus;8.72%</td>
+<td class="n">0.77</td></tr>
+<tr><td>8.00% a year</td><td class="n">7.04%</td><td class="n">&minus;8.72%</td>
+<td class="n">0.72</td></tr>
+<tr><td><i>No shorts at all, for reference</i></td><td class="n">6.20%</td>
+<td class="n">&minus;10.44%</td><td class="n">0.60</td></tr>
+</tbody></table>
+<p class="note"><b>Financing is not the risk here.</b> Even at 8% a year
+&mdash; eight times the assumption, and far above any plausible SPY borrow
+&mdash; the overlay still returns 7.04% against 6.20% without it, and the
+drawdown is unchanged at every rate because the episode that sets it is a
+<i>winning</i> short. The fragility is the trade count, not the carry.</p>
 
 <h2>The cash leg, specified</h2>
 <p class="note">Cash sits in <b>13-week (3-month) US Treasury bills</b>, rolled
