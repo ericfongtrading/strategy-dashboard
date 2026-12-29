@@ -167,7 +167,7 @@ footer li{margin:4px 0}
 &middot; <a href="market-health.html">Market health</a></p>
 <h1>Strategy tracker</h1>
 <p class="sub">prices through the 2026-12-28 close
-<span id="age">&middot; refreshed 165 min old</span></p>
+<span id="age">&middot; refreshed 3.1 h old</span></p>
 
 <div class="state normal">
   <div class="state-k">Current state</div>
@@ -176,25 +176,25 @@ footer li{margin:4px 0}
 </div>
 
 <div class="banner"><b>What this page tracks.</b> The positions
-<i>this strategy's rules</i> prescribe for today &mdash; portfolio A's four
-weights and portfolio B's short &mdash; computed from price and breadth data
+<i>this strategy's rules</i> prescribe for today &mdash; the long side's four
+weights and the hedge's short &mdash; computed from price and breadth data
 alone. <b>It is connected to no brokerage account.</b> It reads no fills, no
 balances and no orders, and it knows nothing about any trade actually placed,
 including discretionary trades taken under other strategies. Nothing anyone buys
 or sells can change a number on this page; only prices and the rules can.</div>
 
 <h2>Where every dollar is</h2>
-<p class="note">Shares of <b>portfolio A</b>, which is itself 80% of the
-account. These four lines are the whole book and sum to 100%.</p>
+<p class="note">Shares of <b>the long side</b>, which is itself 80% of the
+account. These four lines are the whole long side and sum to 100%.</p>
 <table><thead><tr><th>Holding</th><th>What it is</th>
-<th class="n">Share of portfolio A</th></tr></thead>
+<th class="n">Share of the long side</th></tr></thead>
 <tbody><tr><td><b>SPY</b></td><td>US equity (total return)</td><td class='n'>33.83%</td></tr><tr><td><b>TLT</b></td><td>20+yr Treasuries</td><td class='n'>3.94%</td></tr><tr><td><b>UUP</b></td><td>US dollar index</td><td class='n'>6.06%</td></tr><tr><td><b>T-BILLS</b></td><td>13-week (3-month) US Treasury bills</td><td class='n'>56.17%</td></tr><tr style='font-weight:600'><td>Total</td><td></td><td class='n'>100.00%</td></tr></tbody></table>
 <p class="note">T-bill leg: <b>13-week (3-month) US Treasury bill</b> (^IRX, Yahoo daily), currently yielding <b>4.31%</b> a
 year. rolled continuously; the backtest credits cash at this rate every day. Tested: at ZERO the CAGR falls 0.71pp and the maxDD worsens 1.0pp, so the drawdown claim does not rest on it (R178).</p>
 
 <div class="banner"><b>State changes only on a close.</b> Every rule in this
 strategy reads the daily close &mdash; the 40-day realised vol, the 200-day mean,
-the &minus;10% arm, the stand-down and portfolio B's exits. Nothing intraday can
+the &minus;10% arm, the stand-down and the hedge's exits. Nothing intraday can
 change a position. What moves live on this page is the <b>mark</b> on positions
 already set and the <b>distance</b> to each trigger.</div>
 
@@ -208,17 +208,17 @@ defensive slice is held every day (R175); armed, it becomes 45%.</p>
 <p class="note">Distance from the live price to each level that would change a
 position, as a move in SPY. Bars right of the line are <i>above</i> here, left
 are <i>below</i>. Axis &plusmn;20%.</p>
-<div class='bar-row' title='a CLOSE at or above 744.72 closes the short at +2% gross'><div class='bar-name'>B: break-even exit<span class='bar-kind'>above here</span></div><div class='bar-track'><div class='bar-zero'></div><div class='bar-fill' style='left:50.0000%;width:2.0786%;background:var(--series-1)'></div></div><div class='bar-val'>+0.83%</div></div><div class='bar-row' title='a close at or below 683.93 closes it at +10% gross'><div class='bar-name'>B: take profit<span class='bar-kind'>below here</span></div><div class='bar-track'><div class='bar-zero'></div><div class='bar-fill' style='left:31.5008%;width:18.4992%;background:var(--series-1)'></div></div><div class='bar-val'>-7.40%</div></div><div class='bar-row' title='the BOOK must fall -4.33% to reach -10% off its own high; this is the first-order SPY move that would do it at today&#x27;s 45.1% equity weight'><div class='bar-name'>Sleeve: arms (cut to 40%)<span class='bar-kind'>below here</span></div><div class='bar-track'><div class='bar-zero'></div><div class='bar-fill' style='left:26.0114%;width:23.9886%;background:var(--series-2)'></div></div><div class='bar-val'>-9.60%</div></div><div class='bar-row' title='a close at or above 851.11 closes it at -12% gross'><div class='bar-name'>B: stop loss<span class='bar-kind'>above here</span></div><div class='bar-track'><div class='bar-zero'></div><div class='bar-fill' style='left:50.0000%;width:38.0898%;background:var(--series-1)'></div></div><div class='bar-val'>+15.24%</div></div>
+<div class='bar-row' title='a CLOSE at or above 744.72 closes the short at +2% gross'><div class='bar-name'>Hedge: break-even exit<span class='bar-kind'>above here</span></div><div class='bar-track'><div class='bar-zero'></div><div class='bar-fill' style='left:50.0000%;width:2.0786%;background:var(--series-1)'></div></div><div class='bar-val'>+0.83%</div></div><div class='bar-row' title='a close at or below 683.93 closes it at +10% gross'><div class='bar-name'>Hedge: take profit<span class='bar-kind'>below here</span></div><div class='bar-track'><div class='bar-zero'></div><div class='bar-fill' style='left:31.5008%;width:18.4992%;background:var(--series-1)'></div></div><div class='bar-val'>-7.40%</div></div><div class='bar-row' title='the BOOK must fall -4.33% to reach -10% off its own high; this is the first-order SPY move that would do it at today&#x27;s 45.1% equity weight'><div class='bar-name'>Sleeve: arms (cut to 40%)<span class='bar-kind'>below here</span></div><div class='bar-track'><div class='bar-zero'></div><div class='bar-fill' style='left:26.0114%;width:23.9886%;background:var(--series-2)'></div></div><div class='bar-val'>-9.60%</div></div><div class='bar-row' title='a close at or above 851.11 closes it at -12% gross'><div class='bar-name'>Hedge: stop loss<span class='bar-kind'>above here</span></div><div class='bar-track'><div class='bar-zero'></div><div class='bar-fill' style='left:50.0000%;width:38.0898%;background:var(--series-1)'></div></div><div class='bar-val'>+15.24%</div></div>
 <details><summary>Table view</summary>
 <table><thead><tr><th>Trigger</th><th class="n">Move needed</th>
 <th class="n">SPY level</th><th>What happens</th></tr></thead>
-<tbody><tr><td>B: break-even exit</td><td class='n'>+0.83%</td><td class='n'>744.72</td><td>a CLOSE at or above 744.72 closes the short at +2% gross</td></tr><tr><td>B: take profit</td><td class='n'>-7.40%</td><td class='n'>683.93</td><td>a close at or below 683.93 closes it at +10% gross</td></tr><tr><td>Sleeve: arms (cut to 40%)</td><td class='n'>-9.60%</td><td class='n'>667.71</td><td>the BOOK must fall -4.33% to reach -10% off its own high; this is the first-order SPY move that would do it at today&#x27;s 45.1% equity weight</td></tr><tr><td>B: stop loss</td><td class='n'>+15.24%</td><td class='n'>851.11</td><td>a close at or above 851.11 closes it at -12% gross</td></tr></tbody></table></details>
+<tbody><tr><td>Hedge: break-even exit</td><td class='n'>+0.83%</td><td class='n'>744.72</td><td>a CLOSE at or above 744.72 closes the short at +2% gross</td></tr><tr><td>Hedge: take profit</td><td class='n'>-7.40%</td><td class='n'>683.93</td><td>a close at or below 683.93 closes it at +10% gross</td></tr><tr><td>Sleeve: arms (cut to 40%)</td><td class='n'>-9.60%</td><td class='n'>667.71</td><td>the BOOK must fall -4.33% to reach -10% off its own high; this is the first-order SPY move that would do it at today&#x27;s 45.1% equity weight</td></tr><tr><td>Hedge: stop loss</td><td class='n'>+15.24%</td><td class='n'>851.11</td><td>a close at or above 851.11 closes it at -12% gross</td></tr></tbody></table></details>
 
 
-  <h2>Portfolio B &mdash; the short sleeve</h2>
-  <p class="note">B is a separate book: one short at a time, 75% of the account per
-  trade, entered off the breadth gate. It is <b>not</b> part of portfolio A's
-  equity/slice/bills split above. The short shown below was opened by
+  <h2>The hedge</h2>
+  <p class="note">A separate book: one short SPY at a time, 75% of the account
+  per trade, opened by the breadth gate. It is <b>not</b> part of the long
+  side's equity/slice/bills split above. The short shown below was opened by
   <b>the strategy's own breadth gate</b> &mdash; the ninth such trade since 1996
   &mdash; and is marked forward from the SPY close on its entry date. It is a
   computed position, not a reported one.</p>
@@ -240,8 +240,8 @@ are <i>below</i>. Axis &plusmn;20%.</p>
 
 <h2>Why a short, and which one</h2>
 <p class="note"><b>Why not simply hold less equity?</b> Matched to the same
-&minus;8.72% drawdown, dialling portfolio A down to 68.7% returns 5.67% a
-year against 7.47% for A-at-80%-plus-the-short. The allocation dial alone is a
+&minus;8.72% drawdown, dialling the long side down to 68.7% returns 5.67% a
+year against 7.47% for the long side at 80% plus the hedge. The allocation dial alone is a
 pure dial &mdash; Sharpe is 0.60 at every setting &mdash; so it buys drawdown
 and sells return at a constant rate.</p>
 <p class="note"><b>But most of that gap is standing aside, not shorting.</b>
@@ -267,7 +267,7 @@ delayed public feed). US market state: <b>AFTER_HOURS_END</b>.</p>
 <table><thead><tr><th>Symbol</th><th class="n">Last</th>
 <th class="n">vs prev close</th><th>Exchange time</th></tr></thead>
 <tbody><tr><td>SPY</td><td class='n'>738.58</td><td class='n'>-0.22%</td><td>2026-12-29 02:11:43.411</td></tr><tr><td>TLT</td><td class='n'>79.67</td><td class='n'>+0.00%</td><td>2026-12-29 02:11:42.793</td></tr><tr><td>UUP</td><td class='n'>29.78</td><td class='n'>+0.34%</td><td>2026-12-29 01:17:57.847</td></tr></tbody></table>
-<p class="note">Portfolio A marked on the move since the previous close
+<p class="note">The long side marked on the move since the previous close
 (SPY -0.22%): equity contributes -0.08%, the slice +0.02% &rarr; <b>-0.06%</b>. Bills do not
 move. <b>The US market is shut</b>, so this is the last completed session (2026-12-28) &mdash; a move the book has already taken, not a live one.</p>
 
