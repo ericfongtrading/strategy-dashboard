@@ -157,7 +157,7 @@ after a confirmed top, turns a buy-and-hold S&amp;P position of
 &mdash; quoted as <b>7% return, &minus;8% drawdown</b>. It does <i>not</i> beat
 buy-and-hold on return, and nothing in this record claims it predicts anything.
 <b>One caveat that does not go away:</b> the &minus;8.72% depends on a single
-2007 short trade; portfolio A on its own, with no shorts at all, is
+2007 short trade; the long side on its own, with no hedge at all, is
 &minus;13.58%. Both figures are below, with the leave-one-out test that
 separates them.</div>
 
@@ -181,7 +181,7 @@ months (R174).</td></tr>
 weighted on 500 days, rebalanced monthly; armed, the slice becomes 45%. The rest
 is T-bills, credited at the 13-week rate.</td></tr>
 </tbody></table>
-<p class="note">A second, independent book (&ldquo;portfolio B&rdquo;) takes at
+<p class="note">A second, independent book (<b>the hedge</b>) takes at
 most one short at a time off a breadth gate, 75% of the account per trade, with a
 take-profit, a stop, an armed break-even exit and an 84-session time stop.</p>
 
@@ -191,12 +191,12 @@ take-profit, a stop, an armed break-even exit and an 84-session time stop.</p>
 by volatility. Calmar is CAGR over maximum drawdown.</p>
 <table><thead><tr><th>Book</th><th>What it is</th><th class="n">CAGR</th>
 <th class="n">max DD</th><th class="n">Sharpe</th><th class="n">Calmar</th></tr></thead>
-<tbody><tr style='font-weight:600'><td>A 80% + B 75%</td><td>the book actually run</td><td class='n'>7.47%</td><td class='n'>-8.72%</td><td class='n'>0.79</td><td class='n'>0.86</td></tr><tr style='font-weight:600'><td>A 80%, no shorts</td><td>B removed entirely</td><td class='n'>6.20%</td><td class='n'>-10.44%</td><td class='n'>0.60</td><td class='n'>0.59</td></tr><tr style='font-weight:600'><td>Portfolio A alone</td><td>100% invested, no B</td><td class='n'>7.11%</td><td class='n'>-13.58%</td><td class='n'>0.60</td><td class='n'>0.52</td></tr><tr><td>S&amp;P 500 total return</td><td>buy and hold</td><td class='n'>10.16%</td><td class='n'>-55.19%</td><td class='n'>0.48</td><td class='n'>0.18</td></tr><tr><td>Static 44% SPY / 56% bills</td><td>matched average exposure</td><td class='n'>6.17%</td><td class='n'>-26.91%</td><td class='n'>0.48</td><td class='n'>0.23</td></tr></tbody></table>
+<tbody><tr style='font-weight:600'><td>Long 80% + hedge 75%</td><td>the book actually run</td><td class='n'>7.47%</td><td class='n'>-8.72%</td><td class='n'>0.79</td><td class='n'>0.86</td></tr><tr style='font-weight:600'><td>Long 80%, no hedge</td><td>the hedge removed entirely</td><td class='n'>6.20%</td><td class='n'>-10.44%</td><td class='n'>0.60</td><td class='n'>0.59</td></tr><tr style='font-weight:600'><td>The long side alone</td><td>100% invested, no hedge</td><td class='n'>7.11%</td><td class='n'>-13.58%</td><td class='n'>0.60</td><td class='n'>0.52</td></tr><tr><td>S&amp;P 500 total return</td><td>buy and hold</td><td class='n'>10.16%</td><td class='n'>-55.19%</td><td class='n'>0.48</td><td class='n'>0.18</td></tr><tr><td>Static 44% SPY / 56% bills</td><td>matched average exposure</td><td class='n'>6.17%</td><td class='n'>-26.91%</td><td class='n'>0.48</td><td class='n'>0.23</td></tr></tbody></table>
 
 <h2>Maximum drawdown</h2>
 <p class="note">The one axis on which this strategy wins, and the reason it
 exists. Axis 0 to &minus;60%.</p>
-<div class='bar-row' title='S&amp;P 500 total return: CAGR 10.16%, maxDD -55.19%, Sharpe 0.48'><div class='bar-name'>S&amp;P 500 total return<span class='bar-kind'>benchmark</span></div><div class='bar-track'><div class='bar-fill' style='left:0;width:91.983%;background:var(--series-1)'></div></div><div class='bar-val'>-55.19%</div></div><div class='bar-row' title='Static 44% SPY / 56% bills: CAGR 6.17%, maxDD -26.91%, Sharpe 0.48'><div class='bar-name'>Static 44% SPY / 56% bills<span class='bar-kind'>benchmark</span></div><div class='bar-track'><div class='bar-fill' style='left:0;width:44.850%;background:var(--series-1)'></div></div><div class='bar-val'>-26.91%</div></div><div class='bar-row' title='Portfolio A alone: CAGR 7.11%, maxDD -13.58%, Sharpe 0.60'><div class='bar-name'>Portfolio A alone<span class='bar-kind'>this strategy</span></div><div class='bar-track'><div class='bar-fill' style='left:0;width:22.633%;background:var(--series-2)'></div></div><div class='bar-val'>-13.58%</div></div><div class='bar-row' title='A 80%, no shorts: CAGR 6.20%, maxDD -10.44%, Sharpe 0.60'><div class='bar-name'>A 80%, no shorts<span class='bar-kind'>this strategy</span></div><div class='bar-track'><div class='bar-fill' style='left:0;width:17.400%;background:var(--series-2)'></div></div><div class='bar-val'>-10.44%</div></div><div class='bar-row' title='A 80% + B 75%: CAGR 7.47%, maxDD -8.72%, Sharpe 0.79'><div class='bar-name'>A 80% + B 75%<span class='bar-kind'>this strategy</span></div><div class='bar-track'><div class='bar-fill' style='left:0;width:14.533%;background:var(--series-2)'></div></div><div class='bar-val'>-8.72%</div></div>
+<div class='bar-row' title='S&amp;P 500 total return: CAGR 10.16%, maxDD -55.19%, Sharpe 0.48'><div class='bar-name'>S&amp;P 500 total return<span class='bar-kind'>benchmark</span></div><div class='bar-track'><div class='bar-fill' style='left:0;width:91.983%;background:var(--series-1)'></div></div><div class='bar-val'>-55.19%</div></div><div class='bar-row' title='Static 44% SPY / 56% bills: CAGR 6.17%, maxDD -26.91%, Sharpe 0.48'><div class='bar-name'>Static 44% SPY / 56% bills<span class='bar-kind'>benchmark</span></div><div class='bar-track'><div class='bar-fill' style='left:0;width:44.850%;background:var(--series-1)'></div></div><div class='bar-val'>-26.91%</div></div><div class='bar-row' title='The long side alone: CAGR 7.11%, maxDD -13.58%, Sharpe 0.60'><div class='bar-name'>The long side alone<span class='bar-kind'>this strategy</span></div><div class='bar-track'><div class='bar-fill' style='left:0;width:22.633%;background:var(--series-2)'></div></div><div class='bar-val'>-13.58%</div></div><div class='bar-row' title='Long 80%, no hedge: CAGR 6.20%, maxDD -10.44%, Sharpe 0.60'><div class='bar-name'>Long 80%, no hedge<span class='bar-kind'>this strategy</span></div><div class='bar-track'><div class='bar-fill' style='left:0;width:17.400%;background:var(--series-2)'></div></div><div class='bar-val'>-10.44%</div></div><div class='bar-row' title='Long 80% + hedge 75%: CAGR 7.47%, maxDD -8.72%, Sharpe 0.79'><div class='bar-name'>Long 80% + hedge 75%<span class='bar-kind'>this strategy</span></div><div class='bar-track'><div class='bar-fill' style='left:0;width:14.533%;background:var(--series-2)'></div></div><div class='bar-val'>-8.72%</div></div>
 <p class="note">Read the return column alongside it: the S&amp;P earns 2.7pp a
 year more. This is a trade, not a free lunch.</p>
 
@@ -205,7 +205,7 @@ year more. This is a trade, not a free lunch.</p>
 The equity leg did not move. Before and after, same window and convention:</p>
 <table><thead><tr><th>Book (pre-R175)</th><th class="n">CAGR</th>
 <th class="n">max DD</th><th class="n">Sharpe</th></tr></thead>
-<tbody><tr><td>A 80% + B 75%</td><td class='n'>7.32%</td><td class='n'>-8.86%</td><td class='n'>0.76</td></tr><tr><td>Portfolio A alone</td><td class='n'>6.86%</td><td class='n'>-14.08%</td><td class='n'>0.57</td></tr></tbody></table>
+<tbody><tr><td>Long 80% + hedge 75%</td><td class='n'>7.32%</td><td class='n'>-8.86%</td><td class='n'>0.76</td></tr><tr><td>The long side alone</td><td class='n'>6.86%</td><td class='n'>-14.08%</td><td class='n'>0.57</td></tr></tbody></table>
 
 <h2>What is actually doing the work?</h2>
 <p class="note">One ingredient added at a time, each with a
@@ -236,28 +236,28 @@ between &minus;9.6% and &minus;13.6% across five unrelated crises &mdash;
 <b>not one lucky escape</b>:</p>
 <table><thead><tr><th class="n">Depth</th><th>From</th><th>Trough</th>
 <th>Recovered</th></tr></thead><tbody><tr><td class='n'>-13.58%</td><td>2007-07-20</td><td>2009-07-09</td><td>2010-04-14</td></tr><tr><td class='n'>-10.82%</td><td>2020-02-20</td><td>2020-03-18</td><td>2021-02-12</td></tr><tr><td class='n'>-10.43%</td><td>2021-12-28</td><td>2023-03-28</td><td>2023-12-12</td></tr><tr><td class='n'>-10.01%</td><td>2025-02-20</td><td>2025-04-21</td><td>2025-10-06</td></tr><tr><td class='n'>-9.62%</td><td>2011-05-02</td><td>2011-08-08</td><td>2012-03-13</td></tr></tbody></table>
-<p class="note">Portfolio A alone is the &minus;13.58% book. The
-&minus;8.72% headline is portfolio A <i>plus</i> the short sleeve (B), whose
+<p class="note">The long side alone is the &minus;13.58% book. The
+&minus;8.72% headline is the long side <i>plus</i> the hedge, whose
 gains land inside the equity declines.</p>
 
-<h2>How much of this is portfolio B? &mdash; and it is one trade</h2>
-<p class="note">The combined book is A at <b>80%</b> with <b>20% in bills</b>,
+<h2>How much of this is the hedge? &mdash; and it is one trade</h2>
+<p class="note">The combined book is the long side at <b>80%</b> with <b>20% in bills</b>,
 plus the short overlay. So part of its lower drawdown is simply dilution, not
 the shorts. Separating them, 1996 start:</p>
 <table><thead><tr><th>Book</th><th class="n">CAGR</th><th class="n">max DD</th>
 <th class="n">Sharpe</th></tr></thead><tbody>
-<tr><td>Portfolio A alone, 100% invested</td><td class="n">7.11%</td>
+<tr><td>The long side alone, 100% invested</td><td class="n">7.11%</td>
 <td class="n">&minus;13.58%</td><td class="n">0.60</td></tr>
-<tr><td>A at 80%, 20% in bills, <b>no shorts</b></td><td class="n">6.20%</td>
+<tr><td>Long side at 80%, 20% in bills, <b>no hedge</b></td><td class="n">6.20%</td>
 <td class="n">&minus;10.44%</td><td class="n">0.60</td></tr>
-<tr style="font-weight:600"><td>A at 80% + B shorts (live)</td>
+<tr style="font-weight:600"><td>Long side at 80% + the hedge (live)</td>
 <td class="n">7.47%</td><td class="n">&minus;8.72%</td><td class="n">0.79</td></tr>
 </tbody></table>
 <p class="note">Of the 4.86pp gap, <b>3.14pp (65%) is dilution</b> and
 <b>1.72pp (35%) is the shorts</b>. The shorts do add <b>+1.28pp of return</b>
 despite the cash drag, and lift Sharpe from 0.60 to 0.79.</p>
 
-<p class="note">But B has taken only <b>9 fills since 1996</b>, so the right
+<p class="note">But the hedge has taken only <b>9 fills since 1996</b>, so the right
 test is leave-one-out <b>on the trades</b>. Drop each fill and rebuild:</p>
 <table><thead><tr><th>Drop this fill</th><th class="n">Exit</th>
 <th class="n">Gross</th><th class="n">CAGR</th><th class="n">max DD</th>
@@ -268,28 +268,28 @@ Removing the <b>2007-11-09</b> GFC short alone takes the drawdown to
 unchanged to two decimals. The <i>return</i> and <i>Sharpe</i> contributions
 are spread across about five trades, but the headline drawdown is not.
 <b>Budget for &minus;10.44% or worse, not &minus;8.72%</b>, and treat
-portfolio A's &minus;13.58% as the figure that actually has 8,500 days of
+the long side's &minus;13.58% as the figure that actually has 8,500 days of
 evidence behind it.</div>
 
 <h2>Can you hold T-bills and a short at the same time?</h2>
-<p class="note">B holds a position on <b>616 sessions</b> &mdash; 7.9% of the
+<p class="note">The hedge holds a position on <b>616 sessions</b> &mdash; 7.9% of the
 history. The balance sheet was rebuilt day by day for every one of them
 (assets minus liabilities reconcile to equity to 1.8e&minus;15). Three things
 fall out, and the first one changes what the book actually holds.</p>
 
 <p class="note"><b>1. You cannot be long and short SPY in one account &mdash;
-the broker nets.</b> The strategy writes down &ldquo;A long 17&ndash;60%, B
+the broker nets.</b> The strategy writes down &ldquo;long 17&ndash;60%, hedge
 short 75%&rdquo;, but what you would hold is a single net position:</p>
 <table><thead><tr><th>Quantity</th><th class="n">Range while a short is open</th>
 </tr></thead><tbody>
-<tr><td>SPY held long by A</td><td class="n">16.9% to 60.0% of equity</td></tr>
-<tr><td>B's written short notional</td><td class="n">~75% of equity</td></tr>
+<tr><td>SPY held long by the long side</td><td class="n">16.9% to 60.0% of equity</td></tr>
+<tr><td>The hedge's written short notional</td><td class="n">~75% of equity</td></tr>
 <tr style="font-weight:600"><td>Net position actually held</td>
 <td class="n">short 14.4% to 57.5% of equity</td></tr>
-<tr><td>Days net <i>long</i> while B is open</td><td class="n">none &mdash; 0 of 616</td></tr>
+<tr><td>Days net <i>long</i> while the hedge is open</td><td class="n">none &mdash; 0 of 616</td></tr>
 </tbody></table>
 <p class="note">So the real short notional is <b>never 75%</b>. It is the net,
-and the combined book is <b>net short equity on every day B holds a
+and the combined book is <b>net short equity on every day the hedge holds a
 position</b>, averaging &minus;31% and reaching &minus;57.5%. That is 7.9% of
 all days since 1996 spent net short &mdash; worth knowing before calling this a
 long-biased book.</p>
@@ -297,7 +297,7 @@ long-biased book.</p>
 <p class="note"><b>2. The margin works, but only in one account.</b> Reg T
 requires equity of at least 150% of short market value, i.e. short MV at or
 below 66.7% of equity:</p>
-<table><thead><tr><th>How A and B are held</th><th class="n">Peak short MV</th>
+<table><thead><tr><th>How the two books are held</th><th class="n">Peak short MV</th>
 <th class="n">Reg T ceiling</th><th class="n">Days over</th></tr></thead><tbody>
 <tr style="font-weight:600"><td>Netted &mdash; one account</td>
 <td class="n">57.5%</td><td class="n">66.7%</td><td class="n">0 of 616</td></tr>
@@ -309,7 +309,7 @@ below 66.7% of equity:</p>
 <b>+31.3 percentage points of equity</b>, and maintenance margin (30% of short
 MV) passes with the peak at 57.5% against a 76.9% ceiling. Run as two accounts
 it breaks the requirement on <i>every single day</i> a short is open.
-<b>A and B must sit in the same account.</b></p>
+<b>The two books must sit in the same account.</b></p>
 
 <p class="note"><b>3. The bills are not consumed.</b> A short's requirement is
 met out of equity, and US T-bills are marginable collateral &mdash; the book is
@@ -344,27 +344,27 @@ drawdown is unchanged at every rate because the episode that sets it is a
 
 <h2>Short, or just hold less?</h2>
 <p class="note">A short overlay is only worth its complexity if it beats the
-simplest alternative: holding less of portfolio A. There is also a middle
-route &mdash; use B's signal as a <i>brake</i>, standing aside from equities
+simplest alternative: holding less of the long side. There is also a middle
+route &mdash; use the hedge's signal as a <i>brake</i>, standing aside from equities
 while it is open, without ever selling short. All three were matched to the
 same drawdown so the comparison is like-for-like:</p>
-<table><thead><tr><th>Route</th><th class="n">A's weight</th>
+<table><thead><tr><th>Route</th><th class="n">Long side's weight</th>
 <th class="n">CAGR</th><th class="n">max DD</th><th class="n">Sharpe</th>
 </tr></thead><tbody>
-<tr><td>A alone, allocation dialled down</td><td class="n">68.7%</td>
+<tr><td>Long side alone, allocation dialled down</td><td class="n">68.7%</td>
 <td class="n">5.67%</td><td class="n">&minus;8.72%</td><td class="n">0.60</td></tr>
-<tr><td>A at 80%, cut to 40% while the signal is open</td><td class="n">80%</td>
+<tr><td>Long side at 80%, cut to 40% while the signal is open</td><td class="n">80%</td>
 <td class="n">6.66%</td><td class="n">&minus;8.72%</td><td class="n">0.69</td></tr>
-<tr><td>A at 80%, cut to <b>zero</b> while the signal is open</td>
+<tr><td>Long side at 80%, cut to <b>zero</b> while the signal is open</td>
 <td class="n">80%</td><td class="n">7.11%</td><td class="n">&minus;8.72%</td>
 <td class="n">0.77</td></tr>
-<tr style="font-weight:600"><td>A at 80% + short 75% of equity (live)</td>
+<tr style="font-weight:600"><td>Long side at 80% + short 75% of equity (live)</td>
 <td class="n">80%</td><td class="n">7.47%</td><td class="n">&minus;8.72%</td>
 <td class="n">0.79</td></tr>
 </tbody></table>
 <p class="note">The allocation dial on its own is <b>a pure dial</b>: Sharpe is
 0.60 at every setting from 40% to 100%, so it buys drawdown and sells return at
-a constant rate and adds nothing. Shrinking A to 68.7% does reach
+a constant rate and adds nothing. Shrinking the long side to 68.7% does reach
 &minus;8.72%, but it costs 1.80pp of return to get there.</p>
 
 <div class="banner"><b>Most of the short's value is being out, not being
@@ -372,11 +372,11 @@ short.</b> Of the +1.80pp the short adds over the plain allocation dial at a
 matched drawdown, <b>+1.44pp comes from simply standing aside</b> while the
 signal is open. The short itself adds the last <b>+0.36pp</b> and +0.02 of
 Sharpe. So if shorting is ever unavailable &mdash; no margin agreement, no
-borrow, a restricted account &mdash; cutting A to zero for those roughly 84
+borrow, a restricted account &mdash; cutting the long side to zero for those roughly 84
 sessions keeps about <b>80% of the benefit</b>. That is the fallback, and it is
 a good one.</div>
 
-<p class="note">Given that we do short, how big? The notional was swept at A's
+<p class="note">Given that we do short, how big? The notional was swept at the long side's
 live 80% weight:</p>
 <table><thead><tr><th>Short notional</th><th class="n">CAGR</th>
 <th class="n">max DD</th><th class="n">Sharpe</th>
@@ -403,7 +403,7 @@ falls thereafter, so 75% sits at the top of a plateau rather than on a fitted
 peak &mdash; and it is the largest robust setting, not the best-scoring one.</p>
 
 <p class="note">One asymmetry is worth stating plainly. <b>The return edge is
-not a single trade, but the drawdown claim still is.</b> Dropping each of B's
+not a single trade, but the drawdown claim still is.</b> Dropping each of the hedge's
 nine fills in turn and re-matching the drawdown, the short's return edge over
 the dial survives every removal &mdash; worst case <b>+1.01pp</b> (dropping the
 2007-11-09 GFC short), median +1.74pp, and eight of the nine leave it above
@@ -413,14 +413,14 @@ still reverts to &minus;10.44% without that one 2007 trade.</p>
 
 <p class="note">If the drawdown budget is tightened below about &minus;8%, the
 short stops helping. At a &minus;7% budget the overlay returns 4.52% against
-5.14% for the dial, because reaching that level forces A down far enough that
+5.14% for the dial, because reaching that level forces the long side down far enough that
 the short's own losing tail becomes the dominant risk. <b>The short pays over a
 &minus;8% to &minus;15% drawdown budget and not below it.</b></p>
 
 <h2>Which instrument for the short?</h2>
 <p class="note">Four ways to express it were tested. The notional column is
 what you must hold to get a 75%-of-equity short exposure, and &ldquo;fundable&rdquo;
-asks whether the bills alone can carry it without selling portfolio A:</p>
+asks whether the bills alone can carry it without selling the long side:</p>
 <table><thead><tr><th>Instrument</th><th class="n">Notional needed</th>
 <th class="n">Fundable from bills</th><th class="n">Vs the direct short</th>
 </tr></thead><tbody>
@@ -462,12 +462,12 @@ on the bill assumption</b>; about 0.7pp of the return does.</p>
 
 <h2>Compounding</h2>
 <p class="note">The headline rate is a <b>CAGR &mdash; compound</b>, net of
-10bps costs. $100,000 in portfolio A at 7.14%:</p>
+10bps costs. $100,000 in the long side at 7.14%:</p>
 <table><thead><tr><th class="n">Years</th><th class="n">Compound</th>
 <th class="n">Simple (wrong)</th></tr></thead><tbody><tr><td class='n'>5</td><td class='n'>$141,175</td><td class='n' style='color:var(--ink-2)'>$135,700</td></tr><tr><td class='n'>10</td><td class='n'>$199,304</td><td class='n' style='color:var(--ink-2)'>$171,400</td></tr><tr><td class='n'>15</td><td class='n'>$281,368</td><td class='n' style='color:var(--ink-2)'>$207,100</td></tr><tr><td class='n'>20</td><td class='n'>$397,222</td><td class='n' style='color:var(--ink-2)'>$242,800</td></tr><tr><td class='n'>30</td><td class='n'>$791,679</td><td class='n' style='color:var(--ink-2)'>$314,200</td></tr></tbody></table>
 <p class="note">It <b>doubles in about 10.1 years</b>, not 7.2. A 7.2-year
 double needs 10.1% a year &mdash; which is roughly buy-and-hold's rate, not
-this book's. The combined A+B book at 7.47% doubles in 9.6 years.</p>
+this book's. The combined book at 7.47% doubles in 9.6 years.</p>
 
 <h2>How it was tested</h2>
 <h3>A true walk-forward is not an era split</h3><p class='note'>Era splits, leave-one-out and subperiods all reuse information from the whole sample. Re-fitting the parameters yearly and trading only forward LOSES to the untuned default, and random parameters beat yearly re-fitting (R75). <b>So the parameters are documentation, not findings.</b> What survives is the structure: hold 20-50pp less equity after a drawdown, in some reasonable defensive asset. Nothing finer is supported.</p><h3>Always run the trivial control</h3><p class='note'>Random parameters, equal-weight-everything, matched exposure, random labels at the same sizes. When random beats the incumbent, the incumbent is the outlier - that is how the dollar-volume bug was found. 299 of 300 random parameter draws beat buy-and-hold on Sharpe, which is what makes the structure credible and the specific numbers not.</p><h3>Frontier or peak</h3><p class='note'>A monotone sweep is a frontier - a dial you choose a point on. A peak is a fitted parameter. The vol target's sweep is monotone and Sharpe is flat across a 5x range, so it is a pure risk dial. The permanent slice's sweep PEAKS, which is why it was adopted at the largest robust value rather than the best one.</p><h3>A maxDD is one episode</h3><p class='note'>At every vol target the 1986-2026 maximum drawdown IS the 2000-2006 drawdown. Levels do not travel between samples; ratios do. Quote the ratio.</p><h3>Benchmark against what you would otherwise buy</h3><p class='note'>Not against zero, and not against an unlevered version of itself. Credit the cash at the T-bill rate and match the average exposure, or the comparison flatters whichever book holds more cash.</p>
