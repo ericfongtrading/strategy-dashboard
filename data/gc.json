@@ -1,7 +1,33 @@
 {
-  "lastUpdated": "2026-12-29T18:40:03Z",
+  "lastUpdated": "2026-12-29T20:40:03Z",
   "basis": "Recent trades and open positions use recorded IB execution. Closed trade P&L is gross before commissions and fees. Timestamps are HKT.",
   "recentTrades": [
+    {
+      "date": "2026-12-30 03:43",
+      "entryDate": "2026-12-30 01:51",
+      "symbol": "P3",
+      "direction": "Short",
+      "entry": "3,560.8",
+      "exit": "3,552.7",
+      "pnl": "+$162",
+      "pnlNum": 162.0,
+      "rMultiple": "",
+      "note": "rule d opp cluster \u00b7 IB gross",
+      "source": "IB recorded fills"
+    },
+    {
+      "date": "2026-12-30 03:43",
+      "entryDate": "2026-12-30 00:32",
+      "symbol": "P2",
+      "direction": "Short",
+      "entry": "3,568.7",
+      "exit": "3,552.6",
+      "pnl": "+$321",
+      "pnlNum": 321.0,
+      "rMultiple": "",
+      "note": "ob rejection \u00b7 IB gross",
+      "source": "IB recorded fills"
+    },
     {
       "date": "2026-12-28 10:29",
       "entryDate": "2026-12-28 09:48",
@@ -105,63 +131,17 @@
       "rMultiple": "",
       "note": "rule e two bars \u00b7 IB gross",
       "source": "IB recorded fills"
-    },
-    {
-      "date": "2026-12-23 22:06",
-      "entryDate": "2026-12-23 21:43",
-      "symbol": "P2",
-      "direction": "Short",
-      "entry": "3,602.0",
-      "exit": "3,596.8",
-      "pnl": "+$104",
-      "pnlNum": 104.0,
-      "rMultiple": "",
-      "note": "rule d opp cluster \u00b7 IB gross",
-      "source": "IB recorded fills"
-    },
-    {
-      "date": "2026-12-23 16:30",
-      "entryDate": "2026-12-23 09:32",
-      "symbol": "P1",
-      "direction": "Short",
-      "entry": "3,612.2",
-      "exit": "3,620.5",
-      "pnl": "-$166",
-      "pnlNum": -166.0,
-      "rMultiple": "",
-      "note": "ema profit protect \u00b7 IB gross",
-      "source": "IB recorded fills"
     }
   ],
   "positions": [
     {
-      "symbol": "P3",
-      "direction": "Short",
-      "entry": "3,560.8",
-      "current": "3,562.8",
-      "size": "2 MGC",
-      "pnl": "-$40",
-      "pnlNum": -40.0,
-      "open": "2026-12-30 01:51 HKT"
-    },
-    {
-      "symbol": "P2",
-      "direction": "Short",
-      "entry": "3,568.7",
-      "current": "3,562.8",
-      "size": "2 MGC",
-      "pnl": "+$117",
-      "pnlNum": 117.0,
-      "open": "2026-12-30 00:32 HKT"
-    },
-    {
       "symbol": "P1",
       "direction": "Short",
       "entry": "3,573.8",
-      "current": "3,562.8",
+      "current": "3,556.2",
       "size": "2 MGC",
-      "pnl": "+$220",
-      "pnlNum": 220.0,
+      "pnl": "+$352",
+      "pnlNum": 352.0,
       "open": "2026-12-29 23:29 HKT"
     }
   ],
@@ -316,7 +296,7 @@
   "modelVersion": "gc.h4_daily5.20261101",
   "liveMonthly": {
     "basis": "gross before commissions and fees",
-    "lastClose": "2026-12-28",
+    "lastClose": "2026-12-30",
     "rows": [
       {
         "month": "2026-11",
@@ -324,7 +304,7 @@
       },
       {
         "month": "2026-12",
-        "returnPct": -2.1199
+        "returnPct": -1.7482
       }
     ]
   }
