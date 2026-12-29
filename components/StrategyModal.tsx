@@ -458,7 +458,7 @@ export function StrategyModal({ s, onClose }: { s: Strategy | null; onClose: () 
 
           {/* Reports / Proof */}
 
-          {(s.pdfEn || s.pdfZh || s.proofUrl) && (
+          {(s.pdfEn || s.pdfZh || s.proofUrl || s.proofUrl2) && (
 
             <div>
 
@@ -521,6 +521,26 @@ export function StrategyModal({ s, onClose }: { s: Strategy | null; onClose: () 
                   >
 
                     {s.proofLabel || 'View Proof'}
+
+                  </a>
+
+                )}
+
+                {s.proofUrl2 && (
+
+                  <a
+
+                    href={s.proofUrl2}
+
+                    target="_blank"
+
+                    rel="noopener noreferrer"
+
+                    className="inline-flex items-center gap-1.5 rounded-lg bg-blue-500/10 border border-blue-500/20 px-3.5 py-2 text-sm text-blue-400 hover:bg-blue-500/20 transition-colors"
+
+                  >
+
+                    {s.proofLabel2 || 'View Proof'}
 
                   </a>
 
