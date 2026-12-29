@@ -218,17 +218,17 @@ does not allocate: equity = vol target &times; sleeve. A 10% slice of TLT and
 UUP is held every day (R175) <i>whether or not the sleeve is armed</i>; when it
 arms, that slice becomes 45%. &ldquo;Normal sizing&rdquo; above refers only to
 the sleeve, which is <b>not</b> armed today.</p>
-<div class="tiles"><div class='tile'><div class='tile-lab'>Equity (SPY)</div><div class='tile-val'>33.83%</div><div class='tile-sub'>vol target 45.1% &times; sleeve 75%</div></div><div class='tile'><div class='tile-lab'>Defensive slice</div><div class='tile-val'>10.00%</div><div class='tile-sub'>TLT 3.94% + UUP 6.06% of the book</div></div><div class='tile'><div class='tile-lab'>T-bills</div><div class='tile-val'>56.17%</div><div class='tile-sub'>earning 4.31%/yr</div></div><div class='tile'><div class='tile-lab'>Book off its high</div><div class='tile-val'>-5.99%</div><div class='tile-sub'>arms at &minus;10%: a further -4.33%</div></div></div>
+<div class="tiles"><div class='tile'><div class='tile-lab'>Equity (SPY)</div><div class='tile-val'>33.83%</div><div class='tile-sub'>vol target 45.1% &times; sleeve 75%</div></div><div class='tile'><div class='tile-lab'>Defensive slice</div><div class='tile-val'>10.00%</div><div class='tile-sub'>TLT 3.94% + UUP 6.06% of the book</div></div><div class='tile'><div class='tile-lab'>T-bills</div><div class='tile-val'>56.17%</div><div class='tile-sub'>earning 4.31%/yr</div></div><div class='tile'><div class='tile-lab'>Book off its high</div><div class='tile-val'>-6.05%</div><div class='tile-sub'>arms at &minus;10%: a further -4.33%</div></div></div>
 
 <h2>How far to each trigger</h2>
 <p class="note">Distance from the live price to each level that would change a
 position, as a move in SPY. Bars right of the line are <i>above</i> here, left
 are <i>below</i>. Axis &plusmn;20%.</p>
-<div class='bar-row' title='a CLOSE at or above 744.72 closes the short at +2% gross'><div class='bar-name'>Hedge: break-even exit<span class='bar-kind'>above here</span></div><div class='bar-track'><div class='bar-zero'></div><div class='bar-fill' style='left:50.0000%;width:2.4649%;background:var(--series-1)'></div></div><div class='bar-val'>+0.99%</div></div><div class='bar-row' title='a close at or below 683.93 closes it at +10% gross'><div class='bar-name'>Hedge: take profit<span class='bar-kind'>below here</span></div><div class='bar-track'><div class='bar-zero'></div><div class='bar-fill' style='left:31.8555%;width:18.1445%;background:var(--series-1)'></div></div><div class='bar-val'>-7.26%</div></div><div class='bar-row' title='the BOOK must fall -4.33% to reach -10% off its own high; this is the first-order SPY move that would do it at today&#x27;s 45.1% equity weight'><div class='bar-name'>Sleeve: arms (cut to 40%)<span class='bar-kind'>below here</span></div><div class='bar-track'><div class='bar-zero'></div><div class='bar-fill' style='left:26.0114%;width:23.9886%;background:var(--series-2)'></div></div><div class='bar-val'>-9.60%</div></div><div class='bar-row' title='a close at or above 851.11 closes it at -12% gross'><div class='bar-name'>Hedge: stop loss<span class='bar-kind'>above here</span></div><div class='bar-track'><div class='bar-zero'></div><div class='bar-fill' style='left:50.0000%;width:38.5313%;background:var(--series-1)'></div></div><div class='bar-val'>+15.41%</div></div>
+<div class='bar-row' title='a CLOSE at or above 744.72 closes the short at +2% gross'><div class='bar-name'>Hedge: break-even exit<span class='bar-kind'>above here</span></div><div class='bar-track'><div class='bar-zero'></div><div class='bar-fill' style='left:50.0000%;width:2.8351%;background:var(--series-1)'></div></div><div class='bar-val'>+1.13%</div></div><div class='bar-row' title='a close at or below 683.93 closes it at +10% gross'><div class='bar-name'>Hedge: take profit<span class='bar-kind'>below here</span></div><div class='bar-track'><div class='bar-zero'></div><div class='bar-fill' style='left:32.1955%;width:17.8045%;background:var(--series-1)'></div></div><div class='bar-val'>-7.12%</div></div><div class='bar-row' title='the BOOK must fall -4.33% to reach -10% off its own high; this is the first-order SPY move that would do it at today&#x27;s 45.1% equity weight'><div class='bar-name'>Sleeve: arms (cut to 40%)<span class='bar-kind'>below here</span></div><div class='bar-track'><div class='bar-zero'></div><div class='bar-fill' style='left:26.0114%;width:23.9886%;background:var(--series-2)'></div></div><div class='bar-val'>-9.60%</div></div><div class='bar-row' title='a close at or above 851.11 closes it at -12% gross'><div class='bar-name'>Hedge: stop loss<span class='bar-kind'>above here</span></div><div class='bar-track'><div class='bar-zero'></div><div class='bar-fill' style='left:50.0000%;width:38.9545%;background:var(--series-1)'></div></div><div class='bar-val'>+15.58%</div></div>
 <details><summary>Table view</summary>
 <table><thead><tr><th>Trigger</th><th class="n">Move needed</th>
 <th class="n">SPY level</th><th>What happens</th></tr></thead>
-<tbody><tr><td>Hedge: break-even exit</td><td class='n'>+0.99%</td><td class='n'>744.72</td><td>a CLOSE at or above 744.72 closes the short at +2% gross</td></tr><tr><td>Hedge: take profit</td><td class='n'>-7.26%</td><td class='n'>683.93</td><td>a close at or below 683.93 closes it at +10% gross</td></tr><tr><td>Sleeve: arms (cut to 40%)</td><td class='n'>-9.60%</td><td class='n'>666.69</td><td>the BOOK must fall -4.33% to reach -10% off its own high; this is the first-order SPY move that would do it at today&#x27;s 45.1% equity weight</td></tr><tr><td>Hedge: stop loss</td><td class='n'>+15.41%</td><td class='n'>851.11</td><td>a close at or above 851.11 closes it at -12% gross</td></tr></tbody></table></details>
+<tbody><tr><td>Hedge: break-even exit</td><td class='n'>+1.13%</td><td class='n'>744.72</td><td>a CLOSE at or above 744.72 closes the short at +2% gross</td></tr><tr><td>Hedge: take profit</td><td class='n'>-7.12%</td><td class='n'>683.93</td><td>a close at or below 683.93 closes it at +10% gross</td></tr><tr><td>Sleeve: arms (cut to 40%)</td><td class='n'>-9.60%</td><td class='n'>665.71</td><td>the BOOK must fall -4.33% to reach -10% off its own high; this is the first-order SPY move that would do it at today&#x27;s 45.1% equity weight</td></tr><tr><td>Hedge: stop loss</td><td class='n'>+15.58%</td><td class='n'>851.11</td><td>a close at or above 851.11 closes it at -12% gross</td></tr></tbody></table></details>
 
 
   <h2>The hedge</h2>
@@ -243,8 +243,8 @@ are <i>below</i>. Axis &plusmn;20%.</p>
       <div class='tile-val'>SPY</div>
       <div class='tile-sub'>entered 2026-09-11 at 759.92 &middot; 74 of 84 sessions</div></div>
     <div class='tile'><div class='tile-lab'>Marked now</div>
-      <div class='tile-val'>+2.46%</div>
-      <div class='tile-sub'>gross +2.96%, less +0.49% accrued carry</div></div>
+      <div class='tile-val'>+2.61%</div>
+      <div class='tile-sub'>gross +3.10%, less +0.49% accrued carry</div></div>
     <div class='tile'><div class='tile-lab'>Best it reached</div>
       <div class='tile-val'>+9.68%</div>
       <div class='tile-sub'>at 686.33 on 2026-12-15</div></div>
@@ -282,9 +282,9 @@ against its stated 0.91% expense ratio. The case for an ETF is operational
 delayed public feed). US market state: <b>AFTERNOON</b>.</p>
 <table><thead><tr><th>Symbol</th><th class="n">Last</th>
 <th class="n">vs prev close</th><th>Exchange time</th></tr></thead>
-<tbody><tr><td>SPY</td><td class='n'>737.45</td><td class='n'>-0.15%</td><td>2026-12-29 10:40:02</td></tr><tr><td>TLT</td><td class='n'>79.40</td><td class='n'>-0.34%</td><td>2026-12-29 10:40:03</td></tr><tr><td>UUP</td><td class='n'>29.80</td><td class='n'>+0.08%</td><td>2026-12-29 10:39:53</td></tr></tbody></table>
+<tbody><tr><td>SPY</td><td class='n'>736.37</td><td class='n'>-0.30%</td><td>2026-12-29 11:00:04</td></tr><tr><td>TLT</td><td class='n'>79.42</td><td class='n'>-0.31%</td><td>2026-12-29 11:00:00</td></tr><tr><td>UUP</td><td class='n'>29.82</td><td class='n'>+0.13%</td><td>2026-12-29 10:59:57</td></tr></tbody></table>
 <p class="note">The long side marked on the move since the previous close
-(SPY -0.15%): equity contributes -0.05%, the slice -0.01% &rarr; <b>-0.06%</b>. Bills do not
+(SPY -0.30%): equity contributes -0.10%, the slice -0.00% &rarr; <b>-0.11%</b>. Bills do not
 move. </p>
 
 <div class="banner"><b>What this page is not.</b> It is not a record of
