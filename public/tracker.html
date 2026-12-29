@@ -167,7 +167,7 @@ footer li{margin:4px 0}
 &middot; <a href="market-health.html">Market health</a></p>
 <h1>Strategy tracker</h1>
 <p class="sub">prices through the 2026-12-28 close
-<span id="age">&middot; refreshed 3.1 h old</span></p>
+<span id="age">&middot; refreshed 3.8 h old</span></p>
 
 <div class="state normal">
   <div class="state-k">Current state</div>
@@ -192,6 +192,14 @@ account. These four lines are the whole long side and sum to 100%.</p>
 <p class="note">T-bill leg: <b>13-week (3-month) US Treasury bill</b> (^IRX, Yahoo daily), currently yielding <b>4.31%</b> a
 year. rolled continuously; the backtest credits cash at this rate every day. Tested: at ZERO the CAGR falls 0.71pp and the maxDD worsens 1.0pp, so the drawdown claim does not rest on it (R178).</p>
 
+<h2>The whole account</h2>
+<p class="note">The table above is the long side on its own. This one is the
+<b>account</b>. The long side is 80% of it; while the hedge is open it writes a short worth 75% of it. Both books sit in the same
+account, so the two SPY legs net into one position.</p>
+<table><thead><tr><th>Leg</th><th>What it is</th>
+<th class="n">Share of the account</th></tr></thead>
+<tbody><tr><td><b>SPY</b> long</td><td>held by the long side</td><td class='n'>+27.07%</td></tr><tr><td><b>SPY</b> short</td><td>the hedge, open since 2026-09-11</td><td class='n'>-75.00%</td></tr><tr style='font-weight:600'><td>SPY net</td><td>the single position a broker would hold</td><td class='n'>-47.93%</td></tr><tr><td><b>TLT</b></td><td>20+yr Treasuries</td><td class='n'>+3.15%</td></tr><tr><td><b>UUP</b></td><td>US dollar index</td><td class='n'>+4.85%</td></tr><tr><td><b>T-BILLS</b></td><td>13-week (3-month) US Treasury bills</td><td class='n'>+44.93%</td></tr></tbody></table>
+
 <div class="banner"><b>State changes only on a close.</b> Every rule in this
 strategy reads the daily close &mdash; the 40-day realised vol, the 200-day mean,
 the &minus;10% arm, the stand-down and the hedge's exits. Nothing intraday can
@@ -200,8 +208,10 @@ already set and the <b>distance</b> to each trigger.</div>
 
 <h2>How those weights are built</h2>
 <p class="note">The sleeve weight <b>multiplies</b> the vol-target weight, it
-does not allocate: equity = vol target &times; sleeve. A permanent 10%
-defensive slice is held every day (R175); armed, it becomes 45%.</p>
+does not allocate: equity = vol target &times; sleeve. A 10% slice of TLT and
+UUP is held every day (R175) <i>whether or not the sleeve is armed</i>; when it
+arms, that slice becomes 45%. &ldquo;Normal sizing&rdquo; above refers only to
+the sleeve, which is <b>not</b> armed today.</p>
 <div class="tiles"><div class='tile'><div class='tile-lab'>Equity (SPY)</div><div class='tile-val'>33.83%</div><div class='tile-sub'>vol target 45.1% &times; sleeve 75%</div></div><div class='tile'><div class='tile-lab'>Defensive slice</div><div class='tile-val'>10.00%</div><div class='tile-sub'>TLT 3.94% + UUP 6.06% of the book</div></div><div class='tile'><div class='tile-lab'>T-bills</div><div class='tile-val'>56.17%</div><div class='tile-sub'>earning 4.31%/yr</div></div><div class='tile'><div class='tile-lab'>Book off its high</div><div class='tile-val'>-5.93%</div><div class='tile-sub'>arms at &minus;10%: a further -4.33%</div></div></div>
 
 <h2>How far to each trigger</h2>
