@@ -96,6 +96,8 @@ export type Strategy = {
   pdfZh?: string;
   proofUrl?: string;
   proofLabel?: string;
+  proofUrl2?: string;
+  proofLabel2?: string;
   backtestStart?: number;
   backtestEnd?: number;
   liveStart?: number;
@@ -477,50 +479,27 @@ export const strategies: Strategy[] = [
     maxDDNum: 0.0872,
     backtestStart: 1996,
     backtestEnd: 2026,
-    description: 'A rules-only book on the S&P 500 that never takes a view on direction. It decides one thing: how much to hold. Three brakes do the work, and the name is the mechanism - a governor is the device that cuts power as speed rises. The first brake is a volatility target: exposure is 12% divided by the realised volatility of the index, capped at fully invested, ratcheting down freely but stepping back up only once the book is above its 200-day mean. The second is a drawdown sleeve, which multiplies that exposure by 0.75 normally and by 0.40 once the book is 10% below its own running high, releasing on a close back above the 200-day mean. The third is a breadth-gated hedge: when the index sits within 2% of a 52-week high while fewer than 60% of its members are above their own 200-day averages and new lows are outrunning new highs, the book writes a short worth 75% of the account against its own long, and exits on a four-rung ladder of target, stop, break-even and time. Whatever is not in equities sits in a 10% inverse-volatility slice of long Treasuries and the dollar, widened to 45% when the sleeve arms, with the remainder in T-bills. From 1996 the book compounds at 7.47% with a worst drawdown of 8.72% and a Sharpe of 0.79, against the index total return of 10.16%, a drawdown of 55.19% and a Sharpe of 0.48. It does not beat buy-and-hold on return and is not built to: it returns roughly 71% of the index at roughly 16% of its drawdown, and nothing about it is a return edge. The caveats sit on the page beside the results. The 8.72% figure rests on a single trade - remove the 2007 short and it becomes 10.44% - while the long side on its own, which has 8,500 days of evidence behind it, draws down 13.58%. An earlier stock-selection layer was removed outright once its ranking input was found to contain look-ahead. No capital has been committed: the tracker computes the positions the rules prescribe for today from price and breadth data alone, and is connected to no brokerage account.',
+    description: 'A rules-only book on the S&P 500 that never takes a view on direction. It decides one thing: how much to hold. Three brakes do the work, and the name is the mechanism - a governor is the device that cuts power as speed rises. The first brake is a volatility target: exposure is 12% divided by the realised volatility of the index, capped at fully invested, ratcheting down freely but stepping back up only once the book is above its 200-day mean. The second is a drawdown sleeve, which multiplies that exposure by 0.75 normally and by 0.40 once the book is 10% below its own running high, releasing on a close back above the 200-day mean. The third is a breadth-gated hedge: when the index sits within 2% of a 52-week high while fewer than 60% of its members are above their own 200-day averages and new lows are outrunning new highs, the book writes a short worth 75% of the account against its own long, and exits on a four-rung ladder of target, stop, break-even and time. Whatever is not in equities sits in a 10% inverse-volatility slice of long Treasuries and the dollar, widened to 45% when the sleeve arms, with the remainder in T-bills. From 1996 the book compounds at 7.47% with a worst drawdown of 8.72% and a Sharpe of 0.79, against the index total return of 10.16% and a Sharpe of 0.48. It does not beat buy-and-hold on return and is not built to: it returns roughly 71% of the index at roughly 16% of its drawdown, and nothing about it is a return edge. The caveats sit on the page beside the results. The 8.72% figure rests on a single trade - remove the 2007 short and it becomes 10.44% - while the long side on its own, which has 8,500 days of evidence behind it, draws down 13.58%. An earlier stock-selection layer was removed outright once its ranking input was found to contain look-ahead. No capital has been committed: the tracker computes the positions the rules prescribe for today from price and breadth data alone, and is connected to no brokerage account.',
     dataSource: 'Backtest 1996-2026 (30.9 yr, costed; Sharpe daily, against T-bills). Tracked forward since Dec 2026; no capital committed.',
     highlights: [
       'Three independent brakes, none of them directional: a volatility target, a drawdown sleeve that cuts exposure once the book is 10% below its own high, and a breadth-gated short.',
-      '1996-2026: 7.47% CAGR, -8.72% max drawdown, Sharpe 0.79, against the S&P 500 total return of 10.16%, -55.19% and 0.48.',
+      '1996-2026: 7.47% CAGR, -8.72% max drawdown, Sharpe 0.79, against an S&P 500 total return of 10.16% at a Sharpe of 0.48 over the same window.',
       'The cleanest control is a static 44% SPY / 56% bills mix, matched on average exposure and almost exactly on volatility: it returns 6.17% and draws down 26.91%. Same exposure, same vol, 18 points less drawdown - that is the evidence the timing is doing work.',
       'The -8.72% is a single-trade claim. Dropping the 2007 short alone takes it to -10.44%; every other one of the nine hedge fills leaves it unchanged to two decimals. Budget for -10.44%.',
       'The parameters are not fitted. Every sweep is monotonic - a frontier rather than a peak - and walk-forward re-fitting loses to leaving the untuned defaults alone.',
       'What failed is published alongside what worked: a stock-selection layer was withdrawn after look-ahead was found in its ranking input, and no version of the book beats buy-and-hold on return.',
       'Nothing is funded. The tracker reads no fills, balances or orders; only prices and the rules can move a number on it.',
+      'A measurement board is published alongside it: six panels on where the index sits in its own drawdown, how broad participation is, and how far risk assets have fallen against defensives. Breadth there is measured on a survivorship-free US panel back to 1962, which is a wider thing than the S&P membership the hedge gate reads, so the board is context rather than the gate itself. It reports the lead-time claims that failed as well as those that held, and none of them survived - which is why nothing in this book tries to predict direction.',
     ],
     extraMetrics: [
       { label: 'Calmar', value: '0.86' },
-      { label: 'S&P max DD, same window', value: '-55.19%', tone: 'bad' },
+      { label: 'Avg equity exposure', value: '44%' },
     ],
     performanceNote: 'Backtested, not funded. The -8.72% drawdown rests on a single 2007 trade; without it the figure is -10.44%, and the long side alone draws down -13.58%.',
     proofUrl: pdf('/tracker.html'),
     proofLabel: 'Open the live tracker',
-  },
-  {
-    id: 'market-health',
-    name: 'Market Health Monitor',
-    asset: 'US Equities / Cross-asset',
-    category: 'research',
-    edge: 'Measurement',
-    status: 'active',
-    statusLabel: 'Monitor',
-    cardSummary: 'A live read of where the US market sits: position in the drawdown, how broad the participation is, and how far risk assets have fallen against defensives. Built alongside the tests of whether any of it predicts anything, and it reports those too, including the ones that failed.',
-    description: 'A six-panel board that measures the current state of the US market and places it against history. It shows where the S&P sits inside its drawdown and which rebound off the low this is; breadth, as the share of stocks above their 50- and 200-day averages with new highs and lows; the spread between risk assets and defensives measured over one common window, so assets with peaks of different vintages stay comparable; how far each asset fell in every S&P decline of 10% or more since 1994; and the historical rate at which rebounds of this ordinal held. The breadth history behind it is survivorship-free, built from every US common stock above $5 back to 1962 with delisted names included, rather than from current index members. What makes the board worth keeping is the part most dashboards leave out. Each panel was tested for predictive content before it was drawn, and the tests are on the page next to the readings. Semiconductors, gold, bitcoin and homebuilders were each checked for topping ahead of the index and none beats a random series of its own volatility at any horizon, while utilities, included only as a control, lead by more than semiconductors do. Gold turns out to follow equity stress rather than lead it: seven of its nine peaks since 1968 came when the index was already more than 10% down. No breadth reading separates rebounds that hold from rebounds that fail. So the board describes, and says so plainly; nothing on it is captioned as a signal, a cycle phase or a lead time.',
-    dataSource: 'Daily Yahoo data; breadth from a survivorship-free US equity panel, 1962-2026. Regenerated on demand, and the page states its own age.',
-    highlights: [
-      'Six panels, all measurement: drawdown position, breadth, risk-versus-defensive divergence, historical drawdown magnitudes, and rebound base rates.',
-      'Breadth history is survivorship-free, from every US common stock above $5 since 1962 with delisted names included, not from the index as it looks today.',
-      'Every lead-time claim was tested against volatility-matched random walks and failed, including the ones that first looked strongest.',
-      'Rebound rates are counted by ordinal, because every episode contains exactly one rebound that holds, so a pooled rate would measure episode length instead of probability.',
-      'The page states what it cannot do, dates itself, and warns when the figures it is showing have gone stale.',
-    ],
-    extraMetrics: [
-      { label: 'Panels', value: '6' },
-      { label: 'Breadth history', value: '1962-2026' },
-      { label: 'Predictive claims that survived', value: 'None' },
-    ],
-    proofUrl: pdf('/market-health.html'),
-    proofLabel: 'Open the live board',
+    proofUrl2: pdf('/market-health.html'),
+    proofLabel2: 'Open the market-health board',
   },
 ];
 
