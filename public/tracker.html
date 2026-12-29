@@ -167,12 +167,12 @@ footer li{margin:4px 0}
 &middot; <a href="market-health.html">Market health</a></p>
 <h1>Governor</h1>
 <p class="sub">Strategy tracker &middot; prices through the 2026-12-28 close
-<span id="age">&middot; refreshed 4.0 h old</span></p>
+<span id="age">&middot; refreshed 4.1 h old</span></p>
 
-<div class="state normal">
+<div class="state defensive">
   <div class="state-k">Current state</div>
-  <div class="state-v">NORMAL SIZING</div>
-  <div class="state-w">the book is -5.93% below its own running high; the sleeve arms at -10%</div>
+  <div class="state-v">SLEEVE NORMAL &middot; HEDGE OPEN</div>
+  <div class="state-w">Net SPY exposure <b>-47.93%</b> of the account. <b>Sleeve</b> not armed &mdash; the book is -5.93% below its own running high and arms at &minus;10%. <b>Hedge</b> short since 2026-09-11.</div>
 </div>
 
 <div class="banner"><b>What this page tracks.</b> The positions
@@ -205,6 +205,12 @@ strategy reads the daily close &mdash; the 40-day realised vol, the 200-day mean
 the &minus;10% arm, the stand-down and the hedge's exits. Nothing intraday can
 change a position. What moves live on this page is the <b>mark</b> on positions
 already set and the <b>distance</b> to each trigger.</div>
+
+<p class="note"><b>Two independent switches.</b> The sleeve reads the
+<i>book's own drawdown</i> and is what &ldquo;normal&rdquo; or &ldquo;armed&rdquo;
+refers to. The hedge reads the <i>breadth gate</i> and is open or flat. Either
+can change without the other: the book can be short while the sleeve is still
+at normal size, which is exactly the case today.</p>
 
 <h2>How those weights are built</h2>
 <p class="note">The sleeve weight <b>multiplies</b> the vol-target weight, it
