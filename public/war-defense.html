@@ -229,13 +229,80 @@ code{background:var(--panel2);padding:1px 5px;border-radius:4px;font-size:12px;c
         <div class="row"><b>Invalidation</b><span>Exit if (a) the conflict <b>resolves quickly / proves one-off</b>, (b) the <b>broad market rolls over</b> (macro overrides — the Soleimani→COVID lesson), or (c) the <b>time stop</b> hits with no outperformance.</span></div>
       </div>
     </div>
+    <div class="card" style="margin-top:14px">
+      <p class="sub" style="margin-top:0"><b>Entry tactics, tested.</b> Backtested on the defense-prime basket (LMT/NOC/GD/BA) across all 6 sustained wars since 1990 — return at +6m from the money going in:</p>
+      <table>
+        <thead><tr><th>Tactic</th><th>+6m</th><th>verdict</th></tr></thead>
+        <tbody>
+          <tr><td><b>Buy at market</b> on confirmation</td><td class="pos">+22.8%</td><td>beat the S&amp;P 5 of 6 — the benchmark to beat</td></tr>
+          <tr><td><b>Limit −5% below</b>, 60-day cancel</td><td class="neg">+13.8%</td><td>fills only 3/6; misses the runaways</td></tr>
+          <tr><td>Half at market + half on a −5% dip</td><td>+18.3%</td><td>still worse than all-at-market</td></tr>
+        </tbody>
+      </table>
+      <p class="sub"><b>Why waiting for a dip loses:</b> defense <i>rallies</i> in a live war, so deep pullbacks rarely come — and the wars that never dip (Desert Storm +42%, Afghanistan +30%) are the biggest winners you'd miss. When a limit <i>does</i> fill, the trade works (~5% cheaper, still rises), so a limit is sound as a <b>re-entry</b> after a stop-out — not as the first entry. <span class="warn">First entry: market, in 2–3 tranches. Cancel an unfilled re-entry limit at ~40–60 days.</span> <span class="dim">(n=6 wars, Gulf-dominated — illustrative, not significant.)</span></p>
+    </div>
+  </section>
+
+  <!-- ⑧ LIVE WATCH -->
+  <section class="flow">
+    <div class="stepn">8</div>
+    <div class="kick">Live watch</div>
+    <div class="steptitle">Let the clock decide the duration</div>
+    <p class="lede">We passed because this reads as one-off — but the one thing that would flip it is <b>persistence</b>. A strike or coup is over in days; a sustained war is still burning weeks later. So rather than guess, we <b>count from the Dec 28 breakout</b> and let time reveal the regime. If it's still live at the checkpoint, the one-off thesis is dead — and the trades go live on the backtested names.</p>
+    <div class="card">
+      <div style="display:flex;gap:30px;flex-wrap:wrap;align-items:center;justify-content:center;text-align:center;padding:8px 0">
+        <div>
+          <div id="warDay" style="font-size:2.7em;font-weight:800;line-height:1;color:var(--ink)">2</div>
+          <div class="dim" style="font-size:.82em;margin-top:5px">days since the Dec&nbsp;28 breakout</div>
+        </div>
+        <div style="font-size:1.5em;color:#6b7684">→</div>
+        <div>
+          <div id="warLeft" style="font-size:2.7em;font-weight:800;line-height:1;color:var(--grn)">52</div>
+          <div class="dim" style="font-size:.82em;margin-top:5px">days to the checkpoint <span style="white-space:nowrap">(~Feb&nbsp;20, 2027)</span></div>
+        </div>
+      </div>
+      <div style="height:8px;border-radius:5px;background:#222a36;margin:14px 0 8px;overflow:hidden"><div id="warFill" style="height:100%;width:4%;background:linear-gradient(90deg,var(--grn),var(--red))"></div></div>
+      <p class="sub" id="warStatus" style="text-align:center;margin:4px 0 0"><b>Window open.</b> Watching whether the conflict persists — hold, no trade yet.</p>
+    </div>
+    <div class="card" style="margin-top:14px">
+      <p class="sub" style="margin-top:0"><b>The rule.</b> Count from the <b>Dec 28, 2026</b> breakout; the ~40–60-day window (step 7) is the decision clock:</p>
+      <ul class="sub" style="margin:6px 0 0;padding-left:20px;line-height:1.75">
+        <li><b>Fizzles before the checkpoint</b> (fast, limited, "mission accomplished") → it was one-off. <span class="neg">No trade.</span> Cancel any resting limit.</li>
+        <li><b>Still active at ~Day 50 (mid-Feb 2027)</b> → the one-off thesis is rejected; it's behaving sustained. <span class="pos">Signal the trades</span> — re-check the news, then enter at market.</li>
+        <li><b>A limit fill along the way</b> (price pulled back ~5% and days have passed) is itself a "still-on" confirmation — but use it as a <i>re-entry</i>; the first entry is at market.</li>
+      </ul>
+      <p class="sub" style="margin-bottom:6px"><b>If it signals, the trades go to the backtested list</b> (broad ETF is the real edge — sector, not name):</p>
+      <div style="display:flex;gap:9px;flex-wrap:wrap">
+        <span style="display:inline-block;background:#161b22;border:1px solid #283040;border-radius:14px;padding:5px 12px;font-size:.9em">broad defense ETF <span class="dim">SHLD / ITA / PPA — core</span></span>
+        <span style="display:inline-block;background:#161b22;border:1px solid #283040;border-radius:14px;padding:5px 12px;font-size:.9em">SHLD <span class="dim">trendline break</span></span>
+        <span style="display:inline-block;background:#161b22;border:1px solid #283040;border-radius:14px;padding:5px 12px;font-size:.9em">ITA <span class="dim">rounded bottom</span></span>
+        <span style="display:inline-block;background:#161b22;border:1px solid #283040;border-radius:14px;padding:5px 12px;font-size:.9em">TDG <span class="dim">channel break · single-name, smaller</span></span>
+      </div>
+    </div>
   </section>
 
   <p class="foot">
     Personal research journal · not investment advice. Facts + analysis only. Data: Yahoo daily, through 2026-12-29.<br>
-    Scripts: <code>pat_war_conflict_type.py</code> (duration split, step 3); <code>pat_war_pattern_timing.py</code> (patterns inside wars, step 4); <code>pat_chart_patterns.py</code> (per-name geometric pattern detection — trendline / rounded-bottom / channel — history + drawn charts, step 5); <code>pat_universe_*.py</code> (127-name pattern study); <code>patreon_war_*.py</code>, <code>pat_war_probability.py</code>. Prices: <code>patreon_war_*.csv</code>.<br>
+    Scripts: <code>pat_war_conflict_type.py</code> (duration split, step 3); <code>pat_war_pattern_timing.py</code> (patterns inside wars, step 4); <code>pat_chart_patterns.py</code> (per-name geometric pattern detection — trendline / rounded-bottom / channel — history + drawn charts, step 5); <code>pat_war_pattern_overlap.py</code> (pattern × war overlay, step 5); <code>pat_war_limit_entry.py</code> (entry tactics + limit-order test, step 7); <code>pat_universe_*.py</code> (127-name pattern study); <code>patreon_war_*.py</code>, <code>pat_war_probability.py</code>. Prices: <code>patreon_war_*.csv</code>.<br>
     The next qualifying idea gets its own flow on this page.
   </p>
 </div>
+<script>
+(function(){
+  var start=new Date('2026-12-28T00:00:00'), cp=new Date('2027-02-20T00:00:00'), MS=86400000;
+  if(!document.getElementById('warDay')) return;
+  function upd(){
+    var now=new Date(), day=Math.floor((now-start)/MS), left=Math.ceil((cp-now)/MS), total=Math.round((cp-start)/MS);
+    document.getElementById('warDay').textContent=day<0?0:day;
+    var el=document.getElementById('warLeft'); el.textContent=left<0?0:left; el.style.color=left<=0?'var(--red)':'var(--grn)';
+    document.getElementById('warFill').style.width=Math.max(0,Math.min(100,day/total*100))+'%';
+    var st=document.getElementById('warStatus');
+    if(day<0) st.innerHTML='Counting begins Dec 28, 2026.';
+    else if(left>0) st.innerHTML='<b>Window open.</b> Watching whether the conflict persists \u2014 hold, no trade yet.';
+    else st.innerHTML='<b>Checkpoint reached.</b> Still active \u2192 signal the trades; otherwise it was one-off \u2014 stand down.';
+  }
+  upd(); setInterval(upd,3600000);
+})();
+</script>
 </body>
 </html>
