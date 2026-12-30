@@ -1,7 +1,33 @@
 {
-  "lastUpdated": "2026-12-30T04:40:03Z",
+  "lastUpdated": "2026-12-30T14:40:02Z",
   "basis": "Recent trades and open positions use recorded IB execution. Closed trade P&L is gross before commissions and fees. Timestamps are HKT.",
   "recentTrades": [
+    {
+      "date": "2026-12-30 22:04",
+      "entryDate": "2026-12-30 20:25",
+      "symbol": "P1",
+      "direction": "Short",
+      "entry": "3,543.5",
+      "exit": "3,557.8",
+      "pnl": "-$286",
+      "pnlNum": -286.0,
+      "rMultiple": "",
+      "note": "stop loss \u00b7 IB gross",
+      "source": "IB recorded fills"
+    },
+    {
+      "date": "2026-12-30 21:57",
+      "entryDate": "2026-12-30 21:03",
+      "symbol": "P2",
+      "direction": "Short",
+      "entry": "3,536.5",
+      "exit": "3,550.7",
+      "pnl": "-$284",
+      "pnlNum": -284.0,
+      "rMultiple": "",
+      "note": "stop loss \u00b7 IB gross",
+      "source": "IB recorded fills"
+    },
     {
       "date": "2026-12-30 09:35",
       "entryDate": "2026-12-30 09:06",
@@ -104,32 +130,6 @@
       "pnlNum": -306.0,
       "rMultiple": "",
       "note": "stop loss \u00b7 IB gross",
-      "source": "IB recorded fills"
-    },
-    {
-      "date": "2026-12-25 02:00",
-      "entryDate": "2026-12-24 23:51",
-      "symbol": "P1",
-      "direction": "Short",
-      "entry": "3,649.9",
-      "exit": "3,645.4",
-      "pnl": "+$90",
-      "pnlNum": 90.0,
-      "rMultiple": "",
-      "note": "ob rejection \u00b7 IB gross",
-      "source": "IB recorded fills"
-    },
-    {
-      "date": "2026-12-24 22:50",
-      "entryDate": "2026-12-24 20:18",
-      "symbol": "P1",
-      "direction": "Short",
-      "entry": "3,654.8",
-      "exit": "3,652.1",
-      "pnl": "+$54",
-      "pnlNum": 54.0,
-      "rMultiple": "",
-      "note": "ob rejection \u00b7 IB gross",
       "source": "IB recorded fills"
     }
   ],
@@ -293,7 +293,7 @@
       },
       {
         "month": "2026-12",
-        "returnPct": -1.5959
+        "returnPct": -2.0345
       }
     ]
   }
