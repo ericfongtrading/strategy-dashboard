@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T14:04:01.726268+00:00",
+  "lastUpdated": "2026-12-31T16:08:01.091977+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -29,14 +29,14 @@
       "symbol": "BAGGIO",
       "direction": "Short",
       "entry": "50,801",
-      "current": "50,883",
+      "current": "49,411",
       "size": "1 BTC",
-      "pnl": "-$81",
-      "pnlNum": -81,
-      "stop": "51,750",
-      "targets": "49,400 / 48,800 / 47,600",
-      "realized": "-",
-      "open": "100%"
+      "pnl": "+$1,394",
+      "pnlNum": 1394,
+      "stop": "50,801 (BE)",
+      "targets": "✓ 49,400 / 48,800 / 47,600",
+      "realized": "+$490",
+      "open": "65%"
     }
   ],
   "plans": [
@@ -778,5 +778,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $50,883"
+  "priceNote": "Unrealised P&L marked at $49,411"
 }
