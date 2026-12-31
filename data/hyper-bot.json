@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T01:02:02.175239+00:00",
+  "lastUpdated": "2026-12-31T02:02:01.860623+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -24,7 +24,21 @@
       "sub": "rules written from its own trades"
     }
   ],
-  "positions": [],
+  "positions": [
+    {
+      "symbol": "BAGGIO",
+      "direction": "Short",
+      "entry": "50,801",
+      "current": "50,785",
+      "size": "1 BTC",
+      "pnl": "+$16",
+      "pnlNum": 16,
+      "stop": "51,750",
+      "targets": "49,400 / 48,800 / 47,600",
+      "realized": "-",
+      "open": "100%"
+    }
+  ],
   "plans": [
     {
       "symbol": "IBRAHIMOVIC",
@@ -50,15 +64,6 @@
       "zone": "46,050 - 46,700",
       "stop": "45,350",
       "targets": "47,450 / 48,500 / 50,350",
-      "conviction": 3,
-      "status": "Waiting"
-    },
-    {
-      "symbol": "BAGGIO",
-      "direction": "Short",
-      "zone": "50,300 - 51,200",
-      "stop": "51,750",
-      "targets": "49,400 / 48,800 / 47,600",
       "conviction": 3,
       "status": "Waiting"
     }
@@ -773,5 +778,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $51,447"
+  "priceNote": "Unrealised P&L marked at $50,785"
 }
