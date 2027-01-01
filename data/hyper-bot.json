@@ -1,44 +1,30 @@
 {
-  "lastUpdated": "2027-01-01T14:36:02.089272+00:00",
+  "lastUpdated": "2027-01-01T21:42:01.943646+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
       "label": "Cumulative P&L",
-      "value": "-$4,224",
+      "value": "-$2,072",
       "tone": "bad",
-      "sub": "59 trades, 1 BTC each"
+      "sub": "60 trades, 1 BTC each"
     },
     {
       "label": "Win Rate",
-      "value": "54%",
-      "sub": "32W / 27L"
+      "value": "55%",
+      "sub": "33W / 27L"
     },
     {
       "label": "Profit Factor",
-      "value": "0.88",
+      "value": "0.94",
       "sub": "gross win / gross loss"
     },
     {
       "label": "Lessons Learned",
-      "value": "167",
+      "value": "168",
       "sub": "rules written from its own trades"
     }
   ],
-  "positions": [
-    {
-      "symbol": "BAGGIO",
-      "direction": "Short",
-      "entry": "50,801",
-      "current": "48,800",
-      "size": "1 BTC",
-      "pnl": "+$1,791",
-      "pnlNum": 1791,
-      "stop": "50,801 (BE)",
-      "targets": "✓ 49,400 / ✓ 48,800 / 47,600",
-      "realized": "+$1,191",
-      "open": "30%"
-    }
-  ],
+  "positions": [],
   "plans": [
     {
       "symbol": "IBRAHIMOVIC",
@@ -69,6 +55,18 @@
     }
   ],
   "recentTrades": [
+    {
+      "date": "2027-01-01",
+      "entryDate": "2026-12-31",
+      "symbol": "BAGGIO",
+      "direction": "Short",
+      "entry": "50,801",
+      "exit": "47,600",
+      "pnl": "+$2,151",
+      "pnlNum": 2151,
+      "rMultiple": "+2.27R",
+      "note": "All targets hit"
+    },
     {
       "date": "2026-12-25",
       "entryDate": "2026-12-24",
@@ -778,5 +776,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $48,800"
+  "priceNote": "Unrealised P&L marked at $47,612"
 }
