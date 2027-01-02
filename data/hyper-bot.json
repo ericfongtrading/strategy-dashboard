@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T12:38:01.335728+00:00",
+  "lastUpdated": "2027-01-02T16:02:01.597984+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -24,7 +24,21 @@
       "sub": "rules written from its own trades"
     }
   ],
-  "positions": [],
+  "positions": [
+    {
+      "symbol": "AGUERO",
+      "direction": "Long",
+      "entry": "46,921",
+      "current": "46,985",
+      "size": "1 BTC",
+      "pnl": "+$64",
+      "pnlNum": 64,
+      "stop": "45,750",
+      "targets": "47,450 / 48,500 / 49,500",
+      "realized": "-",
+      "open": "100%"
+    }
+  ],
   "plans": [
     {
       "symbol": "IBRAHIMOVIC",
@@ -41,15 +55,6 @@
       "zone": "44,150 - 44,750",
       "stop": "43,200",
       "targets": "46,100 / 48,600 / 50,600",
-      "conviction": 3,
-      "status": "Waiting"
-    },
-    {
-      "symbol": "AGUERO",
-      "direction": "Long",
-      "zone": "46,300 - 46,850",
-      "stop": "45,750",
-      "targets": "47,450 / 48,500 / 49,500",
       "conviction": 3,
       "status": "Waiting"
     },
@@ -785,5 +790,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $46,973"
+  "priceNote": "Unrealised P&L marked at $46,985"
 }
