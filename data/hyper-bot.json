@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T09:44:02.120222+00:00",
+  "lastUpdated": "2027-01-02T12:38:01.335728+00:00",
   "basis": "record kept at 1 BTC notional per trade",
   "headline": [
     {
@@ -47,9 +47,18 @@
     {
       "symbol": "AGUERO",
       "direction": "Long",
-      "zone": "46,050 - 46,700",
-      "stop": "45,350",
-      "targets": "47,450 / 48,500 / 50,350",
+      "zone": "46,300 - 46,850",
+      "stop": "45,750",
+      "targets": "47,450 / 48,500 / 49,500",
+      "conviction": 3,
+      "status": "Waiting"
+    },
+    {
+      "symbol": "DELPIERO",
+      "direction": "Short",
+      "zone": "49,100 - 49,700",
+      "stop": "50,200",
+      "targets": "47,250 / 46,500 / 45,150",
       "conviction": 3,
       "status": "Waiting"
     }
@@ -776,5 +785,5 @@
       "note": "Partial take-profit"
     }
   ],
-  "priceNote": "Unrealised P&L marked at $47,036"
+  "priceNote": "Unrealised P&L marked at $46,973"
 }
